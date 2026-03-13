@@ -1,0 +1,37 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - GTM_DT_ATTRIBUTE_DEF</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - GTM_DT_ATTRIBUTE_DEF</H1>
+This table is a master table holds the information about  attributes and its type, the java class that implement the copy logic.<P>
+<DL>
+<DT><A NAME="GTM_DT_ATTRIBUTE_DEF_GID">GTM_DT_ATTRIBUTE_DEF_GID</A><DD>gtm_dt_attribute_def_gid contains unique identifier for data transfer attribute
+<DT><A NAME="GTM_DT_ATTRIBUTE_DEF_XID">GTM_DT_ATTRIBUTE_DEF_XID</A><DD>gtm_dt_attribute_def_xid contains unique identifier for data transfer attribute
+<DT><A NAME="ASSOCIATE_TRANSLATION_KEY">ASSOCIATE_TRANSLATION_KEY</A><DD>This field stores string that defines the association type. Ex Trade Transaction or Trade Transcation Line.
+<DT><A NAME="ATTRIBUTE_TRANSLATION_KEY">ATTRIBUTE_TRANSLATION_KEY</A><DD>This field stores string that defines the qualifier name. ex :Remark or Refnum
+<DT><A NAME="SOURCE_LIST_TYPE1">SOURCE_LIST_TYPE1</A><DD>This field indicates the type of the qualifier for source attribute value. The values can be G/D/P/F. G in case the attribute is a simple attribute. D is used for drop list. P is used for picklist.F is used for Fixed List.
+<DT><A NAME="SOURCE_QUERY_CLASS1">SOURCE_QUERY_CLASS1</A><DD>This filed indicates the query class name of the source qualifier. This is required in case the value of the field source_list_type is G or P
+<DT><A NAME="SOURCE_LIST_TYPE2">SOURCE_LIST_TYPE2</A><DD>This field indicates the type of the qualifier for source attribute value. The values can be G/D/P/F. G in case the attribute is a simple attribute. D is used for drop list. P is used for picklist.F is used for Fixed List.
+<DT><A NAME="SOURCE_QUERY_CLASS2">SOURCE_QUERY_CLASS2</A><DD>This filed indicates the query class name of the source qualifier. This is required in case the value of the field source_list_type is G or P
+<DT><A NAME="TARGET_LIST_TYPE1">TARGET_LIST_TYPE1</A><DD>This field indicates the type of the qualifier for target attribute value. The values can be G/D/P/F. G in case the attribute is a simple attribute. D is used for drop list. P is used for picklist.F is used for Fixed List.
+<DT><A NAME="TARGET_QUERY_CLASS1">TARGET_QUERY_CLASS1</A><DD>This filed indicates the query class name of the target qualifier. This is required in case the value of the field target_list_type is G or P
+<DT><A NAME="TARGET_LIST_TYPE2">TARGET_LIST_TYPE2</A><DD>This field indicates the type of the qualifier for target attribute value. The values can be G/D/P/F. G in case the attribute is a simple attribute. D is used for drop list. P is used for picklist.F is used for Fixed List.
+<DT><A NAME="TARGET_QUERY_CLASS2">TARGET_QUERY_CLASS2</A><DD>This filed indicates the query class name of the target qualifier. This is required in case the value of the field target_list_type is G or P
+<DT><A NAME="SOURCE1_TRANSLATION_KEY">SOURCE1_TRANSLATION_KEY</A><DD>To store transaltion key for source1
+<DT><A NAME="SOURCE2_TRANSLATION_KEY">SOURCE2_TRANSLATION_KEY</A><DD>To store transaltion key for source2
+<DT><A NAME="TARGET1_TRANSLATION_KEY">TARGET1_TRANSLATION_KEY</A><DD>To store transaltion key for target1
+<DT><A NAME="TARGET2_TRANSLATION_KEY">TARGET2_TRANSLATION_KEY</A><DD>To store transaltion key for target2
+<DT><A NAME="ASSOCIATION_TYPE">ASSOCIATION_TYPE</A><DD>Identifies the objects between which the data configuration is applied. Takes the values SH-TT, OR-TT, OB-TT, TT-DE.
+<DT><A NAME="IS_SOURCE1_MANDATORY">IS_SOURCE1_MANDATORY</A><DD>Takes the values Y/N. Determines if the source 1 requires input mandatorily or optional.
+<DT><A NAME="IS_SOURCE2_MANDATORY">IS_SOURCE2_MANDATORY</A><DD>Takes the values Y/N. Determines if the source 2 requires input mandatorily or optional.
+<DT><A NAME="IS_TARGET1_MANDATORY">IS_TARGET1_MANDATORY</A><DD>Takes the values Y/N. Determines if the target 1 requires input mandatorily or optional.
+<DT><A NAME="IS_TARGET2_MANDATORY">IS_TARGET2_MANDATORY</A><DD>Takes the values Y/N. Determines if the target 2 requires input mandatorily or optional.
+<DT><A NAME="SOURCE_FIXED_VALUES1">SOURCE_FIXED_VALUES1</A><DD>Takes the list of fixed values if the SOURCE_LIST_TYPE1 is F.
+<DT><A NAME="SOURCE_FIXED_VALUES2">SOURCE_FIXED_VALUES2</A><DD>Takes the list of fixed values if the SOURCE_LIST_TYPE2 is F.
+<DT><A NAME="TARGET_FIXED_VALUES1">TARGET_FIXED_VALUES1</A><DD>Takes the list of fixed values if the TARGET_LIST_TYPE1 is F.
+<DT><A NAME="TARGET_FIXED_VALUES2">TARGET_FIXED_VALUES2</A><DD>Takes the list of fixed values if the TARGET_LIST_TYPE2 is F.
+</DL>
+</BODY>
+</HTML>

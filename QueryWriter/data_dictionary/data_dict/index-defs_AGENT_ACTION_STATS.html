@@ -1,0 +1,28 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - AGENT_ACTION_STATS</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - AGENT_ACTION_STATS</H1>
+<DL>
+<DT><A NAME="AGENT_GID">AGENT_GID</A><DD>The agent holding the action whose statistics are being collected.
+<DT><A NAME="ACTION_FLOW">ACTION_FLOW</A><DD>The agent block holding the action whose statistics are being collected.
+<DT><A NAME="ACTION_SEQUENCE">ACTION_SEQUENCE</A><DD>The action sequence number of the action whose statistics are being collected. Note that (AGENT_GID, ACTION_FLOW, ACTION_SEQUENCE) define a distinct action in AGENT_ACTION_DETAILS to track.
+<DT><A NAME="AGENT_ACTION_GID">AGENT_ACTION_GID</A><DD>The agent action being tracked. Note this is for search purposes and does not uniquely define the action within its agent.
+<DT><A NAME="NUM_WAITS">NUM_WAITS</A><DD>Total number of times the action was published.
+<DT><A NAME="TOTAL_WAIT_TIME">TOTAL_WAIT_TIME</A><DD>Total time (in seconds) the action waited in the mediator or an event queue.
+<DT><A NAME="AVG_WAIT_TIME">AVG_WAIT_TIME</A><DD>Average time (in seconds) the action waited in the mediator or an event queue.
+<DT><A NAME="MAX_WAIT_TIME">MAX_WAIT_TIME</A><DD>Maximum time (in seconds) the action waited in the mediator or an event queue.
+<DT><A NAME="NUM_EXECS">NUM_EXECS</A><DD>Total number of times the action was executed.
+<DT><A NAME="TOTAL_EXEC_TIME">TOTAL_EXEC_TIME</A><DD>Total execution time (in seconds) for the action. This is measured from the time the action begins execution to the time it terminates on that thread. I.e., it does not include time for child processes to complete.
+<DT><A NAME="AVG_EXEC_TIME">AVG_EXEC_TIME</A><DD>Average execution time (in seconds) for the action. This is measured from the time the action begins execution to the time it terminates on that thread. I.e., it does not include time for child processes to complete.
+<DT><A NAME="MAX_EXEC_TIME">MAX_EXEC_TIME</A><DD>Maximum execution time (in seconds) for the action. This is measured from the time the action begins execution to the time it terminates on that thread. I.e., it does not include time for child processes to complete.
+<DT><A NAME="NUM_RUNS">NUM_RUNS</A><DD>Total number of times the action was completed.
+<DT><A NAME="TOTAL_RUN_TIME">TOTAL_RUN_TIME</A><DD>Total run time of the action. This is measured from when the action is published to the time it's process is completed. It includes the time to process any work triggered by the action.
+<DT><A NAME="AVG_RUN_TIME">AVG_RUN_TIME</A><DD>Average run time of the action. This is measured from when the action is published to the time it's process is completed. It includes the time to process any work triggered by the action.
+<DT><A NAME="MAX_RUN_TIME">MAX_RUN_TIME</A><DD>Maximum run time of the action. This is measured from when the action is published to the time it's process is completed. It includes the time to process any work triggered by the action.
+<DT><A NAME="SINCE">SINCE</A><DD>The last reset time for statistics collection. Note that all statistics are reset any time the action's agent is modified.
+</DL>
+</BODY>
+</HTML>

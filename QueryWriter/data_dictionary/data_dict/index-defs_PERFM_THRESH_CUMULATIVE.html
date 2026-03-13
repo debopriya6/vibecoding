@@ -1,0 +1,21 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - PERFM_THRESH_CUMULATIVE</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - PERFM_THRESH_CUMULATIVE</H1>
+A cumulative metric alert threshold<P>
+<DL>
+<DT><A NAME="PERFM_THRESH_CUMUL_GID">PERFM_THRESH_CUMUL_GID</A><DD>Cumulative Metric Threshold ID.
+<DT><A NAME="HIST_STATISTICS_GID">HIST_STATISTICS_GID</A><DD>Historical Statistic to collect recent activity. This will be compared to the comparison statistic (or a scalar value).
+<DT><A NAME="STATISTIC_MISSING_AS_ZEROS">STATISTIC_MISSING_AS_ZEROS</A><DD>If set to 'Y', any statistical averages should view missing values as zeros. Otherwise, averages will be skewed only to periods with activity.
+<DT><A NAME="STATISTIC_COUNT_PERIOD">STATISTIC_COUNT_PERIOD</A><DD>If the collected statistic is a Count, this is the time period to use for count comparisons (e.g. log counts per hour).
+<DT><A NAME="THRESHOLD_VALUE">THRESHOLD_VALUE</A><DD>If HIST_COMPARISON_GID is null, the absolute value of HIST_STATISTICS_GID that triggers the alert. Otherwise, a multiplier of HIST_STATISTICS_GID to trigger the alert. E.g., if we want the last three hour maximum to exceed 150% of the last three day average, HIST_STATISTICS_GID=THREE_DAY_MAXIMUM, HIST_COMPARISON_GID=THREE_DAY_AVERAGE, and THRESHOLD_VALUE=1.5.
+<DT><A NAME="HIST_COMPARISON_GID">HIST_COMPARISON_GID</A><DD>Historical statistic to use as a basis for comparison.
+<DT><A NAME="COMPARISON_MISSING_AS_ZEROS">COMPARISON_MISSING_AS_ZEROS</A><DD>If set to 'Y', any historical averages should view missing values as zeros. Otherwise, averages will be skewed only to periods with activity.
+<DT><A NAME="COMPARISON_MIN_VALUE">COMPARISON_MIN_VALUE</A><DD>When comparing the current metric to a percentage of a historical measure, this is the minimum value that the historical measure must exceed to trigger the threshold. This avoids sensitivity to initial buildup of historical data or quiet periods of no activity.
+<DT><A NAME="IS_RESERVED">IS_RESERVED</A><DD>If ''Y'', the record is reserved for use with OTM staged thresholds. It cannot be edited or removed by a user.
+</DL>
+</BODY>
+</HTML>

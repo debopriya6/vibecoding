@@ -1,0 +1,19 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - PROCESS_CONTROL_REQUEST</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - PROCESS_CONTROL_REQUEST</H1>
+Contains an entry for each process request.  An entry could indicate a one-time kickoff of a workflow, or could be an ongoing job, with a specified interval. For example, a process could be Print Invoices (topic_alias_gid), which is run every day at 6am (next_process_time).  If the number_of_cycles equals "-1", then the process will resubmit itself indefinitely for another run.  If the TOPIC_ALIAS_GID is null, then GC3 will look at the TOPIC_CLASS_NAME, the java class, to know what workflow to run.<P>
+<DL>
+<DT><A NAME="TOPIC_ALIAS_GID">TOPIC_ALIAS_GID</A><DD>GC3 Global identifier for the entity. Is created by concatenating Domain Name,"." and XID.
+<DT><A NAME="TIME_WINDOW_GID">TIME_WINDOW_GID</A><DD>GC3 Global identifier for the entity. Is created by concatenating Domain Name,"." and XID.
+<DT><A NAME="CYCLE_DURATION_BASE">CYCLE_DURATION_BASE</A><DD>CYCLE_DURATION in base units.
+<DT><A NAME="CYCLE_DURATION_GID">CYCLE_DURATION_GID</A><DD>GC3 Global identifier for the entity. Is created by concatenating Domain Name,"." and XID.
+<DT><A NAME="IS_RESERVED">IS_RESERVED</A><DD>If 'Y', the record is staged by OTM and cannot be modified or deleted by a user.
+<DT><A NAME="USER_ROLE_GID">USER_ROLE_GID</A><DD>User Role ID 
+<DT><A NAME="LOG_PROFILE_GID">LOG_PROFILE_GID</A><DD>The log profile to use for the scheduled process. This should not be used for recurring processes.
+</DL>
+</BODY>
+</HTML>

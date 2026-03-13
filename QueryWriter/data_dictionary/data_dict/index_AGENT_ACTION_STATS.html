@@ -1,0 +1,36 @@
+<HTML>
+<HEAD>
+<TITLE>Data Dictionary</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Data Dictionary</H1>
+<TABLE BORDER="0">
+<TR><TD COLSPAN="5"><A NAME="AGENT_ACTION_STATS"><STRONG><FONT SIZE="+1">AGENT_ACTION_STATS</FONT></STRONG></A><TR><TD ALIGN="center"><STRONG>*</STRONG></TD><TD NOWRAP>AGENT_GID&nbsp;&nbsp;<A HREF="index-defs_AGENT_ACTION_STATS.html#AGENT_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_AGENT_ACTION_DETAILS.html">AGENT_ACTION_DETAILS</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center"><STRONG>*</STRONG></TD><TD NOWRAP>ACTION_FLOW&nbsp;&nbsp;<A HREF="index-defs_AGENT_ACTION_STATS.html#ACTION_FLOW" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_AGENT_ACTION_DETAILS.html">AGENT_ACTION_DETAILS</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(10)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP>Norm/Err</TD></TR>
+<TR><TD ALIGN="center"><STRONG>*</STRONG></TD><TD NOWRAP>ACTION_SEQUENCE&nbsp;&nbsp;<A HREF="index-defs_AGENT_ACTION_STATS.html#ACTION_SEQUENCE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_AGENT_ACTION_DETAILS.html">AGENT_ACTION_DETAILS</A></EM>)</SMALL></TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>AGENT_ACTION_GID&nbsp;&nbsp;<A HREF="index-defs_AGENT_ACTION_STATS.html#AGENT_ACTION_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_AGENT_ACTION.html">AGENT_ACTION</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>NUM_WAITS&nbsp;&nbsp;<A HREF="index-defs_AGENT_ACTION_STATS.html#NUM_WAITS" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>TOTAL_WAIT_TIME&nbsp;&nbsp;<A HREF="index-defs_AGENT_ACTION_STATS.html#TOTAL_WAIT_TIME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>AVG_WAIT_TIME&nbsp;&nbsp;<A HREF="index-defs_AGENT_ACTION_STATS.html#AVG_WAIT_TIME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>MAX_WAIT_TIME&nbsp;&nbsp;<A HREF="index-defs_AGENT_ACTION_STATS.html#MAX_WAIT_TIME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>NUM_EXECS&nbsp;&nbsp;<A HREF="index-defs_AGENT_ACTION_STATS.html#NUM_EXECS" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>TOTAL_EXEC_TIME&nbsp;&nbsp;<A HREF="index-defs_AGENT_ACTION_STATS.html#TOTAL_EXEC_TIME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>AVG_EXEC_TIME&nbsp;&nbsp;<A HREF="index-defs_AGENT_ACTION_STATS.html#AVG_EXEC_TIME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>MAX_EXEC_TIME&nbsp;&nbsp;<A HREF="index-defs_AGENT_ACTION_STATS.html#MAX_EXEC_TIME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>NUM_RUNS&nbsp;&nbsp;<A HREF="index-defs_AGENT_ACTION_STATS.html#NUM_RUNS" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>TOTAL_RUN_TIME&nbsp;&nbsp;<A HREF="index-defs_AGENT_ACTION_STATS.html#TOTAL_RUN_TIME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>AVG_RUN_TIME&nbsp;&nbsp;<A HREF="index-defs_AGENT_ACTION_STATS.html#AVG_RUN_TIME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>MAX_RUN_TIME&nbsp;&nbsp;<A HREF="index-defs_AGENT_ACTION_STATS.html#MAX_RUN_TIME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SINCE&nbsp;&nbsp;<A HREF="index-defs_AGENT_ACTION_STATS.html#SINCE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DOMAIN_NAME</TD><TD NOWRAP>VARCHAR2(50)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>INSERT_USER</TD><TD NOWRAP>VARCHAR2(128)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>INSERT_DATE</TD><TD NOWRAP>DATE</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>UPDATE_USER</TD><TD NOWRAP>VARCHAR2(128)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>UPDATE_DATE</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD COLSPAN="5">&nbsp;</TD>
+<TR><TD COLSPAN="5">&nbsp;</TD>
+<TR><TD COLSPAN="5">Index:</TD>
+<TR><TD>&nbsp;<TD COLSPAN="4">IX_AGAS_AGENT_GID (AGENT_GID)</TD></TR>
+</TABLE></BODY>
+</HTML>

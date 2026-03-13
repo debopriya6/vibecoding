@@ -1,0 +1,21 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - VEHICLE_TYPE_EQP_GRP_COMP</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - VEHICLE_TYPE_EQP_GRP_COMP</H1>
+<DL>
+<DT><A NAME="VEHICLE_TYPE_GID">VEHICLE_TYPE_GID</A><DD>The GID for the vehicle type. Vehicle type generally refers to the type of equipment (aircraft) that will be linked to an air schedule. Vehicle types contain door height and width dimensions that must be added to the equipment group so that ship units assigned to that equipment group can fit through the door when they are loaded onto the plane. For example, you can create a ship unit with dimensions of 10 feet in height by 10 feet in width. You can then assign that ship unit to an equipment group. If you create a vehicle type and assign it to that equipment group, then the vehicle type's door dimensions must be larger than those of the ship unit (for example, 20 feet in height and 20 feet in width).
+If these door dimensions are not larger than the ship unit dimensions and the equipment group is assigned to a shipment, shipment planning produces an infeasible shipment with this equipment group.
+If you setup your vehicle types without any equipment groups, the system will check the ship unit against door dimensions on the vehicle type "loose freight" scenario.
+If you make an association between the vehicle type and an equipment group, then the system no longer does the door dimension check, but does a check to see if the equipment group assigned to the shipment is compatible with the equipment group(s) associated with the vehicle type.
+<DT><A NAME="EQUIPMENT_GROUP_GID">EQUIPMENT_GROUP_GID</A><DD>The equipment group related to the vehicle type.  Note: You must create a vehicle type and assign it to an equipment group to use that equipment group for air transport.
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="INSERT_USER">INSERT_USER</A><DD>The user ID of the data insert user.
+<DT><A NAME="INSERT_DATE">INSERT_DATE</A><DD>Date and time of data insert.
+<DT><A NAME="UPDATE_USER">UPDATE_USER</A><DD>The user ID of the data update user.
+<DT><A NAME="UPDATE_DATE">UPDATE_DATE</A><DD>Date and time of the most recent data update.
+</DL>
+</BODY>
+</HTML>

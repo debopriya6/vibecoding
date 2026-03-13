@@ -1,0 +1,35 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - W_OB_LINE_REFNUM_F</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - W_OB_LINE_REFNUM_F</H1>
+<DL>
+<DT><A NAME="ROW_ID">ROW_ID</A><DD>This column contains the primary key sequence for the w_ob_line_refnum_f table
+<DT><A NAME="OB_LINE_GID">OB_LINE_GID</A><DD>The GID for the order base line associated with the order base. 
+<DT><A NAME="OB_LINE_REFNUM_QUAL_GID">OB_LINE_REFNUM_QUAL_GID</A><DD>The reference qualifier GID defining the reference code. 
+<DT><A NAME="SOURCE_LOCATION_GID">SOURCE_LOCATION_GID</A><DD>The source location GID for the pickup location associated with this order base line. 
+<DT><A NAME="DEST_LOCATION_GID">DEST_LOCATION_GID</A><DD>The destination location GID for the delivery location associated with this order base line. 
+<DT><A NAME="OB_LINE_DATE">OB_LINE_DATE</A><DD>The date associated with order base. This is foreign key (FK) to the Time dimension on the D_TIME table.
+<DT><A NAME="OB_LINE_REFNUM_VALUE">OB_LINE_REFNUM_VALUE</A><DD>The reference qualifier GID defining the reference code. 
+<DT><A NAME="PLAN_FROM_LOCATION_GID">PLAN_FROM_LOCATION_GID</A><DD>The plan from location GID can define a location other than the source location of the line to beginning planning transport. 
+<DT><A NAME="PLAN_TO_LOCATION_GID">PLAN_TO_LOCATION_GID</A><DD>The plan to location GID can define a location other than the destination location of the line to terminate planning transport. 
+<DT><A NAME="LANE_GID">LANE_GID</A><DD>A unique identifier to define the lanes in the OTM. An x lane connects two geographic points. The GID contains the domain portion.
+<DT><A NAME="TRANSPORT_MODE_GID">TRANSPORT_MODE_GID</A><DD>The buy transport mode GID can be defined to force the order release to be scheduled with a constrained transport mode. This value is copied to any associated order releases. 
+<DT><A NAME="SERVPROV_GID">SERVPROV_GID</A><DD>The buy service provider GID can be defined to force the order release to be scheduled with a constrained service provider. This value is copied to any associated order releases.
+<DT><A NAME="FIXED_ITINERARY_WID">FIXED_ITINERARY_WID</A><DD>The fixed buy side itinerary GID can be defined to force the order release to be scheduled with a constrained itinerary. This value is copied to any associated order releases. This holds the WID value associated to the itinerary GID in the w_itinerary_d table.
+<DT><A NAME="EQUIPMENT_GROUP_WID">EQUIPMENT_GROUP_WID</A><DD>The buy equipment group GID can be defined to force the order release to be schedule with a constrained equipment group. This value is copied to any associated order releases. This holds the WID value associated to the equipment group GID in the w_equipment_group_d table.
+<DT><A NAME="RATE_OFFERING_WID">RATE_OFFERING_WID</A><DD>The buy rate offering GID can be defined to force the order release to be schedule with a constrained rate offering. This value is copied to any associated order releases. This holds the WID value associated to the rate offering GID in the w_rate_offering_d table. 
+<DT><A NAME="RATE_GEO_WID">RATE_GEO_WID</A><DD>The buy rate geo GID can be defined to force the order release to be schedule with a constrained rate cost (geo). This value is copied to any associated order releases. This holds the WID value associated to the rate geo GID in the w_rate_geo_d table.
+<DT><A NAME="DEL_IN_OLTP">DEL_IN_OLTP</A><DD>Denotes if the order base line reference number has been deleted in OLTP. Values are Y/N.
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="W_INSERT_DT">W_INSERT_DT</A><DD>FTI warehouse insert date. 
+<DT><A NAME="W_UPDATE_DT">W_UPDATE_DT</A><DD>FTI warehouse update date. 
+<DT><A NAME="CREATED_ON_DT">CREATED_ON_DT</A><DD>OLTP Order base line refum insert date. 
+<DT><A NAME="CHANGED_ON_DT">CHANGED_ON_DT</A><DD>OLTP Order base line refum update date.
+<DT><A NAME="CREATED_BY_USER">CREATED_BY_USER</A><DD>The user ID of the data inserted. 
+<DT><A NAME="CHANGED_BY_USER">CHANGED_BY_USER</A><DD>The user ID of the data updated. 
+</DL>
+</BODY>
+</HTML>

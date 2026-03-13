@@ -1,0 +1,37 @@
+<HTML>
+<HEAD>
+<TITLE>Data Dictionary</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Data Dictionary</H1>
+<TABLE BORDER="0">
+<TR><TD COLSPAN="5"><A NAME="AI_PARAMETER_PROFILE"><STRONG><FONT SIZE="+1">AI_PARAMETER_PROFILE</FONT></STRONG></A>&nbsp;&nbsp;<A HREF="index-defs_AI_PARAMETER_PROFILE.html" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A></TD>
+<TR><TD ALIGN="center"><STRONG>*</STRONG></TD><TD NOWRAP>AI_PARAMETER_PROFILE_GID&nbsp;&nbsp;<A HREF="index-defs_AI_PARAMETER_PROFILE.html#AI_PARAMETER_PROFILE_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>AI_PARAMETER_PROFILE_XID&nbsp;&nbsp;<A HREF="index-defs_AI_PARAMETER_PROFILE.html#AI_PARAMETER_PROFILE_XID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(50)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>FREQUENCY_PENALTY&nbsp;&nbsp;<A HREF="index-defs_AI_PARAMETER_PROFILE.html#FREQUENCY_PENALTY" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>MAX_TOKENS&nbsp;&nbsp;<A HREF="index-defs_AI_PARAMETER_PROFILE.html#MAX_TOKENS" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>PRESENCE_PENALTY&nbsp;&nbsp;<A HREF="index-defs_AI_PARAMETER_PROFILE.html#PRESENCE_PENALTY" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SAFETY_MODE&nbsp;&nbsp;<A HREF="index-defs_AI_PARAMETER_PROFILE.html#SAFETY_MODE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(20)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP>Contextual/Off/Strict</TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SEED&nbsp;&nbsp;<A HREF="index-defs_AI_PARAMETER_PROFILE.html#SEED" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>TEMPERATURE&nbsp;&nbsp;<A HREF="index-defs_AI_PARAMETER_PROFILE.html#TEMPERATURE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>TOP_K&nbsp;&nbsp;<A HREF="index-defs_AI_PARAMETER_PROFILE.html#TOP_K" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>TOP_P&nbsp;&nbsp;<A HREF="index-defs_AI_PARAMETER_PROFILE.html#TOP_P" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>IS_ECHO&nbsp;&nbsp;<A HREF="index-defs_AI_PARAMETER_PROFILE.html#IS_ECHO" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(1)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP>Y/ N</TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>IS_STREAM&nbsp;&nbsp;<A HREF="index-defs_AI_PARAMETER_PROFILE.html#IS_STREAM" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(1)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP>Y/ N</TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SUMMARY_FORMAT&nbsp;&nbsp;<A HREF="index-defs_AI_PARAMETER_PROFILE.html#SUMMARY_FORMAT" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(20)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP>Auto/Bullets/Paragraph</TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SUMMARY_LENGTH&nbsp;&nbsp;<A HREF="index-defs_AI_PARAMETER_PROFILE.html#SUMMARY_LENGTH" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(10)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP>Auto/Long/Medium/Short</TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>TRANSLATION_GID&nbsp;&nbsp;<A HREF="index-defs_AI_PARAMETER_PROFILE.html#TRANSLATION_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_TRANSLATION.html">TRANSLATION</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>OTM_RELEASE&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_OTM_RELEASE.html">OTM_RELEASE</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ROW_PROTECT</TD><TD NOWRAP>VARCHAR2(1)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP>R/H</TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DOMAIN_NAME</TD><TD NOWRAP>VARCHAR2(50)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>INSERT_USER</TD><TD NOWRAP>VARCHAR2(128)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>INSERT_DATE</TD><TD NOWRAP>DATE</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>UPDATE_USER</TD><TD NOWRAP>VARCHAR2(128)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>UPDATE_DATE</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD COLSPAN="5">&nbsp;</TD>
+<TR><TD COLSPAN="5">Tables that FK into this one:</TD>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_AI_USE_CASE.html">AI_USE_CASE</A></TD></TR>
+<TR><TD COLSPAN="5">&nbsp;</TD>
+</TABLE></BODY>
+</HTML>

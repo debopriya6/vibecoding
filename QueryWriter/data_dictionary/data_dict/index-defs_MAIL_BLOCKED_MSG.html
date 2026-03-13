@@ -1,0 +1,24 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - MAIL_BLOCKED_MSG</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - MAIL_BLOCKED_MSG</H1>
+A blocked message, persisted for future distribution.<P>
+<DL>
+<DT><A NAME="MAIL_BLOCKED_MSG_SEQ">MAIL_BLOCKED_MSG_SEQ</A><DD>Unique sequence for PK
+<DT><A NAME="MAIL_PRIORITY_LEVEL">MAIL_PRIORITY_LEVEL</A><DD>Priority level of the blocked message
+<DT><A NAME="FROM_ADDRESS_SEQ">FROM_ADDRESS_SEQ</A><DD>Message from address, if specified
+<DT><A NAME="TO_ADDRESS_SEQ">TO_ADDRESS_SEQ</A><DD>Message To address, if only one To address was specified. Multiple To addresses are stored in the mail_blocked_msg_to table.
+<DT><A NAME="REPLY_TO_ADDRESS_SEQ">REPLY_TO_ADDRESS_SEQ</A><DD>Message Reply-To address, if only one Reply-o address was specified. Multiple Reply-To addresses are stored in the mail_blocked_msg_to table.
+<DT><A NAME="SUBJECT">SUBJECT</A><DD>Message subject
+<DT><A NAME="MSG">MSG</A><DD>Message content
+<DT><A NAME="IS_PLAIN_TEXT">IS_PLAIN_TEXT</A><DD>If Y, the message is plain text. Otherwise, it is HTML.
+<DT><A NAME="STATUS">STATUS</A><DD>Reason message was blocked from transport.
+<DT><A NAME="SENT_AT">SENT_AT</A><DD>Time the blocked message was generated.
+<DT><A NAME="USE_CASE">USE_CASE</A><DD>Use case of blocked message.
+<DT><A NAME="MAIL_CONTEXT">MAIL_CONTEXT</A><DD>Context of the blocked message.
+</DL>
+</BODY>
+</HTML>

@@ -1,0 +1,19 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - PATCH_LOG_D</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - PATCH_LOG_D</H1>
+<DL>
+<DT><A NAME="PATCH_NAME">PATCH_NAME</A><DD>Patch name which usually match with script file name
+<DT><A NAME="BUG_NUMBER">BUG_NUMBER</A><DD>bug number for which patch is getting applied
+<DT><A NAME="DATAMIG_TASK_OWNER">DATAMIG_TASK_OWNER</A><DD>Owner of the task, corrosponds to DBA_PARALLEL_EXECUTE_TASKS.TASK_OWNER;
+<DT><A NAME="DATAMIG_TASK_NAME">DATAMIG_TASK_NAME</A><DD>Contains name of the task created within data migration patch script. You can query DBA_PARALLEL_EXECUTE_TASKS for more data about task specified by task_name.
+<DT><A NAME="DATAMIG_TASK_STATUS">DATAMIG_TASK_STATUS</A><DD>Owner of the task, corrosponds to DBA_PARALLEL_EXECUTE_TASKS.TASK_STATUS;
+<DT><A NAME="DATAMIG_CHUNK_SIZE">DATAMIG_CHUNK_SIZE</A><DD>Data migration has divided table by ROWID in chunks of size specified by this column, query DBA_PARALLEL_EXECUTE_CHUNKS about detail of each chunk
+<DT><A NAME="DATAMIG_PARALLEL_DEGREE">DATAMIG_PARALLEL_DEGREE</A><DD>Data migration used parallel_degree specified by this column
+<DT><A NAME="COMMENTS">COMMENTS</A><DD>Any additional comments recorded by patch
+</DL>
+</BODY>
+</HTML>

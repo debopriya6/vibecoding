@@ -1,0 +1,20 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - MAIL_PRIORITY_GROUP</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - MAIL_PRIORITY_GROUP</H1>
+A grouping for mail prioritization in quota management.<P>
+<DL>
+<DT><A NAME="MAIL_PRIORITY_GROUP_GID">MAIL_PRIORITY_GROUP_GID</A><DD>Group ID
+<DT><A NAME="PRIORITY_LEVEL">PRIORITY_LEVEL</A><DD>Relative priority for e-mails in the group. A null priority is lower than all others.
+<DT><A NAME="MAIL_PGROUP_PROFILE_GID">MAIL_PGROUP_PROFILE_GID</A><DD>Profile holding the list of notify functions, subjects and contacts associated with this group.
+<DT><A NAME="WARN_PROFILE_GID">WARN_PROFILE_GID</A><DD>A threshold and distribution list for quota warnings.
+<DT><A NAME="BLOCK_PROFILE_GID">BLOCK_PROFILE_GID</A><DD>A threshold and distribution list for quota blocks.
+<DT><A NAME="IS_PERSIST_ON_BLOCK">IS_PERSIST_ON_BLOCK</A><DD>If Y, blocked e-mails should be persisted for later distribution. If N, they are lost with a log warning.
+<DT><A NAME="DROP_PROFILE_GID">DROP_PROFILE_GID</A><DD>A threshold and distribution list for lost e-mails due to flooding the blocked queue.
+<DT><A NAME="IS_ACTIVE">IS_ACTIVE</A><DD>If Y, the group is active and used for mail quotas. Otherwise, the definition is ignored.
+</DL>
+</BODY>
+</HTML>

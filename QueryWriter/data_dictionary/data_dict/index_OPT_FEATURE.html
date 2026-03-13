@@ -1,0 +1,36 @@
+<HTML>
+<HEAD>
+<TITLE>Data Dictionary</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Data Dictionary</H1>
+<TABLE BORDER="0">
+<TR><TD COLSPAN="5"><A NAME="OPT_FEATURE"><STRONG><FONT SIZE="+1">OPT_FEATURE</FONT></STRONG></A>&nbsp;&nbsp;<A HREF="index-defs_OPT_FEATURE.html" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A></TD>
+<TR><TD ALIGN="center"><STRONG>*</STRONG></TD><TD NOWRAP>OPT_FEATURE_GID&nbsp;&nbsp;<A HREF="index-defs_OPT_FEATURE.html#OPT_FEATURE_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>OPT_FEATURE_XID</TD><TD NOWRAP>VARCHAR2(50)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SUMMARY_TRANSLATION_GID&nbsp;&nbsp;<A HREF="index-defs_OPT_FEATURE.html#SUMMARY_TRANSLATION_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_TRANSLATION.html">TRANSLATION</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DESCRIPTION_TRANSLATION_GID&nbsp;&nbsp;<A HREF="index-defs_OPT_FEATURE.html#DESCRIPTION_TRANSLATION_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_TRANSLATION.html">TRANSLATION</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>IS_ENABLED&nbsp;&nbsp;<A HREF="index-defs_OPT_FEATURE.html#IS_ENABLED" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(1)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP>Y/ N</TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>LAST_CHANGE_DATE&nbsp;&nbsp;<A HREF="index-defs_OPT_FEATURE.html#LAST_CHANGE_DATE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>LAST_CHANGE_REASON&nbsp;&nbsp;<A HREF="index-defs_OPT_FEATURE.html#LAST_CHANGE_REASON" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(1000)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SUPPORT_OLD_BEHAVIOR_UNTIL&nbsp;&nbsp;<A HREF="index-defs_OPT_FEATURE.html#SUPPORT_OLD_BEHAVIOR_UNTIL" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(40)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>PRECEDENCE&nbsp;&nbsp;<A HREF="index-defs_OPT_FEATURE.html#PRECEDENCE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>OTM_VERSION&nbsp;&nbsp;<A HREF="index-defs_OPT_FEATURE.html#OTM_VERSION" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>IS_PROMOTED&nbsp;&nbsp;<A HREF="index-defs_OPT_FEATURE.html#IS_PROMOTED" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(1)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP>Y/ N</TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DOMAIN_NAME</TD><TD NOWRAP>VARCHAR2(50)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>INSERT_USER</TD><TD NOWRAP>VARCHAR2(128)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>INSERT_DATE</TD><TD NOWRAP>DATE</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>UPDATE_USER</TD><TD NOWRAP>VARCHAR2(128)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>UPDATE_DATE</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>OTM_RELEASE&nbsp;&nbsp;<A HREF="index-defs_OPT_FEATURE.html#OTM_RELEASE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_OTM_RELEASE.html">OTM_RELEASE</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD COLSPAN="5">&nbsp;</TD>
+<TR><TD COLSPAN="5">Tables that FK into this one:</TD>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_ACTION.html">ACTION</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_AGENT_ACTION.html">AGENT_ACTION</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_OPT_FEATURE_DEPENDENCY.html">OPT_FEATURE_DEPENDENCY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_OPT_FEATURE_PROPERTY.html">OPT_FEATURE_PROPERTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_OPT_FEATURE_URL.html">OPT_FEATURE_URL</A></TD></TR>
+<TR><TD COLSPAN="5">&nbsp;</TD>
+</TABLE></BODY>
+</HTML>

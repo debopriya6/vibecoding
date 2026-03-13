@@ -1,0 +1,45 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - W_OPEN_TENDER_CARRIER_PERF_F</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - W_OPEN_TENDER_CARRIER_PERF_F</H1>
+<DL>
+<DT><A NAME="SOURCE_LOCATION_GID">SOURCE_LOCATION_GID</A><DD>The source location GID.
+<DT><A NAME="DESTINATION_LOCATION_GID">DESTINATION_LOCATION_GID</A><DD>The destination location GID.
+<DT><A NAME="SERVPROV_GID">SERVPROV_GID</A><DD>The service provider GID.
+<DT><A NAME="TRANSPORT_MODE_GID">TRANSPORT_MODE_GID</A><DD>The transport mode GID.
+<DT><A NAME="DW_DATE">DW_DATE</A><DD>The date on which the record was inserted into the data warehouse
+<DT><A NAME="LANE_GID">LANE_GID</A><DD>The lane GID.
+<DT><A NAME="AA_SHIPMENT_GID">AA_SHIPMENT_GID</A><DD>The advanced analytics shipment GID, derived from OTM shipment GID.
+<DT><A NAME="I_TRANSACTION_NO">I_TRANSACTION_NO</A><DD>The transaction number for the tender request.
+<DT><A NAME="TENDER_RECEIVE_DATE">TENDER_RECEIVE_DATE</A><DD>Date on which tender request was first received by the service provider.
+<DT><A NAME="TENDER_RESPOND_DATE">TENDER_RESPOND_DATE</A><DD>Earliest date at which the service provider responded
+<DT><A NAME="TIME_TO_RESPOND">TIME_TO_RESPOND</A><DD>Time to respond in hours
+<DT><A NAME="RESPONSE_RATE">RESPONSE_RATE</A><DD>The rate at which a service provider responds to tender requests.
+<DT><A NAME="AVG_BID_AMOUNT">AVG_BID_AMOUNT</A><DD>The bidding amount(average,if there are multiple bids) of the service provider, in the database default currency unit.
+<DT><A NAME="PERCENT_CHANGE_PICKUP_DATE">PERCENT_CHANGE_PICKUP_DATE</A><DD>Percentage of time that a service provider changes the pickup date.
+<DT><A NAME="PERCENT_CHANGE_SRC_LOCATION">PERCENT_CHANGE_SRC_LOCATION</A><DD>Percentage of time that a service provider changes the source location.
+<DT><A NAME="PERCENT_CHANGE_DEST_LOCATION">PERCENT_CHANGE_DEST_LOCATION</A><DD>Percentage of time that a service provider changes the destination location.
+<DT><A NAME="PERCENT_IS_DIRECT_ROUTE">PERCENT_IS_DIRECT_ROUTE</A><DD>Percentage of time that a service provider offers a direct route.
+<DT><A NAME="TOTAL_TRANSACTIONS">TOTAL_TRANSACTIONS</A><DD>Total transactions received by a service provider.
+<DT><A NAME="TOTAL_ACCEPTED">TOTAL_ACCEPTED</A><DD>Total number of transactions accepted.
+<DT><A NAME="PICKUP_DATE">PICKUP_DATE</A><DD>Original pickup date decided by the planner
+<DT><A NAME="AVG_CONDITIONAL_PICKUP_DATE">AVG_CONDITIONAL_PICKUP_DATE</A><DD>Average of the conditional pickup dates offered by the service provider.
+<DT><A NAME="PERCENT_WON">PERCENT_WON</A><DD>Percent of the bids won by the service provider.
+<DT><A NAME="PERCENT_HAD_BID_OPTIONS">PERCENT_HAD_BID_OPTIONS</A><DD>Percent of time a service provider gives bid options for spot bid.
+<DT><A NAME="AVG_DIFF_FROM_PICKUP_DT_DAYS">AVG_DIFF_FROM_PICKUP_DT_DAYS</A><DD>Average difference in days between the original pickup time and offered pickup time
+<DT><A NAME="AVG_VARIANCE_FROM_WINNING_BID">AVG_VARIANCE_FROM_WINNING_BID</A><DD>Difference between winning bid and the bid offered by the service provider
+<DT><A NAME="TENDER_TYPE">TENDER_TYPE</A><DD>Tender type - open or broadcast.
+<DT><A NAME="PERSPECTIVE">PERSPECTIVE</A><DD>Shipment perspective.
+<DT><A NAME="DEL_IN_OLTP">DEL_IN_OLTP</A><DD>This column determines whether the record is deleted in OLTP or not.
+<DT><A NAME="GLOB_CURR_EXCH_RATE1">GLOB_CURR_EXCH_RATE1</A><DD>Exchange rate (in OTM's global currency 1) of the tender.
+<DT><A NAME="GLOB_CURR_EXCH_RATE2">GLOB_CURR_EXCH_RATE2</A><DD>Exchange rate (in OTM's global currency 2) of the tender.
+<DT><A NAME="GLOB_CURR_EXCH_RATE3">GLOB_CURR_EXCH_RATE3</A><DD>Exchange rate (in OTM's global currency 3) of the tender.
+<DT><A NAME="TENDER_STATUS">TENDER_STATUS</A><DD>Tender Status.
+<DT><A NAME="ROW_WID">ROW_WID</A><DD>Datawarehouse identifier.
+<DT><A NAME="IS_WINNER">IS_WINNER</A><DD>Y if service provider is the winner, N otherwise
+</DL>
+</BODY>
+</HTML>

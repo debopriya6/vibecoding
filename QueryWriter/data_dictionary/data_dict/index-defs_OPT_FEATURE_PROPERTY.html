@@ -1,0 +1,17 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - OPT_FEATURE_PROPERTY</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - OPT_FEATURE_PROPERTY</H1>
+A property instruction associated with an Optional Feature. <P>
+<DL>
+<DT><A NAME="OPT_FEATURE_GID">OPT_FEATURE_GID</A><DD>Optional Feature ID
+<DT><A NAME="PROP_SEQUENCE_NUM">PROP_SEQUENCE_NUM</A><DD>Unique sequence number for property instruction within the feature property set.
+<DT><A NAME="PROPERTY_INSTRUCTION">PROPERTY_INSTRUCTION</A><DD>Type of property instruction
+<DT><A NAME="PROPERTY_NAME">PROPERTY_NAME</A><DD>If instruction is SET or REMOVE, this represents the property key. If instruction is INCLUDE, this represents the Property Set to include. I.e., feature properties can be staged in a full property set reserved for the feature.
+<DT><A NAME="PROPERTY_VALUE">PROPERTY_VALUE</A><DD>If instruction is SET, this represents the value of the property. If INCLUDE, this should either be blank or set to  "sibling". Values in a sibling property set will have the same precedence as if they were declared in the including set.
+</DL>
+</BODY>
+</HTML>

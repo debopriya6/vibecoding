@@ -1,0 +1,27 @@
+<HTML>
+<HEAD>
+<TITLE>Data Dictionary</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Data Dictionary</H1>
+<TABLE BORDER="0">
+<TR><TD COLSPAN="5"><A NAME="CONTACT_COM_METHOD"><STRONG><FONT SIZE="+1">CONTACT_COM_METHOD</FONT></STRONG></A><TR><TD ALIGN="center"><STRONG>*</STRONG></TD><TD NOWRAP>CONTACT_GID&nbsp;&nbsp;<A HREF="index-defs_CONTACT_COM_METHOD.html#CONTACT_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_CONTACT.html">CONTACT</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center"><STRONG>*</STRONG></TD><TD NOWRAP>COM_METHOD_RANK&nbsp;&nbsp;<A HREF="index-defs_CONTACT_COM_METHOD.html#COM_METHOD_RANK" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER(2)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center"><STRONG>*</STRONG></TD><TD NOWRAP>COM_METHOD_GID&nbsp;&nbsp;<A HREF="index-defs_CONTACT_COM_METHOD.html#COM_METHOD_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_COM_METHOD.html">COM_METHOD</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>CALENDAR_GID&nbsp;&nbsp;<A HREF="index-defs_CONTACT_COM_METHOD.html#CALENDAR_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_CALENDAR.html">CALENDAR</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>EXPECTED_RESPONSE_TIME&nbsp;&nbsp;<A HREF="index-defs_CONTACT_COM_METHOD.html#EXPECTED_RESPONSE_TIME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>EXPECTED_RESP_UOM_CODE&nbsp;&nbsp;<A HREF="index-defs_CONTACT_COM_METHOD.html#EXPECTED_RESP_UOM_CODE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(64)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>EXPECTED_RESP_CNV_BASE&nbsp;&nbsp;<A HREF="index-defs_CONTACT_COM_METHOD.html#EXPECTED_RESP_CNV_BASE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>INSERT_USER&nbsp;&nbsp;<A HREF="index-defs_CONTACT_COM_METHOD.html#INSERT_USER" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(128)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>INSERT_DATE&nbsp;&nbsp;<A HREF="index-defs_CONTACT_COM_METHOD.html#INSERT_DATE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>UPDATE_USER&nbsp;&nbsp;<A HREF="index-defs_CONTACT_COM_METHOD.html#UPDATE_USER" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(128)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>UPDATE_DATE&nbsp;&nbsp;<A HREF="index-defs_CONTACT_COM_METHOD.html#UPDATE_DATE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DOMAIN_NAME&nbsp;&nbsp;<A HREF="index-defs_CONTACT_COM_METHOD.html#DOMAIN_NAME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(50)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD COLSPAN="5">&nbsp;</TD>
+<TR><TD COLSPAN="5">&nbsp;</TD>
+<TR><TD COLSPAN="5">Indices:</TD>
+<TR><TD>&nbsp;<TD COLSPAN="4">IX_CCM_CALENDAR_GID (CALENDAR_GID)</TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4">IX_CCM_COM_METHOD_GID (COM_METHOD_GID)</TD></TR>
+</TABLE></BODY>
+</HTML>

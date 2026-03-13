@@ -1,0 +1,28 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - RATE_GEO_COST_GROUP</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - RATE_GEO_COST_GROUP</H1>
+<DL>
+<DT><A NAME="RATE_GEO_COST_GROUP_GID">RATE_GEO_COST_GROUP_GID</A><DD>The GID for the rate cost group. Rate cost groups provide the ability to group separate costs together to produce a final rate.
+<DT><A NAME="RATE_GEO_COST_GROUP_XID">RATE_GEO_COST_GROUP_XID</A><DD>The XID for the rate cost group.
+<DT><A NAME="RATE_GEO_GID">RATE_GEO_GID</A><DD>The GID for the rate record related to the group.
+<DT><A NAME="RATE_GEO_COST_GROUP_SEQ">RATE_GEO_COST_GROUP_SEQ</A><DD>The sequence number used in the UI to display rate groups in order.
+<DT><A NAME="GROUP_NAME">GROUP_NAME</A><DD>The name used to identify the rate group.
+<DT><A NAME="DEFICIT_CALCULATIONS_TYPE">DEFICIT_CALCULATIONS_TYPE</A><DD>Defines the way the rating logic handles unit breaks. When there is a unit break defined for a rate, deficit calculations will make sure that the least expensive rate is selected. For example, if a rate break occurs at 1000 pounds, and an order weighs 999 pounds (with a rate of $15 per pound), then the system will look at the price of shipping at the next highest weight break (1001 pounds at $13 per pound) and apply the cheapest rate. In this example, the least expensive option is to use the 1001 pound rate even though only 999 pounds are being shipped. For details on the types, see rounding and deficit calculations.
+<DT><A NAME="MULTI_RATES_RULE">MULTI_RATES_RULE</A><DD>Determine how costs within this group will be calculated.
+<DT><A NAME="RATE_GROUP_TYPE">RATE_GROUP_TYPE</A><DD>Set to Base to create a base cost or miscellaneous for all other cost types. 
+<DT><A NAME="ROUNDING_TYPE">ROUNDING_TYPE</A><DD>Dictates how numbers are rounded. Select Ceiling to always round up, Floor to always round down, Nearest Interval to round up if it is 5 or greater and down if it is less than 5, or No Rounding to not round at all.
+<DT><A NAME="ROUNDING_INTERVAL">ROUNDING_INTERVAL</A><DD>Specifies what interval to round up or down to. For example, if you want to round up or down to the nearest 1, then you would enter 1 here. If you want to round up or down to the nearest tenth decimal place, then you would enter .1 here.
+<DT><A NAME="ROUNDING_FIELDS_LEVEL">ROUNDING_FIELDS_LEVEL</A><DD>Specifies which fields in the rating process should be rounded. For example, you may only want currency fields rounded.
+<DT><A NAME="ROUNDING_APPLICATION">ROUNDING_APPLICATION</A><DD>Defines when rounding should take place. For example, you may only want rounding to be done on cost calculations.
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="INSERT_USER">INSERT_USER</A><DD>The user ID of the data insert user.
+<DT><A NAME="INSERT_DATE">INSERT_DATE</A><DD>Date and time of data insert.
+<DT><A NAME="UPDATE_USER">UPDATE_USER</A><DD>The user ID of the data update user.
+<DT><A NAME="UPDATE_DATE">UPDATE_DATE</A><DD>Date and time of the most recent data update.
+</DL>
+</BODY>
+</HTML>

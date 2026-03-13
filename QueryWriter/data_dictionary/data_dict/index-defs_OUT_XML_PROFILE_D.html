@@ -1,0 +1,14 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - OUT_XML_PROFILE_D</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - OUT_XML_PROFILE_D</H1>
+This table and OUT_XMl_PROFILE table together specify the outbound xml profiles that can be used to limit the size of xml documents pushed out from gc3 to external systems.  The Out_xml_profile table contains the header record for the profile and defines the "gid" for that profile.  The out_xml_profile_d table provides the details which comprise a given profile.  Each record in the out_xml_profile_d table indicates a specific "chunk" of xml that should be excluded from the outbound document. <P>
+<DL>
+<DT><A NAME="OUT_XML_PROFILE_GID">OUT_XML_PROFILE_GID</A><DD>Reference to parent outbound xml profile.
+<DT><A NAME="XML_BUILDER_GID">XML_BUILDER_GID</A><DD>Reference to row in xml builder table.
+</DL>
+</BODY>
+</HTML>

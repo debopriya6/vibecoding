@@ -1,0 +1,26 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - SQL_EXECUTION</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - SQL_EXECUTION</H1>
+Intermediate table holding summary of customer SQL performance for lookup and analysis.<P>
+<DL>
+<DT><A NAME="SQL_EXECUTION_SEQ">SQL_EXECUTION_SEQ</A><DD>Unique ID for the SQL ID and Type.
+<DT><A NAME="SQL_ID">SQL_ID</A><DD>The SQL ID for the monitored statement.
+<DT><A NAME="TYPE">TYPE</A><DD>The source of any explain plan or performance information: APRIORI - theoretical explain plans; CURSOR - the cursor cache; AWR - the automatic workload repository.
+<DT><A NAME="CATEGORY">CATEGORY</A><DD>The category of the statement.
+<DT><A NAME="USE_CASE">USE_CASE</A><DD>The use case for the statement within its category. (E.g. SAVED_QUERY_GID for saved queries).
+<DT><A NAME="SQL">SQL</A><DD>SQL of the monitored statement.
+<DT><A NAME="SQL_FULL">SQL_FULL</A><DD>Full SQL of the monitored statement.
+<DT><A NAME="TOTAL_ELAPSED_TIME">TOTAL_ELAPSED_TIME</A><DD>Elapsed time for the statement to run. For cursor cache queries, this is the cumulative time since the cursor was placed in cache; for AWR it's the cumulative elapsed time during the snapshots.
+<DT><A NAME="TOTAL_ROWS_PROCESSED">TOTAL_ROWS_PROCESSED</A><DD>The total number of rows processed by the statement. For cursor cache queries, this is the rows processed since the cursor was placed in the cache; for AWR, the rows processed during the snapshots.
+<DT><A NAME="TOTAL_EXECUTIONS">TOTAL_EXECUTIONS</A><DD>The total number of exceptions of the statement. For cursor cache queries, this is the executions since the cursor was placed in the cache; For AWR, the executions during the snapshots.
+<DT><A NAME="AVG_ELAPSED_TIME">AVG_ELAPSED_TIME</A><DD>Average elapsed time per statement execution. For cursor cache statements, this is the average since the cursor was placed in cache; for AWR it's the average during the snapshots.
+<DT><A NAME="AVG_ROWS_PROCESSED">AVG_ROWS_PROCESSED</A><DD>Average rows processed per statement execution for the statement to run. For cursor cache statements, this is the average since the cursor was placed in cache; for AWR it's the average during the snapshots.
+<DT><A NAME="LAST_EXECUTION_TIME">LAST_EXECUTION_TIME</A><DD>For cursor cache queries, the last execution time for the statement. For AWR queries, this is left null.
+<DT><A NAME="HAS_PLAN">HAS_PLAN</A><DD>If Y, the SQL execution has a corresponding explain plan available.
+</DL>
+</BODY>
+</HTML>

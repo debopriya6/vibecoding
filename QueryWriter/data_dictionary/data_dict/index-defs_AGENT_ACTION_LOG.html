@@ -1,0 +1,29 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - AGENT_ACTION_LOG</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - AGENT_ACTION_LOG</H1>
+<DL>
+<DT><A NAME="LOG_SEQUENCE">LOG_SEQUENCE</A><DD>Unique sequence number for agent action log records. 
+<DT><A NAME="ACTION_RUN_SEQUENCE">ACTION_RUN_SEQUENCE</A><DD>A sequence number unique to a single execution of the action. 
+<DT><A NAME="AGENT_RUN_SEQUENCE">AGENT_RUN_SEQUENCE</A><DD>A sequence number unique to the execution of the agent triggering the action. This can be used to query corresponding records in AGENT_LOG.
+<DT><A NAME="AGENT_GID">AGENT_GID</A><DD>The agent holding the action.
+<DT><A NAME="ACTION_FLOW">ACTION_FLOW</A><DD>The agent block (i.e. workflow or error) holding the action.
+<DT><A NAME="ACTION_SEQUENCE">ACTION_SEQUENCE</A><DD>The sequence of the action within the agent block. Note that (AGENT_GID, ACTION_FLOW, ACTION_SEQUENCE) uniquely identify the action and match the PK of the AGENT_ACTION_DETAILS table. 
+<DT><A NAME="STATE">STATE</A><DD>The action state denoted by the log entry. Every action run will have a STARTED entry when the action is published, and a COMPLETED entry when the action process is completed (i.e. all activity associated with the action completes). If an agent action raises an error, an ERROR entry is written as well. 
+<DT><A NAME="TIME">TIME</A><DD>UTC Time of the agent action activity
+<DT><A NAME="LOG_PROCESS_ID">LOG_PROCESS_ID</A><DD>Log Process ID mapping the action execution to the OTM log files. Note that this ID is only guaranteed unique within a 24 hour period. 
+<DT><A NAME="APP_MACHINE_GID">APP_MACHINE_GID</A><DD>The server running the agent action.
+<DT><A NAME="AGENT_DATA_QUERY_TYPE_GID">AGENT_DATA_QUERY_TYPE_GID</A><DD>The data query type of the event that triggered the agent running the action.
+<DT><A NAME="AGENT_BUSINESS_OBJECT">AGENT_BUSINESS_OBJECT</A><DD>The business object of the event that triggered the agent running the action.
+<DT><A NAME="AGENT_ACTION_GID">AGENT_ACTION_GID</A><DD>The agent action being run. Note that this doesn't uniquely specify the action within the agent since the same action may be run multiple times within one agent.
+<DT><A NAME="ACTION_DATA_QUERY_TYPE_GID">ACTION_DATA_QUERY_TYPE_GID</A><DD>The data query type of the action's business object. This may differ from the agent's data query type if run in a DTA or FOR loop.
+<DT><A NAME="ACTION_BUSINESS_OBJECT">ACTION_BUSINESS_OBJECT</A><DD>The action's business object. This may differ from the agent's data query type if run in a DTA or FOR loop.
+<DT><A NAME="RUN_TIME">RUN_TIME</A><DD>For a COMPLETED record, the time (in seconds) between publication of the action of completion of the action process.
+<DT><A NAME="ERROR_MSG">ERROR_MSG</A><DD>For an ERROR record, the exception message causing the error.
+<DT><A NAME="PARTITION_KEY">PARTITION_KEY</A><DD>AGENT_ACTION_LOG must be partitioned for easy data management. A year's worth of data is stored, dropping the oldest week or quarter.
+</DL>
+</BODY>
+</HTML>

@@ -1,0 +1,98 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - QUOTE</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - QUOTE</H1>
+Defines the QUOTE business object<P>
+<DL>
+<DT><A NAME="QUOTE_GID">QUOTE_GID</A><DD>The GID for the quote.
+<DT><A NAME="QUOTE_XID">QUOTE_XID</A><DD>The XID for the quote.
+<DT><A NAME="REQUEST_DATE">REQUEST_DATE</A><DD>The date that you received the request for the quote from the customer. If you leave this field blank, it defaults to the date that the quote is created.
+<DT><A NAME="ISSUE_DATE">ISSUE_DATE</A><DD>The date the quote was sent to the customer.
+<DT><A NAME="EXPIRATION_DATE">EXPIRATION_DATE</A><DD>Identifies the last day the quote is valid.
+<DT><A NAME="ORIGIN_LOCATION_TYPE">ORIGIN_LOCATION_TYPE</A><DD>Type of location for the source location - equivalent to location role. Examples would include: Port, Rail Ramp etc. This limits the location search to these specific types of locations. The default Location Type is Location Code for both the Origin and Destination.
+<DT><A NAME="ORIGIN_LOCATION_GID">ORIGIN_LOCATION_GID</A><DD>The GID for the origin/source location.
+<DT><A NAME="ORIGIN_ADDRESS_LINE1">ORIGIN_ADDRESS_LINE1</A><DD>Origin location address line 1 value.
+<DT><A NAME="ORIGIN_ADDRESS_LINE2">ORIGIN_ADDRESS_LINE2</A><DD>Origin location address line 2 value.
+<DT><A NAME="ORIGIN_ADDRESS_LINE3">ORIGIN_ADDRESS_LINE3</A><DD>Origin location address line 3 value.
+<DT><A NAME="ORIGIN_CITY">ORIGIN_CITY</A><DD>Origin location city value.
+<DT><A NAME="ORIGIN_PROVINCE">ORIGIN_PROVINCE</A><DD>Origin location province value.
+<DT><A NAME="ORIGIN_COUNTRY_CODE3_GID">ORIGIN_COUNTRY_CODE3_GID</A><DD>Origin location country code value.
+<DT><A NAME="ORIGIN_POSTAL_CODE">ORIGIN_POSTAL_CODE</A><DD>Origin location postal code value.
+<DT><A NAME="VIA_ORIGIN_LOCATION_GID">VIA_ORIGIN_LOCATION_GID</A><DD>If applicable, the GID for the origin via location.
+<DT><A NAME="DESTINATION_LOCATION_TYPE">DESTINATION_LOCATION_TYPE</A><DD>Type of location for the destination location - equivalent to location role. Examples would include: Port, Rail Ramp etc. This limits the location search to these specific types of locations. The default Location Type is Location Code for both the Destination and Destination.
+<DT><A NAME="DESTINATION_LOCATION_GID">DESTINATION_LOCATION_GID</A><DD>The GID for the destination location.
+<DT><A NAME="DESTINATION_ADDRESS_LINE1">DESTINATION_ADDRESS_LINE1</A><DD>Destination location address line 1 value.
+<DT><A NAME="DESTINATION_ADDRESS_LINE2">DESTINATION_ADDRESS_LINE2</A><DD>Destination location address line 2 value.
+<DT><A NAME="DESTINATION_ADDRESS_LINE3">DESTINATION_ADDRESS_LINE3</A><DD>Destination location address line 3 value.
+<DT><A NAME="DESTINATION_CITY">DESTINATION_CITY</A><DD>Destination location city value.
+<DT><A NAME="DESTINATION_PROVINCE">DESTINATION_PROVINCE</A><DD>Destination location province value.
+<DT><A NAME="DESTINATION_COUNTRY_CODE3_GID">DESTINATION_COUNTRY_CODE3_GID</A><DD>Destination Location country code value.
+<DT><A NAME="DESTINATION_POSTAL_CODE">DESTINATION_POSTAL_CODE</A><DD>Destination location postal code value.
+<DT><A NAME="VIA_DESTINATION_LOCATION_GID">VIA_DESTINATION_LOCATION_GID</A><DD>Job consolidation type to be used when determining the NFRC rules that may apply to this quote rate inquiry.
+<DT><A NAME="IS_HAZARDOUS">IS_HAZARDOUS</A><DD>Flag indicating if the quote is for a shipment that contains hazardous material.
+<DT><A NAME="PERSPECTIVE">PERSPECTIVE</A><DD>Perspective - buy or sell side.
+<DT><A NAME="QUOTE_OPTION">QUOTE_OPTION</A><DD>Select Optimize, Equipment Groups, or Equipment Configuration.
+Optimize returns quotes that match the search criteria. This is the default setting.
+Equipment Groups limit the search to specific Equipment Groups. When you select this option, an Equipment Group field appears where you can enter or search for an Equipment Group. Use the Save button to enter multiple Equipment Groups.
+Equipment Configuration works like the Equipment Groups option, but it provides you with a field to enter the number of Equipment Groups you require.
+<DT><A NAME="TRANSPORT_MODE_GID">TRANSPORT_MODE_GID</A><DD>The GID for the transport mode to for the quote. Select the mode that you want the master leg of the shipment to be transported on. The values in this drop-down list match the Transport Modes defined in Power Data.
+<DT><A NAME="SERVPROV_GID">SERVPROV_GID</A><DD>The GID for the service provider for the quote. Enter the service provider that you want to use for the master leg of the shipment. The values available in this field match what is defined in the Service Provider Manager.
+<DT><A NAME="AVAILABLE_BY_DATE">AVAILABLE_BY_DATE</A><DD>The date the freight will be available by if the shipment will not be available to ship until a certain date.
+<DT><A NAME="DELIVER_BY_DATE">DELIVER_BY_DATE</A><DD>The date the freight must be delivered by if the shipment must be delivered by a certain date.
+<DT><A NAME="ORIGIN_SEARCH_VALUE">ORIGIN_SEARCH_VALUE</A><DD>Origin rate search value.
+<DT><A NAME="DESTINATION_SEARCH_VALUE">DESTINATION_SEARCH_VALUE</A><DD>Destination rate search value.
+<DT><A NAME="IS_CUSTOMER_RATES_ONLY">IS_CUSTOMER_RATES_ONLY</A><DD>Flag to limit search to customer specific rates only.
+<DT><A NAME="CONSOLIDATION_TYPE_GID">CONSOLIDATION_TYPE_GID</A><DD>Job consolidation type to be used when determining the NFRC rules that may apply to this quote rate inquiry.
+<DT><A NAME="INCO_TERM_GID">INCO_TERM_GID</A><DD>The GID for the Incoterm for the shipment. This can limit the itineraries considered.
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="INSERT_USER">INSERT_USER</A><DD>The user ID of the data insert user.
+<DT><A NAME="INSERT_DATE">INSERT_DATE</A><DD>Date and time of data insert.
+<DT><A NAME="UPDATE_USER">UPDATE_USER</A><DD>The user ID of the data update user.
+<DT><A NAME="UPDATE_DATE">UPDATE_DATE</A><DD>Date and time of the most recent data update.
+<DT><A NAME="ATTRIBUTE1">ATTRIBUTE1</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE2">ATTRIBUTE2</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE3">ATTRIBUTE3</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE4">ATTRIBUTE4</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE5">ATTRIBUTE5</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE6">ATTRIBUTE6</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE7">ATTRIBUTE7</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE8">ATTRIBUTE8</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE9">ATTRIBUTE9</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE10">ATTRIBUTE10</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE11">ATTRIBUTE11</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE12">ATTRIBUTE12</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE13">ATTRIBUTE13</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE14">ATTRIBUTE14</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE15">ATTRIBUTE15</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE16">ATTRIBUTE16</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE17">ATTRIBUTE17</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE18">ATTRIBUTE18</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE19">ATTRIBUTE19</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE20">ATTRIBUTE20</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE_NUMBER1">ATTRIBUTE_NUMBER1</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER2">ATTRIBUTE_NUMBER2</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER3">ATTRIBUTE_NUMBER3</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER4">ATTRIBUTE_NUMBER4</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER5">ATTRIBUTE_NUMBER5</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER6">ATTRIBUTE_NUMBER6</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER7">ATTRIBUTE_NUMBER7</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER8">ATTRIBUTE_NUMBER8</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER9">ATTRIBUTE_NUMBER9</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER10">ATTRIBUTE_NUMBER10</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_DATE1">ATTRIBUTE_DATE1</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE2">ATTRIBUTE_DATE2</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE3">ATTRIBUTE_DATE3</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE4">ATTRIBUTE_DATE4</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE5">ATTRIBUTE_DATE5</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE6">ATTRIBUTE_DATE6</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE7">ATTRIBUTE_DATE7</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE8">ATTRIBUTE_DATE8</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE9">ATTRIBUTE_DATE9</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE10">ATTRIBUTE_DATE10</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="MARKED_FOR_PURGE">MARKED_FOR_PURGE</A><DD>This column will identifies the rows which will be purged.
+</DL>
+</BODY>
+</HTML>

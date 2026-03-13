@@ -1,0 +1,27 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - RATE_GEO_STOPS</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - RATE_GEO_STOPS</H1>
+More granular than RATE_OFFERING_STOPS, this table indicates the number of stops that are included in the rate before the carrier starts to charge extra.  While RATE_OFFERING_STOPS has this information for a contract in general, this table relates the information to a particular geo (lane).<P>
+<DL>
+<DT><A NAME="RATE_GEO_GID">RATE_GEO_GID</A><DD>The GID for the rate geo.
+<DT><A NAME="LOW_STOP">LOW_STOP</A><DD>Stop off charges are typically defined for truckload rates. In most cases, the base rate includes the pickup stop and the first delivery stop. The rate may also support the option of performing addition stops, but at an additional per stop charge. The additional per stop charges are often specified in a ranges i.e., for stops 3 to 5 the per stop charge is X for stops 6 to 7 the per stop charge is Y per stop.
+The low stop fields defines the low end of the range for stop off charges.
+
+<DT><A NAME="HIGH_STOP">HIGH_STOP</A><DD>Stop off charges are typically defined for truckload rates. In most cases, the base rate includes the pickup stop and the first delivery stop. The rate may also support the option of performing addition stops, but at an additional per stop charge. The additional per stop charges are often specified in a ranges i.e., for stops 3 to 5 the per stop charge is X for stops 6 to 7 the per stop charge is Y per stop.
+The high stop field defines the high end of the range for stop off charges.
+
+<DT><A NAME="PER_STOP_COST">PER_STOP_COST</A><DD>The per stop charge for the low high range being defined.
+<DT><A NAME="PER_STOP_COST_GID">PER_STOP_COST_GID</A><DD>The GID for the per stop cost.
+<DT><A NAME="PER_STOP_COST_BASE">PER_STOP_COST_BASE</A><DD>The per stop cost in base units.
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="INSERT_USER">INSERT_USER</A><DD>The user ID of the data insert user.
+<DT><A NAME="INSERT_DATE">INSERT_DATE</A><DD>Date and time of data insert.
+<DT><A NAME="UPDATE_USER">UPDATE_USER</A><DD>The user ID of the data update user.
+<DT><A NAME="UPDATE_DATE">UPDATE_DATE</A><DD>Date and time of the most recent data update.
+</DL>
+</BODY>
+</HTML>

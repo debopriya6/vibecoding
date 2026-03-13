@@ -1,0 +1,23 @@
+<HTML>
+<HEAD>
+<TITLE>Data Dictionary</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Data Dictionary</H1>
+<TABLE BORDER="0">
+<TR><TD COLSPAN="5"><A NAME="GTM_TA_PARTNER"><STRONG><FONT SIZE="+1">GTM_TA_PARTNER</FONT></STRONG></A><TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DOMAIN_NAME&nbsp;&nbsp;<A HREF="index-defs_GTM_TA_PARTNER.html#DOMAIN_NAME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(50)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>INSERT_USER&nbsp;&nbsp;<A HREF="index-defs_GTM_TA_PARTNER.html#INSERT_USER" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(128)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>INSERT_DATE&nbsp;&nbsp;<A HREF="index-defs_GTM_TA_PARTNER.html#INSERT_DATE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>UPDATE_USER&nbsp;&nbsp;<A HREF="index-defs_GTM_TA_PARTNER.html#UPDATE_USER" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(128)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>UPDATE_DATE&nbsp;&nbsp;<A HREF="index-defs_GTM_TA_PARTNER.html#UPDATE_DATE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center"><STRONG>*</STRONG></TD><TD NOWRAP>TA_PARTNER_SEQ_NO&nbsp;&nbsp;<A HREF="index-defs_GTM_TA_PARTNER.html#TA_PARTNER_SEQ_NO" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center"><STRONG>*</STRONG></TD><TD NOWRAP>GTM_TRADE_AGREEMENT_GID&nbsp;&nbsp;<A HREF="index-defs_GTM_TA_PARTNER.html#GTM_TRADE_AGREEMENT_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_GTM_TRADE_AGREEMENT.html">GTM_TRADE_AGREEMENT</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>REGION_GID&nbsp;&nbsp;<A HREF="index-defs_GTM_TA_PARTNER.html#REGION_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_REGION.html">REGION</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>COUNTRY_CODE3_GID&nbsp;&nbsp;<A HREF="index-defs_GTM_TA_PARTNER.html#COUNTRY_CODE3_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_COUNTRY_CODE.html">COUNTRY_CODE</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD COLSPAN="5">&nbsp;</TD>
+<TR><TD COLSPAN="5">&nbsp;</TD>
+<TR><TD COLSPAN="5">Index:</TD>
+<TR><TD>&nbsp;<TD COLSPAN="4">UK_GTM_TA_REGION_COUNTRY (GTM_TRADE_AGREEMENT_GIDREGION_GIDCOUNTRY_CODE3_GID)</TD></TR>
+</TABLE></BODY>
+</HTML>

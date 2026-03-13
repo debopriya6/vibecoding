@@ -1,0 +1,14 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - LNM_DATARULE_INSTANCE</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - LNM_DATARULE_INSTANCE</H1>
+Data rule instance, with parameter values specified.<P>
+<DL>
+<DT><A NAME="RULE_INSTANCE_GROUP">RULE_INSTANCE_GROUP</A><DD>Usability grouping for data rule instance.
+<DT><A NAME="JAVA_RULE_PARAMETERS">JAVA_RULE_PARAMETERS</A><DD>For JAVA rule type, parameters are specified by the API. Rather than store the parameters in LNM_DATA_RULE_INST_PARAM, where we have no FK into LNM_DATA_RULE_PARAMETER, we store all parameters in a Unix-style command line. It takes the form: -paramName1 paramOp1:paramValue1 -paramName2 paramOp2:paramValue2 ... 
+</DL>
+</BODY>
+</HTML>

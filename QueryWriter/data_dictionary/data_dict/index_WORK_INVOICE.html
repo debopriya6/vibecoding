@@ -1,0 +1,36 @@
+<HTML>
+<HEAD>
+<TITLE>Data Dictionary</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Data Dictionary</H1>
+<TABLE BORDER="0">
+<TR><TD COLSPAN="5"><A NAME="WORK_INVOICE"><STRONG><FONT SIZE="+1">WORK_INVOICE</FONT></STRONG></A>&nbsp;&nbsp;<A HREF="index-defs_WORK_INVOICE.html" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A></TD>
+<TR><TD ALIGN="center"><STRONG>*</STRONG></TD><TD NOWRAP>WORK_INVOICE_GID&nbsp;&nbsp;<A HREF="index-defs_WORK_INVOICE.html#WORK_INVOICE_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>WORK_INVOICE_XID&nbsp;&nbsp;<A HREF="index-defs_WORK_INVOICE.html#WORK_INVOICE_XID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(50)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>WORK_INVOICE_NUMBER&nbsp;&nbsp;<A HREF="index-defs_WORK_INVOICE.html#WORK_INVOICE_NUMBER" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DRIVER_GID&nbsp;&nbsp;<A HREF="index-defs_WORK_INVOICE.html#DRIVER_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_DRIVER.html">DRIVER</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SECONDARY_DRIVER_GID&nbsp;&nbsp;<A HREF="index-defs_WORK_INVOICE.html#SECONDARY_DRIVER_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_DRIVER.html">DRIVER</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DATE_SENT&nbsp;&nbsp;<A HREF="index-defs_WORK_INVOICE.html#DATE_SENT" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>REVENUE&nbsp;&nbsp;<A HREF="index-defs_WORK_INVOICE.html#REVENUE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>REVENUE_CURRENCY_GID&nbsp;&nbsp;<A HREF="index-defs_WORK_INVOICE.html#REVENUE_CURRENCY_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_CURRENCY.html">CURRENCY</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>REVENUE_BASE&nbsp;&nbsp;<A HREF="index-defs_WORK_INVOICE.html#REVENUE_BASE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>MARKED_FOR_PURGE&nbsp;&nbsp;<A HREF="index-defs_WORK_INVOICE.html#MARKED_FOR_PURGE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(1)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP>Y/N</TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DOMAIN_NAME&nbsp;&nbsp;<A HREF="index-defs_WORK_INVOICE.html#DOMAIN_NAME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(50)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>INSERT_USER&nbsp;&nbsp;<A HREF="index-defs_WORK_INVOICE.html#INSERT_USER" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(128)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>INSERT_DATE&nbsp;&nbsp;<A HREF="index-defs_WORK_INVOICE.html#INSERT_DATE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>UPDATE_USER&nbsp;&nbsp;<A HREF="index-defs_WORK_INVOICE.html#UPDATE_USER" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(128)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>UPDATE_DATE&nbsp;&nbsp;<A HREF="index-defs_WORK_INVOICE.html#UPDATE_DATE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD COLSPAN="5">&nbsp;</TD>
+<TR><TD COLSPAN="5">Tables that FK into this one:</TD>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_WORK_INVOICE_ACTIVITY.html">WORK_INVOICE_ACTIVITY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_WORK_INVOICE_SHIPMENT_JOIN.html">WORK_INVOICE_SHIPMENT_JOIN</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_WORK_INVOICE_STATUS.html">WORK_INVOICE_STATUS</A></TD></TR>
+<TR><TD COLSPAN="5">&nbsp;</TD>
+<TR><TD COLSPAN="5">Indices:</TD>
+<TR><TD>&nbsp;<TD COLSPAN="4">IX_WI_SEC_DRIVER_GID (SECONDARY_DRIVER_GID)</TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4">IX_WORK_INVOICE_DRIVER_GID (DRIVER_GID)</TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4">IX_WORK_INVOICE_INSERT_DATE (INSERT_DATE)</TD></TR>
+</TABLE></BODY>
+</HTML>

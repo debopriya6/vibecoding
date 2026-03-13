@@ -1,0 +1,28 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - INVOICE_SPLIT_RULE</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - INVOICE_SPLIT_RULE</H1>
+Invoice_Split_Rule table contains the rules which are used to split Invoices/Bills into multiple invoices or bills for a single shipment. Invoice_Split_Rule table will define one of the valid ways that we can look at a shipment (buy or sell) and generate multiple bills or invoices from it based on the split rule that is being used.<P>
+<DL>
+<DT><A NAME="INVOICE_SPLIT_RULE_GID">INVOICE_SPLIT_RULE_GID</A><DD>INVOICE_SPLIT_RULE_GID is the unique identifier for the INVOICE_SPLIT_RULE
+<DT><A NAME="INVOICE_SPLIT_RULE_XID">INVOICE_SPLIT_RULE_XID</A><DD>INVOICE_SPLIT_RULE_XID is the unique external identifier for the INVOICE_SPLIT_RULE
+<DT><A NAME="INVOICE_SPLIT_RULE_NAME">INVOICE_SPLIT_RULE_NAME</A><DD>INVOICE_SPLIT_RULE_NAME contains the name of the rule for splitting invoice.
+<DT><A NAME="INVOICE_SPLIT_RULE_DESC">INVOICE_SPLIT_RULE_DESC</A><DD>INVOICE_SPLIT_RULE_DESC contains the description about split rule.
+<DT><A NAME="INVOICE_SPLIT_RULE_TYPE">INVOICE_SPLIT_RULE_TYPE</A><DD>INVOICE_SPLIT_RULE_TYPE indicates whether this RULE is applicable for a bill or an invoice (valid values are I or B)
+<DT><A NAME="INVOICE_SPLIT_RULE_CRITERIA">INVOICE_SPLIT_RULE_CRITERIA</A><DD>Defines the criterion which is the basis for splitting the invoice. Valid inputs are:L,T,A,O,R,B; L represents - PER COST LINE, T represents -  PER COST TYPE, A represents - PER ACCESORIAL.,O represents - PER ORDER ALLOCATION, R represents - PER ORDER RELEASE LINE ALLOCATION, B represents - PER ORDERBASE LINE ALLOCATION 
+<DT><A NAME="IS_ACTIVE">IS_ACTIVE</A><DD>Indicates whether this rule is active or not.
+<DT><A NAME="DT_CONFIG_GID">DT_CONFIG_GID</A><DD>Data transfer configuration ID, which will be used to copy data from one entity to other.
+<DT><A NAME="EFFECTIVE_DATE">EFFECTIVE_DATE</A><DD>Date from which this rule will be effective.
+<DT><A NAME="EXPIRATION_DATE">EXPIRATION_DATE</A><DD>Expiry date of the rule.
+<DT><A NAME="PRIORITY_SEQUENCE">PRIORITY_SEQUENCE</A><DD>It will help in selecting rule when multiple matches are available.
+<DT><A NAME="BILL_TO_PARTY_ASSIGNMENT_GID">BILL_TO_PARTY_ASSIGNMENT_GID</A><DD>The bill to party assignment ID associated with this rule. 
+<DT><A NAME="MATCH_RULE_CONSTRAINT_SET_GID">MATCH_RULE_CONSTRAINT_SET_GID</A><DD>Constraint Set ID which is used for matching the rule.
+<DT><A NAME="LINE_C_CONSTRAINT_SET_GID">LINE_C_CONSTRAINT_SET_GID</A><DD>Constraint Set ID, used for grouping of invoice lineItems.
+<DT><A NAME="INVOICE_LINE_ORIGIN">INVOICE_LINE_ORIGIN</A><DD>It specifies the basis of invoice generation. Valid inputs are:L,O,R,B; L represents - PER COST LINE, O represents - PER ORDER ALLOCATION, R represents - PER ORDER RELEASE LINE ALLOCATION, B represents - PER ORDERBASE LINE ALLOCATION
+<DT><A NAME="LINE_AGGR_CONSTRAINT_SET_GID">LINE_AGGR_CONSTRAINT_SET_GID</A><DD>Constraint Set ID. The constraint set ID is used for aggregating the invoice line items.
+</DL>
+</BODY>
+</HTML>

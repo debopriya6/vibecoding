@@ -1,0 +1,91 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - S_SHIP_UNIT</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - S_SHIP_UNIT</H1>
+This table stores the shipment ship unit information. This table was added to identify the actual shipment ship unit as opposed to order release ship unit (in earlier versions of GC3).<P>
+<DL>
+<DT><A NAME="S_SHIP_UNIT_GID">S_SHIP_UNIT_GID</A><DD>The GID for the ship unit associated to a shipment.
+<DT><A NAME="S_SHIP_UNIT_XID">S_SHIP_UNIT_XID</A><DD>The XID for the ship unit associated to a shipment.
+<DT><A NAME="TRANSPORT_HANDLING_UNIT_GID">TRANSPORT_HANDLING_UNIT_GID</A><DD>The transport handling unit identifier defined for the ship unit. Examples are a box and a pallet.
+<DT><A NAME="UNIT_LENGTH">UNIT_LENGTH</A><DD>The length of each shipment ship unit. If this row represents 20 of the same ship units, the total length is 20 x unit length.
+<DT><A NAME="UNIT_LENGTH_UOM_CODE">UNIT_LENGTH_UOM_CODE</A><DD>Unit of measure for the unit length column.
+<DT><A NAME="UNIT_LENGTH_BASE">UNIT_LENGTH_BASE</A><DD>The unit length in base units.
+<DT><A NAME="UNIT_WIDTH">UNIT_WIDTH</A><DD>The width of each shipment ship unit. Each row may represent the ship unit count number of same ship units. If this field is null or is 0, the weight of this shipment ship unit is computed as the total of container weight from its ship unit specification and the weight of its shipment ship unit lines.
+<DT><A NAME="UNIT_WIDTH_UOM_CODE">UNIT_WIDTH_UOM_CODE</A><DD>Unit of measure for the unit width.
+<DT><A NAME="UNIT_WIDTH_BASE">UNIT_WIDTH_BASE</A><DD>The unit width in base units.
+<DT><A NAME="UNIT_HEIGHT">UNIT_HEIGHT</A><DD>The height of each shipment ship unit. If this row represents the 20 same ship units, the total height is 20 x unit height.
+<DT><A NAME="UNIT_HEIGHT_UOM_CODE">UNIT_HEIGHT_UOM_CODE</A><DD>The unit of measure for unit height column.
+<DT><A NAME="UNIT_HEIGHT_BASE">UNIT_HEIGHT_BASE</A><DD>The unit height in base units.
+<DT><A NAME="UNIT_WEIGHT">UNIT_WEIGHT</A><DD>The weight of the ship unit.
+<DT><A NAME="UNIT_WEIGHT_UOM_CODE">UNIT_WEIGHT_UOM_CODE</A><DD>The unit of measure for the unit weight.
+<DT><A NAME="UNIT_WEIGHT_BASE">UNIT_WEIGHT_BASE</A><DD>The unit weight in base units.
+<DT><A NAME="UNIT_VOLUME">UNIT_VOLUME</A><DD>The volume of each shipment ship unit. Each row may represent the ship unit count number of same ship units. If this field is null or is 0, the volume of this shipment ship unit is computed as the total of container volume from its ship unit specification and the volume of its shipment ship unit lines.
+<DT><A NAME="UNIT_VOLUME_UOM_CODE">UNIT_VOLUME_UOM_CODE</A><DD>The unit of measure for the unit volume.
+<DT><A NAME="UNIT_VOLUME_BASE">UNIT_VOLUME_BASE</A><DD>The unit volume in base units.
+<DT><A NAME="FLEX_COMMODITY_CODE">FLEX_COMMODITY_CODE</A><DD>The user-defined commodity code for the item. For example HTS, SITC, STCC, NMFC, etc.
+<DT><A NAME="FLEX_COMMODITY_QUAL_GID">FLEX_COMMODITY_QUAL_GID</A><DD>A GID to define the type of the commodity code. For example HTS, SITC, STCC, NMFC etc.
+<DT><A NAME="IS_SPLITABLE">IS_SPLITABLE</A><DD>A true or false value to define whether the ship unit can be split when creating the shipments.
+<DT><A NAME="SHIP_UNIT_COUNT">SHIP_UNIT_COUNT</A><DD>Ship units that have the same dimension/weight and contents are represented as one row in the SHIP_UNIT table. SHIP_UNIT_COUNT is the number of these ship units.
+<DT><A NAME="EARLY_PICKUP_DATE">EARLY_PICKUP_DATE</A><DD>The early pickup date defined for the ship unit
+<DT><A NAME="RECEIVED_WEIGHT">RECEIVED_WEIGHT</A><DD>The received gross weight of the shipment ship unit. It can be entered as a stop debrief. Used for reporting purposes.
+<DT><A NAME="RECEIVED_WEIGHT_UOM">RECEIVED_WEIGHT_UOM</A><DD>The received gross weight unit of measure.
+<DT><A NAME="RECEIVED_WEIGHT_BASE">RECEIVED_WEIGHT_BASE</A><DD>The received gross weight in the base unit of measure.
+<DT><A NAME="RECEIVED_VOLUME">RECEIVED_VOLUME</A><DD>The received volume of the shipment ship unit. It can be entered as a stop debrief. Used for reporting purposes.
+<DT><A NAME="RECEIVED_VOLUME_UOM">RECEIVED_VOLUME_UOM</A><DD>The received volume unit of measure.
+<DT><A NAME="RECEIVED_VOLUME_BASE">RECEIVED_VOLUME_BASE</A><DD>The received volume in the base unit of measure.
+<DT><A NAME="RECEIVED_SHIP_UNIT_COUNT">RECEIVED_SHIP_UNIT_COUNT</A><DD>The received item package count. It can be entered as a stop debrief.
+<DT><A NAME="SHIP_UNIT_GID">SHIP_UNIT_GID</A><DD>The GID for the order release ship unit that is associated to this shipment ship unit.
+<DT><A NAME="UNIT_NET_WEIGHT">UNIT_NET_WEIGHT</A><DD>The unit net weight of the goods contained in the shipment ship unit.
+<DT><A NAME="UNIT_NET_WEIGHT_UOM_CODE">UNIT_NET_WEIGHT_UOM_CODE</A><DD>The unit net weight unit of measure.
+<DT><A NAME="UNIT_NET_WEIGHT_BASE">UNIT_NET_WEIGHT_BASE</A><DD>The unit net weight in the base unit of measure.
+<DT><A NAME="UNIT_NET_VOLUME">UNIT_NET_VOLUME</A><DD>The unit net volume of the goods contained in the shipment ship unit.
+<DT><A NAME="UNIT_NET_VOLUME_UOM_CODE">UNIT_NET_VOLUME_UOM_CODE</A><DD>The unit net volume unit of measure.
+<DT><A NAME="UNIT_NET_VOLUME_BASE">UNIT_NET_VOLUME_BASE</A><DD>The unit net volume in the base unit of measure.
+<DT><A NAME="RECEIVED_NET_WEIGHT">RECEIVED_NET_WEIGHT</A><DD>The received net weight of the shipment ship unit. It can be entered as a stop debrief. Used for reporting purposes.
+<DT><A NAME="RECEIVED_NET_WEIGHT_UOM_CODE">RECEIVED_NET_WEIGHT_UOM_CODE</A><DD>The received net weight unit of measure.
+<DT><A NAME="RECEIVED_NET_WEIGHT_BASE">RECEIVED_NET_WEIGHT_BASE</A><DD>The received net weight in the base unit of measure.
+<DT><A NAME="RECEIVED_NET_VOLUME">RECEIVED_NET_VOLUME</A><DD>The received net volume of the shipment ship unit. It can be entered as a stop debrief. Used for reporting purposes.
+<DT><A NAME="RECEIVED_NET_VOLUME_UOM_CODE">RECEIVED_NET_VOLUME_UOM_CODE</A><DD>The received net volume unit of measure.
+<DT><A NAME="RECEIVED_NET_VOLUME_BASE">RECEIVED_NET_VOLUME_BASE</A><DD>The Received net volume in the base unit of measure.
+<DT><A NAME="CORE_DIAMETER">CORE_DIAMETER</A><DD>For cylindrical objects, this defines the diameter of the core.
+<DT><A NAME="CORE_DIAMETER_UOM_CODE">CORE_DIAMETER_UOM_CODE</A><DD>For cylindrical objects, unit of measure for the diameter of the core.
+<DT><A NAME="CORE_DIAMETER_BASE">CORE_DIAMETER_BASE</A><DD>For cylindrical objects, the base value of the diameter of the core.
+<DT><A NAME="UNIT_DIAMETER">UNIT_DIAMETER</A><DD>For cylindrical objects, this defines the diameter of the ship unit.
+<DT><A NAME="UNIT_DIAMETER_UOM_CODE">UNIT_DIAMETER_UOM_CODE</A><DD>For cylindrical objects, the diameter of the ship unit unit of measure.
+<DT><A NAME="UNIT_DIAMETER_BASE">UNIT_DIAMETER_BASE</A><DD>For cylindrical objects, the base value of the diameter of the core. For cylindrical objects, the base value of the diameter.
+<DT><A NAME="TAG_1">TAG_1</A><DD>A flexible field to contain informational data that has been copied from the order to the shipment.
+<DT><A NAME="TAG_2">TAG_2</A><DD>A flexible field to contain informational data that has been copied from the order to the shipment.
+<DT><A NAME="TAG_3">TAG_3</A><DD>A flexible field to contain informational data that has been copied from the order to the shipment.
+<DT><A NAME="TAG_4">TAG_4</A><DD>A flexible field to contain informational data that has been copied from the order to the shipment.
+<DT><A NAME="T_SHIP_UNIT_GID">T_SHIP_UNIT_GID</A><DD>A GID for the order release ship unit.
+<DT><A NAME="IS_COUNT_SPLITTABLE">IS_COUNT_SPLITTABLE</A><DD>Indicates whether the ship unit can be split on the count boundaries when planning during container optimization.
+<DT><A NAME="TOTAL_GROSS_WEIGHT">TOTAL_GROSS_WEIGHT</A><DD>The total gross weight of the shipment ship unit (transport handling unit + lines).
+<DT><A NAME="TOTAL_GROSS_WEIGHT_BASE">TOTAL_GROSS_WEIGHT_BASE</A><DD>The total gross weight unit of measure.
+<DT><A NAME="TOTAL_GROSS_WEIGHT_UOM_CODE">TOTAL_GROSS_WEIGHT_UOM_CODE</A><DD>The total gross weight in the base unit of measure.
+<DT><A NAME="TOTAL_GROSS_VOLUME">TOTAL_GROSS_VOLUME</A><DD>The total gross volume of the shipment ship unit (transport handling unit + lines).
+<DT><A NAME="TOTAL_GROSS_VOLUME_BASE">TOTAL_GROSS_VOLUME_BASE</A><DD>The total gross volume unit of measure.
+<DT><A NAME="TOTAL_GROSS_VOLUME_UOM_CODE">TOTAL_GROSS_VOLUME_UOM_CODE</A><DD>The total gross volume in the base unit of measure.
+<DT><A NAME="MARKED_FOR_PURGE">MARKED_FOR_PURGE</A><DD>A Boolean field. When it is set to "Y", this row and its child data will be purged.
+<DT><A NAME="RANGE_START">RANGE_START</A><DD>The range start value associated with the ship unit to handle the case where the ship unit count is >1 signifying that there are multiple instances of this record.
+<DT><A NAME="RANGE_END">RANGE_END</A><DD>The range end value associated with the ship unit to handle the case where the ship unit count is >1 signifying that there are multiple instances of this record.
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="INSERT_USER">INSERT_USER</A><DD>The user ID of the data insert user.
+<DT><A NAME="INSERT_DATE">INSERT_DATE</A><DD>Date and time of data insert.
+<DT><A NAME="UPDATE_USER">UPDATE_USER</A><DD>The user ID of the data update user.
+<DT><A NAME="UPDATE_DATE">UPDATE_DATE</A><DD>Date and time of the most recent data update.
+<DT><A NAME="RELEASE_METHOD_GID">RELEASE_METHOD_GID</A><DD>The release method (order configuration identifier) associated with defining this ship unit. It specifies such attributes as if the ship unit weight is calculated from the ship unit line weight.
+<DT><A NAME="IS_ALLOW_REPACK">IS_ALLOW_REPACK</A><DD>If this flag is set to false, when planning order movement that contains this ship unit or combine shipments that contains this shipment ship unit, the shipment ship unit building process will not repack this ship unit. 
+<DT><A NAME="TOTAL_LOADING_SPLIT_WEIGHT">TOTAL_LOADING_SPLIT_WEIGHT</A><DD>Defines the total loading split weight if the ship unit can be split to load into the equipment.
+<DT><A NAME="TOTAL_LS_WEIGHT_BASE">TOTAL_LS_WEIGHT_BASE</A><DD>The total loading split weight unit of measure.
+<DT><A NAME="TOTAL_LS_WEIGHT_UOM_CODE">TOTAL_LS_WEIGHT_UOM_CODE</A><DD>The total loading split weight in the base unit of measure.
+<DT><A NAME="TOTAL_LOADING_SPLIT_VOLUME">TOTAL_LOADING_SPLIT_VOLUME</A><DD>Defines the total loading split volume if the ship unit can be split to load into the equipment.
+<DT><A NAME="TOTAL_LS_VOLUME_BASE">TOTAL_LS_VOLUME_BASE</A><DD>The total loading split volume unit of measure.
+<DT><A NAME="TOTAL_LS_VOLUME_UOM_CODE">TOTAL_LS_VOLUME_UOM_CODE</A><DD>The total loading split volume in the base unit of measure.
+<DT><A NAME="PRIORITY">PRIORITY</A><DD>Defines the priority associated with ship unit.
+<DT><A NAME="IS_FIXED_ERU_COUNT">IS_FIXED_ERU_COUNT</A><DD>Indicates whether the ERU defined on shipment ship unit is used or the ERU is derived from the order. A null value means N.
+</DL>
+</BODY>
+</HTML>

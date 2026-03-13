@@ -1,0 +1,37 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - LNM_SHIPMENT_STOP</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - LNM_SHIPMENT_STOP</H1>
+<DL>
+<DT><A NAME="SHIPMENT_GID">SHIPMENT_GID</A><DD>GC3 Global identifier for the entity. Is created by concatenating Domain Name,"." and XID.
+<DT><A NAME="STOP_NUM">STOP_NUM</A><DD>This field defines the stop number within the shipment. Stop Num = 1 is the Pickup stop, and the max (Stop Num) for a shipment is the delivery stop.
+<DT><A NAME="LOCATION_GID">LOCATION_GID</A><DD>A unique identifier to define the locations withing GC3. The gid contains the domain portion.
+<DT><A NAME="STOP_TYPE">STOP_TYPE</A><DD>Define the type of this stop.
+<DT><A NAME="PLANNED_ARRIVAL">PLANNED_ARRIVAL</A><DD>The planned date and time of arrival at the stop.
+<DT><A NAME="PLANNED_DEPARTURE">PLANNED_DEPARTURE</A><DD>The planned departure date and time at the stop.
+<DT><A NAME="IS_FIXED_DISTANCE">IS_FIXED_DISTANCE</A><DD>When set to Y, indicates the existence of a user-entered value for the dis_from_prev_stop field
+<DT><A NAME="IS_MOTHER_VESSEL">IS_MOTHER_VESSEL</A><DD>Desginating a leg as mother vessel to automatically populated header.
+<DT><A NAME="DRIVER_NON_PAYABLE">DRIVER_NON_PAYABLE</A><DD>Allows the user to specify that stop is payable or not.
+<DT><A NAME="WAIT_TIME">WAIT_TIME</A><DD>The time the truck or the transportation mode has to wait at the stop.
+<DT><A NAME="WAIT_TIME_UOM_CODE">WAIT_TIME_UOM_CODE</A><DD>Unit of measure for WAIT_TIME column.
+<DT><A NAME="WAIT_TIME_BASE">WAIT_TIME_BASE</A><DD>WAIT_TIME in base units.
+<DT><A NAME="REST_TIME">REST_TIME</A><DD>The time the truck or the transportation mode should take for rest at the stop.
+<DT><A NAME="REST_TIME_UOM_CODE">REST_TIME_UOM_CODE</A><DD>Unit of measure for REST_TIME column.
+<DT><A NAME="REST_TIME_BASE">REST_TIME_BASE</A><DD>REST_TIME in base units.
+<DT><A NAME="DRIVE_TIME">DRIVE_TIME</A><DD>The drive time to teh stop from the last stop.
+<DT><A NAME="DRIVE_TIME_UOM_CODE">DRIVE_TIME_UOM_CODE</A><DD>Unit of measure for DRIVE_TIME column.
+<DT><A NAME="DRIVE_TIME_BASE">DRIVE_TIME_BASE</A><DD>DRIVE_TIME in base units.
+<DT><A NAME="DIST_FROM_PREV_STOP">DIST_FROM_PREV_STOP</A><DD>The distance from the last stop.
+<DT><A NAME="DIST_FROM_PREV_STOP_UOM_CODE">DIST_FROM_PREV_STOP_UOM_CODE</A><DD>Unit of measure for DIST_FROM_PREV_STOP column.
+<DT><A NAME="DIST_FROM_PREV_STOP_BASE">DIST_FROM_PREV_STOP_BASE</A><DD>DIST_FROM_PREV_STOP in base units.
+<DT><A NAME="ACTIVITY_TIME">ACTIVITY_TIME</A><DD>The time spent at the stop for pickup or delivery.
+<DT><A NAME="ACTIVITY_TIME_UOM_CODE">ACTIVITY_TIME_UOM_CODE</A><DD>Unit of measure for ACTIVITY_TIME column.
+<DT><A NAME="ACTIVITY_TIME_BASE">ACTIVITY_TIME_BASE</A><DD>ACTIVITY_TIME in base units.
+<DT><A NAME="ACCESSORIAL_TIME">ACCESSORIAL_TIME</A><DD>The sum of fixed_accessorial_time for a particular stop.
+<DT><A NAME="ARBITRARY_TYPE">ARBITRARY_TYPE</A><DD>SOURCE or DEST to indicate the type of arbitrary. If null, this stop is not an arbitrary.
+</DL>
+</BODY>
+</HTML>

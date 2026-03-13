@@ -1,0 +1,20 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - E_LOAD_LOG</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - E_LOAD_LOG</H1>
+This table stores the datetime when the tables were last loaded.<P>
+<DL>
+<DT><A NAME="APPLICATION_GID">APPLICATION_GID</A><DD>Currently this will have a value of GC3. In future we colud be loading data from other user aplications.
+<DT><A NAME="TABLE_NAME">TABLE_NAME</A><DD>Advanced analytics table name.
+<DT><A NAME="LOAD_TIME">LOAD_TIME</A><DD>The last load run time.
+<DT><A NAME="LOAD_STATUS">LOAD_STATUS</A><DD>The status of the load run. Valid values are 'SUCCESS', 'ERROR'
+<DT><A NAME="ERROR_MESSAGE">ERROR_MESSAGE</A><DD>The Oracle error message, if the status was 'ERROR'.
+<DT><A NAME="NUM_OF_RECORDS">NUM_OF_RECORDS</A><DD>Number of records loaded during the last load run.
+<DT><A NAME="ETL_LOAD_TYPE">ETL_LOAD_TYPE</A><DD>Flag to differentiate if the ETL was standard or the lookback type.
+<DT><A NAME="EXTENDED_LOG">EXTENDED_LOG</A><DD>Stores the error message displayed in the ODI operator log.
+</DL>
+</BODY>
+</HTML>

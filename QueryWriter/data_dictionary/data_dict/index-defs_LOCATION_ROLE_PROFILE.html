@@ -1,0 +1,55 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - LOCATION_ROLE_PROFILE</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - LOCATION_ROLE_PROFILE</H1>
+Detail information about the location role(s). The detail information consists of the minimum stop time at the location, location hours per role. For e.g., the location time for the loading zone can be 8 AM to 5 PM but unloading time may be 12 noon to 7 PM.<P>
+<DL>
+<DT><A NAME="LOCATION_GID">LOCATION_GID</A><DD>The GID for the location.
+<DT><A NAME="LOCATION_ROLE_GID">LOCATION_ROLE_GID</A><DD>The GID for the location role.
+<DT><A NAME="CALENDAR_GID">CALENDAR_GID</A><DD>The GID for the calendar used for the location role profile.
+<DT><A NAME="X_DOCK_IS_INBOUND_BIAS">X_DOCK_IS_INBOUND_BIAS</A><DD>The inbound bias flag for the cross-dock should be selected if you want to emphasize optimization inbound to the cross-dock. If you clear the check box, then the system will optimize outbound from the cross-dock instead.
+<DT><A NAME="FIXED_HANDLING_TIME">FIXED_HANDLING_TIME</A><DD>Fixed amount of time. No matter the size of the shipment required for handling.
+<DT><A NAME="FIXED_HANDLING_TIME_UOM_CODE">FIXED_HANDLING_TIME_UOM_CODE</A><DD>Unit of measure for the fixed handling time. Days, hours, minutes.
+<DT><A NAME="FIXED_HANDLING_TIME_BASE">FIXED_HANDLING_TIME_BASE</A><DD>The fixed handling time in base units.
+<DT><A NAME="VAR_HANDLING_TIME">VAR_HANDLING_TIME</A><DD>Amount of time required to handle the amount of weight defined by the variable handling weight value.
+<DT><A NAME="VAR_HANDLING_TIME_UOM_CODE">VAR_HANDLING_TIME_UOM_CODE</A><DD>Unit of measure for the variable handling time. Days, hours, minutes.
+<DT><A NAME="VAR_HANDLING_TIME_BASE">VAR_HANDLING_TIME_BASE</A><DD>Variable handling time in base units.
+<DT><A NAME="CREATE_XDOCK_HANDLING_SHIPMENT">CREATE_XDOCK_HANDLING_SHIPMENT</A><DD>Using the Create Crossdock Handling Shipment field creates handling shipments as part of the cross-dock building process. Clear the check box to bulk plan cross-docks without handling shipments.
+Fixed Handling Time: Same as above.
+The Variable Handling Time and the Variable Handling Weight: Same as above.
+Max Freight Idle Time: Same as above.
+<DT><A NAME="CREATE_POOL_HANDLING_SHIPMENT">CREATE_POOL_HANDLING_SHIPMENT</A><DD>Creates pool handling shipments.
+<DT><A NAME="VAR_HANDLING_WEIGHT">VAR_HANDLING_WEIGHT</A><DD>Variable handling time weight defines rate of handling defined by weight.
+<DT><A NAME="VAR_HANDLING_WEIGHT_UOM_CODE">VAR_HANDLING_WEIGHT_UOM_CODE</A><DD>Unit of measure for the variable handling time weight.
+<DT><A NAME="VAR_HANDLING_WEIGHT_BASE">VAR_HANDLING_WEIGHT_BASE</A><DD>Variable handling time weight in the base unit of measure.
+<DT><A NAME="MAX_FREIGHT_IDLE_TIME">MAX_FREIGHT_IDLE_TIME</A><DD>Maximum time freight can sit idle at the cross-dock.
+<DT><A NAME="MAX_FREIGHT_IDLE_TIME_UOM_CODE">MAX_FREIGHT_IDLE_TIME_UOM_CODE</A><DD>Unit of measure for the maximum idle time.
+<DT><A NAME="MAX_FREIGHT_IDLE_TIME_BASE">MAX_FREIGHT_IDLE_TIME_BASE</A><DD>Idle time in the base unit of measure.
+<DT><A NAME="PCT_ACTIVITY_BEFORE_LOC_OPEN">PCT_ACTIVITY_BEFORE_LOC_OPEN</A><DD>This value will be divided by 100 in the application to be used as a percentage. The valid value for this column is >= 0 and <= 100. When it is null, treat as 0 for location role SHIPPING/RECEIVING
+<DT><A NAME="PCT_ACTIVITY_AFTER_LOC_CLOSE">PCT_ACTIVITY_AFTER_LOC_CLOSE</A><DD>This value will be divided by 100 in the application to be used as a percentage. The valid value for this column is >= 0 and <= 100. When null, treat as 100 for location role SHIPPING/RECEIVING
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="INSERT_USER">INSERT_USER</A><DD>The user ID of the data insert user.
+<DT><A NAME="INSERT_DATE">INSERT_DATE</A><DD>Date and time of data insert.
+<DT><A NAME="UPDATE_USER">UPDATE_USER</A><DD>The user ID of the data update user.
+<DT><A NAME="UPDATE_DATE">UPDATE_DATE</A><DD>Date and time of the most recent data update.
+<DT><A NAME="IS_ALLOW_MIXED_FREIGHT">IS_ALLOW_MIXED_FREIGHT</A><DD>Check box option used to indicate if mixed freight (e.g., a rainbow pallet) will be allowed, is so then select the Allow Mixed Freight option.
+<DT><A NAME="THU_PROFILE_GID">THU_PROFILE_GID</A><DD>The GID for the transport profile.
+To handle mixed items you need to include the THU profile here and on the order release line. You also need to attach appropriate packaging reference unit (PRU) to the THU to indicate that it is a mixed THU that takes only mixed items but does not take SAME or LIKE items. See Order Release Line help for details.
+<DT><A NAME="VAR_HNDCST_WGT">VAR_HNDCST_WGT</A><DD>The planning handling cost weight at this location.
+<DT><A NAME="VAR_HNDCST_WGT_UOM_CODE">VAR_HNDCST_WGT_UOM_CODE</A><DD>The unit of measure for the variable handling cost.
+<DT><A NAME="VAR_HNDCST_WGT_BASE">VAR_HNDCST_WGT_BASE</A><DD>The variable handling cost weight in base units.
+<DT><A NAME="VAR_HNDCST_WGT_COST">VAR_HNDCST_WGT_COST</A><DD>Variable Handling Cost Per Weight at this location.
+<DT><A NAME="VAR_HNDCST_WGT_COST_CURR_GID">VAR_HNDCST_WGT_COST_CURR_GID</A><DD>The GID for the variable handling cost weight currency.
+<DT><A NAME="VAR_HNDCST_WGT_COST_BASE">VAR_HNDCST_WGT_COST_BASE</A><DD>The variable handling cost weight in base units
+<DT><A NAME="VAR_HNDCST_VOL">VAR_HNDCST_VOL</A><DD>The planning handling cost volume at this location.
+<DT><A NAME="VAR_HNDCST_VOL_UOM_CODE">VAR_HNDCST_VOL_UOM_CODE</A><DD>The handling cost volume unit of measure.
+<DT><A NAME="VAR_HNDCST_VOL_BASE">VAR_HNDCST_VOL_BASE</A><DD>The handling cost volume in base units.
+<DT><A NAME="VAR_HNDCST_VOL_COST">VAR_HNDCST_VOL_COST</A><DD>The variable handling cost per volume at this location.
+<DT><A NAME="VAR_HNDCST_VOL_COST_CURR_GID">VAR_HNDCST_VOL_COST_CURR_GID</A><DD>The GID for the variable handling cost volume currency.
+<DT><A NAME="VAR_HNDCST_VOL_COST_BASE">VAR_HNDCST_VOL_COST_BASE</A><DD>The variable handling cost per volume in base units.
+</DL>
+</BODY>
+</HTML>

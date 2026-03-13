@@ -1,0 +1,24 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - AUDIT_EVENT</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - AUDIT_EVENT</H1>
+An auditable event.<P>
+<DL>
+<DT><A NAME="AUDIT_EVENT_SEQ">AUDIT_EVENT_SEQ</A><DD>A unique ID for Audit Event.
+<DT><A NAME="AUDIT_EVENT_TYPE_GID">AUDIT_EVENT_TYPE_GID</A><DD>The audit event type.
+<DT><A NAME="TIME">TIME</A><DD>The time the audit event occurred.
+<DT><A NAME="PARTITION_KEY">PARTITION_KEY</A><DD>A key (from 1-4) based upon the insert_date which helps purge data periodically.
+<DT><A NAME="MODIFIED_OBJECT">MODIFIED_OBJECT</A><DD>The object modified by the event. The type of object is implied by the audit_event_type_gid. It may be a record GID, a property, some other identifier or left null.
+<DT><A NAME="DML">DML</A><DD>Marks the event as Insert, Update or Delete.
+<DT><A NAME="PREVIOUS_VALUE">PREVIOUS_VALUE</A><DD>The previous value of the modified object prior to the event.
+<DT><A NAME="NEW_VALUE">NEW_VALUE</A><DD>The value of the modified object after the event.
+<DT><A NAME="REASON">REASON</A><DD>The reason for the event.
+<DT><A NAME="BY_SOURCE">BY_SOURCE</A><DD>The source of the event. This can be OPS or OTM.
+<DT><A NAME="BY_GL_USER_GID">BY_GL_USER_GID</A><DD>The OTM User GID of the user initiating the event if the source is OTM.
+<DT><A NAME="IS_SECURE">IS_SECURE</A><DD>If Y, the record cannot be reverted due to secure values.
+</DL>
+</BODY>
+</HTML>

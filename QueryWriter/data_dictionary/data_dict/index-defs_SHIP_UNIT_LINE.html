@@ -1,0 +1,97 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - SHIP_UNIT_LINE</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - SHIP_UNIT_LINE</H1>
+SHIP_UNIT_LINE stores line item information for an order release. It is a parallel table to S_SHIP_UNIT_LINE.<P>
+<DL>
+<DT><A NAME="SHIP_UNIT_GID">SHIP_UNIT_GID</A><DD>The GID for the ship unit associated with the order release.
+<DT><A NAME="SHIP_UNIT_LINE_NO">SHIP_UNIT_LINE_NO</A><DD>The unique sequence within the ship unit to define the individual line items.
+<DT><A NAME="ORDER_RELEASE_LINE_GID">ORDER_RELEASE_LINE_GID</A><DD>The order release line associated with this ship unit line content line items.
+<DT><A NAME="WEIGHT">WEIGHT</A><DD>The gross weight of the item.
+<DT><A NAME="WEIGHT_UOM_CODE">WEIGHT_UOM_CODE</A><DD>The unit of measure for gross weight column.
+<DT><A NAME="WEIGHT_BASE">WEIGHT_BASE</A><DD>The gross weight in base units.
+<DT><A NAME="VOLUME">VOLUME</A><DD>The gross volume of the item.
+<DT><A NAME="VOLUME_UOM_CODE">VOLUME_UOM_CODE</A><DD>The unit of measure for the gross volume.
+<DT><A NAME="VOLUME_BASE">VOLUME_BASE</A><DD>The gross volume in base units.
+<DT><A NAME="ITEM_PACKAGE_COUNT">ITEM_PACKAGE_COUNT</A><DD>The number of packages in this order release ship unit line for one ship unit. Its ship unit may represent more than one same ship units. E.g., for 20 ship units that contains 4 cases of 24 cans of cocoa, each order release ship unit line row will have an item GID: cocoa, item count 4x24, item package specification: case-of-24-cans, item package count: 4. The ship unit count will be 20.
+<DT><A NAME="OB_LINE_GID">OB_LINE_GID</A><DD>The order base line associated with this ship unit line content line items if the order release was built from the order base.
+<DT><A NAME="WEIGHT_PER_SHIP_UNIT">WEIGHT_PER_SHIP_UNIT</A><DD>The weight per shipping line count to handle shipping a multiple count.
+<DT><A NAME="WEIGHT_PER_SHIP_UNIT_UOM_CODE">WEIGHT_PER_SHIP_UNIT_UOM_CODE</A><DD>The weight per unit of measure.
+<DT><A NAME="WEIGHT_PER_SHIP_UNIT_BASE">WEIGHT_PER_SHIP_UNIT_BASE</A><DD>The weight per in the base unit of measure.
+<DT><A NAME="VOLUME_PER_SHIP_UNIT">VOLUME_PER_SHIP_UNIT</A><DD>The weight per shipping line count to handle shipping a multiple count.
+<DT><A NAME="VOLUME_PER_SHIP_UNIT_UOM_CODE">VOLUME_PER_SHIP_UNIT_UOM_CODE</A><DD>The weight per unit of measure.
+<DT><A NAME="VOLUME_PER_SHIP_UNIT_BASE">VOLUME_PER_SHIP_UNIT_BASE</A><DD>The weight per in the base unit of measure.
+<DT><A NAME="COUNT_PER_SHIP_UNIT">COUNT_PER_SHIP_UNIT</A><DD>The count per ship unit.
+<DT><A NAME="PACKAGING_UNIT_GID">PACKAGING_UNIT_GID</A><DD>The GID for the packaging unit that is related to the shipment line.
+<DT><A NAME="PACKAGING_UNIT_COUNT">PACKAGING_UNIT_COUNT</A><DD>The packaging unit count for the packaged unit that is being shipped.
+<DT><A NAME="SECONDARY_WEIGHT">SECONDARY_WEIGHT</A><DD>An additional value for the secondary weight of the item.
+<DT><A NAME="SECONDARY_WEIGHT_UOM_CODE">SECONDARY_WEIGHT_UOM_CODE</A><DD>The nit of measure for secondary weight column.
+<DT><A NAME="SECONDARY_WEIGHT_BASE">SECONDARY_WEIGHT_BASE</A><DD>The secondary weight in base units.
+<DT><A NAME="SECONDARY_VOLUME">SECONDARY_VOLUME</A><DD>As additional value for the secondary volume of the item.
+<DT><A NAME="SECONDARY_VOLUME_UOM_CODE">SECONDARY_VOLUME_UOM_CODE</A><DD>Unit of measure for the secondary volume.
+<DT><A NAME="SECONDARY_VOLUME_BASE">SECONDARY_VOLUME_BASE</A><DD>The secondary volume in base units.
+<DT><A NAME="NET_WEIGHT">NET_WEIGHT</A><DD>The net weight of the item.
+<DT><A NAME="NET_WEIGHT_UOM_CODE">NET_WEIGHT_UOM_CODE</A><DD>Unit of measure for net weight column.
+<DT><A NAME="NET_WEIGHT_BASE">NET_WEIGHT_BASE</A><DD>The net weight in base units.
+<DT><A NAME="NET_VOLUME">NET_VOLUME</A><DD>The net volume of the item.
+<DT><A NAME="NET_VOLUME_UOM_CODE">NET_VOLUME_UOM_CODE</A><DD>The unit of measure for the net volume.
+<DT><A NAME="NET_VOLUME_BASE">NET_VOLUME_BASE</A><DD>The net volume in base units.
+<DT><A NAME="SECONDRY_NET_WEIGHT">SECONDRY_NET_WEIGHT</A><DD>An additional value for the secondary net weight of the item.
+<DT><A NAME="SECONDRY_NET_WEIGHT_UOM_CODE">SECONDRY_NET_WEIGHT_UOM_CODE</A><DD>Unit of measure for secondary net weight column.
+<DT><A NAME="SECONDRY_NET_WEIGHT_BASE">SECONDRY_NET_WEIGHT_BASE</A><DD>The secondary net weight in base units.
+<DT><A NAME="SECONDRY_NET_VOLUME">SECONDRY_NET_VOLUME</A><DD>As additional value for the net secondary volume of the item.
+<DT><A NAME="SECONDRY_NET_VOLUME_UOM_CODE">SECONDRY_NET_VOLUME_UOM_CODE</A><DD>The unit of measure for the net secondary volume.
+<DT><A NAME="SECONDRY_NET_VOLUME_BASE">SECONDRY_NET_VOLUME_BASE</A><DD>The secondary net volume in base units.
+<DT><A NAME="OB_LINE_RELEASE_INSTR_SEQ">OB_LINE_RELEASE_INSTR_SEQ</A><DD>The release instruction identifier from the order base line if the ship unit line was constructed through the order base releasing logic.
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="INSERT_USER">INSERT_USER</A><DD>The user ID of the data insert user.
+<DT><A NAME="INSERT_DATE">INSERT_DATE</A><DD>Date and time of data insert.
+<DT><A NAME="UPDATE_USER">UPDATE_USER</A><DD>The user ID of the data update user.
+<DT><A NAME="UPDATE_DATE">UPDATE_DATE</A><DD>Date and time of the most recent data update.
+<DT><A NAME="PACKAGED_ITEM_GID">PACKAGED_ITEM_GID</A><DD>The packaged item GID defining the line for the ship unit.
+<DT><A NAME="ATTRIBUTE1">ATTRIBUTE1</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE2">ATTRIBUTE2</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE3">ATTRIBUTE3</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE4">ATTRIBUTE4</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE5">ATTRIBUTE5</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE6">ATTRIBUTE6</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE7">ATTRIBUTE7</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE8">ATTRIBUTE8</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE9">ATTRIBUTE9</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE10">ATTRIBUTE10</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE11">ATTRIBUTE11</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE12">ATTRIBUTE12</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE13">ATTRIBUTE13</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE14">ATTRIBUTE14</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE15">ATTRIBUTE15</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE16">ATTRIBUTE16</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE17">ATTRIBUTE17</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE18">ATTRIBUTE18</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE19">ATTRIBUTE19</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE20">ATTRIBUTE20</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE_NUMBER1">ATTRIBUTE_NUMBER1</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER2">ATTRIBUTE_NUMBER2</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER3">ATTRIBUTE_NUMBER3</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER4">ATTRIBUTE_NUMBER4</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER5">ATTRIBUTE_NUMBER5</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER6">ATTRIBUTE_NUMBER6</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER7">ATTRIBUTE_NUMBER7</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER8">ATTRIBUTE_NUMBER8</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER9">ATTRIBUTE_NUMBER9</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER10">ATTRIBUTE_NUMBER10</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type NUMBER
+<DT><A NAME="ATTRIBUTE_DATE1">ATTRIBUTE_DATE1</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type date
+<DT><A NAME="ATTRIBUTE_DATE2">ATTRIBUTE_DATE2</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type date
+<DT><A NAME="ATTRIBUTE_DATE3">ATTRIBUTE_DATE3</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type date
+<DT><A NAME="ATTRIBUTE_DATE4">ATTRIBUTE_DATE4</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type date
+<DT><A NAME="ATTRIBUTE_DATE5">ATTRIBUTE_DATE5</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type date
+<DT><A NAME="ATTRIBUTE_DATE6">ATTRIBUTE_DATE6</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type date
+<DT><A NAME="ATTRIBUTE_DATE7">ATTRIBUTE_DATE7</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type date
+<DT><A NAME="ATTRIBUTE_DATE8">ATTRIBUTE_DATE8</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type date
+<DT><A NAME="ATTRIBUTE_DATE9">ATTRIBUTE_DATE9</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type date
+<DT><A NAME="ATTRIBUTE_DATE10">ATTRIBUTE_DATE10</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type date
+</DL>
+</BODY>
+</HTML>

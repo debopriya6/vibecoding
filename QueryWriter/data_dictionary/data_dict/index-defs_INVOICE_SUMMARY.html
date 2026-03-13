@@ -1,0 +1,45 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - INVOICE_SUMMARY</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - INVOICE_SUMMARY</H1>
+INVOICE_SUMMARY contains the summary of the INVOICE_LINEITEM and  INVOICE_SUMMARY_DETAIL tables.<P>
+<DL>
+<DT><A NAME="INVOICE_GID">INVOICE_GID</A><DD>The GID for the invoice.
+<DT><A NAME="FREIGHT_CHARGE">FREIGHT_CHARGE</A><DD>The total freight charge for the invoice.
+<DT><A NAME="FREIGHT_CHARGE_GID">FREIGHT_CHARGE_GID</A><DD>The freight charge GID.
+<DT><A NAME="FREIGHT_CHARGE_BASE">FREIGHT_CHARGE_BASE</A><DD>The total freight charge for the invoice in the base currency.
+<DT><A NAME="PREPAID_AMOUNT">PREPAID_AMOUNT</A><DD>The dollar amount already paid on the invoice.
+<DT><A NAME="PREPAID_AMOUNT_GID">PREPAID_AMOUNT_GID</A><DD>The prepaid amount GID.
+<DT><A NAME="PREPAID_AMOUNT_BASE">PREPAID_AMOUNT_BASE</A><DD>Prepaid amount in base units.
+<DT><A NAME="COMMERCIAL_UNIT_PRICE">COMMERCIAL_UNIT_PRICE</A><DD>Commercial unit price.
+<DT><A NAME="COMMERCIAL_UNIT_PRICE_GID">COMMERCIAL_UNIT_PRICE_GID</A><DD>The commercial unit price GID.
+<DT><A NAME="COMMERCIAL_UNIT_PRICE_BASE">COMMERCIAL_UNIT_PRICE_BASE</A><DD>Commercial unit price in base units.
+<DT><A NAME="UNIT_COUNT">UNIT_COUNT</A><DD>The number of units on the invoice.
+<DT><A NAME="TRANSPORT_HANDLING_UNIT_GID">TRANSPORT_HANDLING_UNIT_GID</A><DD>The GID for the transport handling unit.
+<DT><A NAME="WEIGHT">WEIGHT</A><DD>The total weight of all items shipped on this invoice.
+<DT><A NAME="VOLUME">VOLUME</A><DD>The total volume of items shipped for this invoice.
+<DT><A NAME="WEIGHT_UOM_CODE">WEIGHT_UOM_CODE</A><DD>Weight unit of measure.
+<DT><A NAME="VOLUME_UOM_CODE">VOLUME_UOM_CODE</A><DD>Volume unit of measure.
+<DT><A NAME="WEIGHT_BASE">WEIGHT_BASE</A><DD>Weight in base units.
+<DT><A NAME="VOLUME_BASE">VOLUME_BASE</A><DD>Volume in base units.
+<DT><A NAME="WEIGHT_QUALIFIER">WEIGHT_QUALIFIER</A><DD>Weight qualifier.
+<DT><A NAME="INVOICE_TOTAL">INVOICE_TOTAL</A><DD>The count of the invoice's line items.
+<DT><A NAME="EXCHANGE_RATE_DATE">EXCHANGE_RATE_DATE</A><DD>Indicates the date to be used for any currency conversions; if null, the latest conversion should be used.
+<DT><A NAME="EXCHANGE_RATE_GID">EXCHANGE_RATE_GID</A><DD>Indicates the set of exchange rates to use for currency conversions; if null, the default set should be used.
+<DT><A NAME="FREIGHT_CHARGE_FN">FREIGHT_CHARGE_FN</A><DD>The functional currency amount for the freight charge.
+<DT><A NAME="FREIGHT_CHARGE_FN_CURRENCY_GID">FREIGHT_CHARGE_FN_CURRENCY_GID</A><DD>The freight charge functional currency GID.
+<DT><A NAME="PREPAID_AMOUNT_FN">PREPAID_AMOUNT_FN</A><DD>The functional currency amount for the prepaid amount.
+<DT><A NAME="PREPAID_AMOUNT_FN_CURRENCY_GID">PREPAID_AMOUNT_FN_CURRENCY_GID</A><DD>The prepaid amount functional currency GID.
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="INSERT_USER">INSERT_USER</A><DD>The user ID of the data insert user.
+<DT><A NAME="INSERT_DATE">INSERT_DATE</A><DD>Date and time of data insert.
+<DT><A NAME="UPDATE_USER">UPDATE_USER</A><DD>The user ID of the data update user.
+<DT><A NAME="UPDATE_DATE">UPDATE_DATE</A><DD>Date and time of the most recent data update.
+<DT><A NAME="INVOICE_SERVICE_CODE_GID">INVOICE_SERVICE_CODE_GID</A><DD>The type of service that was performed. Foreign key to INVOICE_SERVICE_CODE. Summary level charges on invoice for service level. This is generally for air and ground.
+<DT><A NAME="INVOICE_SUMMARY_SEQ_NO">INVOICE_SUMMARY_SEQ_NO</A><DD>Sequence number for the invoice summary.
+</DL>
+</BODY>
+</HTML>

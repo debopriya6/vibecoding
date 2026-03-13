@@ -1,0 +1,254 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - RATE_OFFERING</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - RATE_OFFERING</H1>
+The contract between the carrier and the consignee (or service provider.  One record per contract.<P>
+<DL>
+<DT><A NAME="RATE_OFFERING_GID">RATE_OFFERING_GID</A><DD>The GID for the rate offering.
+<DT><A NAME="RATE_OFFERING_XID">RATE_OFFERING_XID</A><DD>The XID for the rate offering.
+<DT><A NAME="RATE_OFFERING_TYPE_GID">RATE_OFFERING_TYPE_GID</A><DD>The GID for the rate offering type.
+<DT><A NAME="RATE_OFFERING_DESC">RATE_OFFERING_DESC</A><DD>Stores descriptive information about the rate offering.
+<DT><A NAME="SERVPROV_GID">SERVPROV_GID</A><DD>The GID for the service provider.
+<DT><A NAME="RATE_GROUP_GID">RATE_GROUP_GID</A><DD>The GID for the rate group.
+<DT><A NAME="CURRENCY_GID">CURRENCY_GID</A><DD>The GID for the currency.
+<DT><A NAME="TRANSPORT_MODE_GID">TRANSPORT_MODE_GID</A><DD>The GID for the transport mode.
+<DT><A NAME="USER_CLASSIFICATION1">USER_CLASSIFICATION1</A><DD>The user classification fields are provided to capture information about the rate offering's usage. VARCHAR2(30) 
+<DT><A NAME="USER_CLASSIFICATION2">USER_CLASSIFICATION2</A><DD>The user classification fields are provided to capture information about the rate offering's usage. VARCHAR2(30) 
+<DT><A NAME="USER_CLASSIFICATION3">USER_CLASSIFICATION3</A><DD>The user classification fields are provided to capture information about the rate offering's usage. VARCHAR2(30) 
+<DT><A NAME="USER_CLASSIFICATION4">USER_CLASSIFICATION4</A><DD>The user classification fields are provided to capture information about the rate offering's usage. VARCHAR2(30) 
+<DT><A NAME="EQUIPMENT_GROUP_PROFILE_GID">EQUIPMENT_GROUP_PROFILE_GID</A><DD>The GID for the equipment group profile.
+<DT><A NAME="RATE_SERVICE_GID">RATE_SERVICE_GID</A><DD>The GID for the rate service.
+<DT><A NAME="RATE_VERSION_GID">RATE_VERSION_GID</A><DD>The GID for the rate version.
+<DT><A NAME="MAX_DISTANCE_CONSTRAINT">MAX_DISTANCE_CONSTRAINT</A><DD>The maximum distance field is intended to be used to match the rate offering with shipments. The system calculates the distance between the source and destination address of the shipment being considered, then compares that calculated distance to the maximum Distance field value to see if the rate offering matches or is below the maximum distance constraint.
+<DT><A NAME="MAX_DIST_CONSTRAINT_UOM_CODE">MAX_DIST_CONSTRAINT_UOM_CODE</A><DD>The unit of measure for the maximum distance. Usually MI or KM.
+<DT><A NAME="MAX_DIST_CONSTRAINT_BASE">MAX_DIST_CONSTRAINT_BASE</A><DD>The maximum distance constraint value in base units.
+<DT><A NAME="MIN_WEIGHT_CONSTRAINT">MIN_WEIGHT_CONSTRAINT</A><DD>The minimum weight constraint is used when matching rate offerings with shipments. If a shipment's weight is less than the minimum value, then this rate offering does not qualify for the shipment in question.
+
+<DT><A NAME="MIN_WEIGHT_CONSTRAINT_UOM_CODE">MIN_WEIGHT_CONSTRAINT_UOM_CODE</A><DD>The unit of measure for the minimum weight constraint.
+<DT><A NAME="MIN_WEIGHT_CONSTRAINT_BASE">MIN_WEIGHT_CONSTRAINT_BASE</A><DD>The minimum weight constraint in base units.
+<DT><A NAME="MAX_WEIGHT_CONSTRAINT">MAX_WEIGHT_CONSTRAINT</A><DD>The maximum weight constraint is used when matching rate offerings with shipments. If a shipment's weight is greater than the maximum value, then this rate offering does not qualify for the shipment in question.
+
+<DT><A NAME="MAX_WEIGHT_CONSTRAINT_UOM_CODE">MAX_WEIGHT_CONSTRAINT_UOM_CODE</A><DD>The unit of measure for the maximum weight constraint.
+<DT><A NAME="MAX_WEIGHT_CONSTRAINT_BASE">MAX_WEIGHT_CONSTRAINT_BASE</A><DD>The maximum weight constrain in base units.
+<DT><A NAME="MIN_VOLUME_CONSTRAINT">MIN_VOLUME_CONSTRAINT</A><DD>The minimum volume constraint is used when matching rate offerings with shipments. If a shipment's volume is less than the minimum value, then this rate offering does not qualify for the shipment in question.
+
+<DT><A NAME="MIN_VOLUME_CONSTRAINT_UOM_CODE">MIN_VOLUME_CONSTRAINT_UOM_CODE</A><DD>The unit of measure for the maximum volume constraint.
+<DT><A NAME="MIN_VOLUME_CONSTRAINT_BASE">MIN_VOLUME_CONSTRAINT_BASE</A><DD>The minimum volume constraint in base units.
+<DT><A NAME="MAX_VOLUME_CONSTRAINT">MAX_VOLUME_CONSTRAINT</A><DD>The maximum volume constraint is used when matching rate offerings with shipments. If a shipment's volume is greater than the maximum value, then this rate offering does not qualify for the shipment in question.
+
+<DT><A NAME="MAX_VOLUME_CONSTRAINT_UOM_CODE">MAX_VOLUME_CONSTRAINT_UOM_CODE</A><DD>The unit of measure for the maximum volume constraint.
+<DT><A NAME="MAX_VOLUME_CONSTRAINT_BASE">MAX_VOLUME_CONSTRAINT_BASE</A><DD>The unit of measure for the maximum weight constraint.
+<DT><A NAME="MAX_SHIP_UNIT_WEIGHT">MAX_SHIP_UNIT_WEIGHT</A><DD>The maximum ship unit weight constraint is used when matching rate offerings with shipments. If any ship unit on the shipment exceeds the maximum ship unit weight, this rate offering does not qualify for the shipment in question.
+
+<DT><A NAME="MAX_SHIP_UNIT_WEIGHT_UOM_CODE">MAX_SHIP_UNIT_WEIGHT_UOM_CODE</A><DD>The unit of measure for the maximum ship unit weight constraint.
+<DT><A NAME="MAX_SHIP_UNIT_WEIGHT_BASE">MAX_SHIP_UNIT_WEIGHT_BASE</A><DD>The maximum ship unit weight in base units.
+<DT><A NAME="TARIFF_NAME">TARIFF_NAME</A><DD>The Tariff Name fields allows you to put the name of the tariff that the rate offering is related to. For example, if this is a base rate offering you can put the name of the tariff that the rate offering is based on/is using.
+<DT><A NAME="MIN_COST">MIN_COST</A><DD>The Minimum Cost field stores the absolute minimum charge that applies for the rate offering.
+<DT><A NAME="MIN_COST_GID">MIN_COST_GID</A><DD>The GID for minimum cost.
+<DT><A NAME="MIN_COST_BASE">MIN_COST_BASE</A><DD>The minimum cost in base units.
+<DT><A NAME="RATE_DISTANCE_GID">RATE_DISTANCE_GID</A><DD>The GID for rate distance.
+<DT><A NAME="RATE_QUALITY_GID">RATE_QUALITY_GID</A><DD>The GID for rate quantity.
+<DT><A NAME="RATE_CLASSIFICATION_GID">RATE_CLASSIFICATION_GID</A><DD>The GID for rate classification.
+<DT><A NAME="EXTERNAL_RATING_ENGINE_GID">EXTERNAL_RATING_ENGINE_GID</A><DD>The GID for the external rating engine.
+<DT><A NAME="CIRCUITY_ALLOWANCE_PERCENT">CIRCUITY_ALLOWANCE_PERCENT</A><DD>Circuity Allowance Percent indicates the allowed amount of out of route distance (as a percent of the direct source to final destination distance) that is free/ before Circuitous Distance Cost are charged. 
+Circuity Allowance Percent = (t/d-1)*100 where:
+t is the allowed total distance traveled between the first and last stop of the shipment.
+d is the shortest distance between the first and last stop of the shipment.
+If the allowed total distance is 1500 miles and the distance between the first and last stop is 1300 miles, Circuity Allowance Percent = (1500/1300-1)*100 = (1.15-1)*100 = 15%. The lower the percentage, the more in line the route must be.
+<DT><A NAME="TOTAL_STOPS_CONSTRAINT">TOTAL_STOPS_CONSTRAINT</A><DD>For rate offerings where the service provider will provide multi-stop coverage, the total stops constraints sets a constraint on the total number of stops (pickup and delivery) that the rate can be used for.
+<DT><A NAME="PICKUP_STOPS_CONSTRAINT">PICKUP_STOPS_CONSTRAINT</A><DD>For rate offerings where the service provider will provide multi-stop coverage, the total pickup stops constraints sets a constraint on the total number of pickup stops that the rate can be used for.
+<DT><A NAME="DELIVERY_STOPS_CONSTRAINT">DELIVERY_STOPS_CONSTRAINT</A><DD>For rate offerings where the service provider will provide multi-stop coverage, the total delivery stops constraints sets a constraint on the total number of delivery stops that the rate can be used for.
+<DT><A NAME="CIRCUITY_DISTANCE_COST">CIRCUITY_DISTANCE_COST</A><DD>Circuity Distance Cost is the per distance unit charge for each unit over the included/free amount.
+<DT><A NAME="CIRCUITY_DISTANCE_COST_GID">CIRCUITY_DISTANCE_COST_GID</A><DD>The GID for the circuity distance cost.
+<DT><A NAME="CIRCUITY_DISTANCE_COST_BASE">CIRCUITY_DISTANCE_COST_BASE</A><DD>The circuity distance cost in base units.
+<DT><A NAME="MAX_CIRCUITY_PERCENT">MAX_CIRCUITY_PERCENT</A><DD>The rate offering constraint that defines the maximum circuity percent for the rate offering. If this value is exceeded, the rate offering cannot be applied to the shipment. To use this field, you must have a value in the Circuity Distance Cost field. If there is no additional cost applicable, then enter a cost of 0.00.
+<DT><A NAME="MAX_CIRCUITY_DISTANCE">MAX_CIRCUITY_DISTANCE</A><DD>The rate offering constraint that defines the maximum circuity distance for the rate offering. If this value is exceeded, the rate offering cannot be applied to the shipment. To use this field, you must have a value in the Circuity Distance Cost field. If there is no additional cost applicable, then enter a cost of 0.00.
+<DT><A NAME="MAX_CIRCUITY_DISTANCE_UOM_CODE">MAX_CIRCUITY_DISTANCE_UOM_CODE</A><DD>Defines the distance unit of measure for calculating out of route percent or distance and related charges.
+<DT><A NAME="MAX_CIRCUITY_DISTANCE_BASE">MAX_CIRCUITY_DISTANCE_BASE</A><DD>The maximum circuity distance in base units.
+<DT><A NAME="STOPS_INCLUDED_IN_RATE">STOPS_INCLUDED_IN_RATE</A><DD>The Stops Included in Rate field indicates the number of free stops included in the rate offering before stop-off charges apply. The source and destination locations count as stops so, typically, the minimum number of stops included in the rate is 2. Additional charges apply for all stops not included in the rate.
+<DT><A NAME="FLEX_COMMODITY_PROFILE_GID">FLEX_COMMODITY_PROFILE_GID</A><DD>The GID for the flex commodity profile.
+<DT><A NAME="SHIPPER_MIN_VALUE">SHIPPER_MIN_VALUE</A><DD>HIDE
+<DT><A NAME="SHIPPER_MIN_VALUE_GID">SHIPPER_MIN_VALUE_GID</A><DD>The GID for the shipper minimum value.
+<DT><A NAME="SHIPPER_MIN_VALUE_BASE">SHIPPER_MIN_VALUE_BASE</A><DD>The shipper minimum value in base units.
+<DT><A NAME="EXCHANGE_RATE_GID">EXCHANGE_RATE_GID</A><DD>The GID for the exchange rate.
+<DT><A NAME="COMMODITY_USAGE">COMMODITY_USAGE</A><DD>Indicates if the rate offering is or is not a commodity based rate offering i.e., are rates based on the classification of the freight. Values (F/C).
+<DT><A NAME="FAK_RATE_AS">FAK_RATE_AS</A><DD>Freight all kinds rate as commodity. Values (Y/N).
+<DT><A NAME="FAK_FLEX_COMMODITY_VALUE">FAK_FLEX_COMMODITY_VALUE</A><DD>Freight all kinds rate as commodity value.
+<DT><A NAME="RM_ABSOLUTE_MIN_COST">RM_ABSOLUTE_MIN_COST</A><DD>The Absolute Minimum Base Charge field determines the minimum charge that applies regardless of discounted savings.
+<DT><A NAME="RM_ABSOLUTE_MIN_COST_GID">RM_ABSOLUTE_MIN_COST_GID</A><DD>The GID for the absolute minimum base charge.
+<DT><A NAME="RM_ABSOLUTE_MIN_COST_BASE">RM_ABSOLUTE_MIN_COST_BASE</A><DD>The absolute minimum base charge in base units.
+<DT><A NAME="MAX_COST">MAX_COST</A><DD>The absolute maximum cost that applies, regardless of actual rated cost to ship.
+<DT><A NAME="MAX_COST_GID">MAX_COST_GID</A><DD>The GID for the maximum cost.
+<DT><A NAME="MAX_COST_BASE">MAX_COST_BASE</A><DD>The maximum cost in base units.
+<DT><A NAME="MIN_STOPS">MIN_STOPS</A><DD>The absolute minimum number of stops allowed for shipments using this rate.
+<DT><A NAME="SHORT_LINE_COST">SHORT_LINE_COST</A><DD>HIDE
+<DT><A NAME="SHORT_LINE_COST_GID">SHORT_LINE_COST_GID</A><DD>The GID for the short line cost.
+<DT><A NAME="SHORT_LINE_COST_BASE">SHORT_LINE_COST_BASE</A><DD>The short line cost in base units.
+<DT><A NAME="MIN_LENGTH_CONSTRAINT">MIN_LENGTH_CONSTRAINT</A><DD>The minimum length constraint is used when matching the rate offering to a shipment. If a ship unit's length is less than the minimum, the rate offering does not qualify.
+<DT><A NAME="MIN_LENGTH_CONSTRAINT_UOM_CODE">MIN_LENGTH_CONSTRAINT_UOM_CODE</A><DD>The unit of measure for the minimum length constraint.
+<DT><A NAME="MIN_LENGTH_CONSTRAINT_BASE">MIN_LENGTH_CONSTRAINT_BASE</A><DD>The minimum length constraint in base units.
+<DT><A NAME="MAX_LENGTH_CONSTRAINT">MAX_LENGTH_CONSTRAINT</A><DD>The maximum length constraint is used when matching the rate offering to a shipment. If a ship unit's length requirements is greater than the maximum length constraint, the rate offering does not qualify.
+<DT><A NAME="MAX_LENGTH_CONSTRAINT_UOM_CODE">MAX_LENGTH_CONSTRAINT_UOM_CODE</A><DD>The unit of measure for the maximum length constraint.
+<DT><A NAME="MAX_LENGTH_CONSTRAINT_BASE">MAX_LENGTH_CONSTRAINT_BASE</A><DD>The maximum length constraint in base units.
+<DT><A NAME="MIN_WIDTH_CONSTRAINT">MIN_WIDTH_CONSTRAINT</A><DD>The minimum width constraint is used when matching the rate offering to a shipment. If a ship unit's width is less than the minimum, the rate offering does not qualify.
+<DT><A NAME="MIN_WIDTH_CONSTRAINT_UOM_CODE">MIN_WIDTH_CONSTRAINT_UOM_CODE</A><DD>The unit of measure for the minimum width constraint.
+<DT><A NAME="MIN_WIDTH_CONSTRAINT_BASE">MIN_WIDTH_CONSTRAINT_BASE</A><DD>The minimum width constraint in base units.
+<DT><A NAME="MAX_WIDTH_CONSTRAINT">MAX_WIDTH_CONSTRAINT</A><DD>The maximum width constraint is used when matching the rate offering to a shipment. If a ship unit's length requirements is greater than the maximum width constraint, the rate offering does not qualify.
+<DT><A NAME="MAX_WIDTH_CONSTRAINT_UOM_CODE">MAX_WIDTH_CONSTRAINT_UOM_CODE</A><DD>The unit of measure for the maximum width constraint.
+<DT><A NAME="MAX_WIDTH_CONSTRAINT_BASE">MAX_WIDTH_CONSTRAINT_BASE</A><DD>The maximum width constraint in base units.
+<DT><A NAME="MIN_HEIGHT_CONSTRAINT">MIN_HEIGHT_CONSTRAINT</A><DD>The minimum height constraint is used when matching the rate offering to a shipment. If a ship unit's height is less than the minimum, the rate offering does not qualify.
+<DT><A NAME="MIN_HEIGHT_CONSTRAINT_UOM_CODE">MIN_HEIGHT_CONSTRAINT_UOM_CODE</A><DD>The unit of measure for the minimum height constraint.
+<DT><A NAME="MIN_HEIGHT_CONSTRAINT_BASE">MIN_HEIGHT_CONSTRAINT_BASE</A><DD>The minimum height constraint in base units.
+<DT><A NAME="MAX_HEIGHT_CONSTRAINT">MAX_HEIGHT_CONSTRAINT</A><DD>The maximum height constraint is used when matching the rate offering to a shipment. If a ship units' length requirements is greater than the maximum height constraint the rate offering does not qualify.
+<DT><A NAME="MAX_HEIGHT_CONSTRAINT_UOM_CODE">MAX_HEIGHT_CONSTRAINT_UOM_CODE</A><DD>The unit of measure for the maximum height constraint.
+<DT><A NAME="MAX_HEIGHT_CONSTRAINT_BASE">MAX_HEIGHT_CONSTRAINT_BASE</A><DD>The maximum height constraint in base units.
+<DT><A NAME="MIN_GIRTH_CONSTRAINT">MIN_GIRTH_CONSTRAINT</A><DD>The minimum girth constraint is used when matching the rate offering to a shipment. If a ship unit's girth is less than the minimum, the rate offering does not qualify. Note: Dimensional girth is calculated as length + (2xWidth + 2xHeight).
+<DT><A NAME="MIN_GIRTH_CONSTRAINT_UOM_CODE">MIN_GIRTH_CONSTRAINT_UOM_CODE</A><DD>The unit of measure for the minimum girth constraint.
+<DT><A NAME="MIN_GIRTH_CONSTRAINT_BASE">MIN_GIRTH_CONSTRAINT_BASE</A><DD>The minimum girth constraint in base units.
+<DT><A NAME="MAX_GIRTH_CONSTRAINT">MAX_GIRTH_CONSTRAINT</A><DD>The maximum girth constraint is used when matching the rate offering to a shipment. If a ship unit's length requirements is greater than the maximum girth constraint the rate offering does not qualify. Note: Dimensional girth is calculated as length + (2xWidth + 2xHeight).
+<DT><A NAME="MAX_GIRTH_CONSTRAINT_UOM_CODE">MAX_GIRTH_CONSTRAINT_UOM_CODE</A><DD>The unit of measure for the maximum girth constraint.
+<DT><A NAME="MAX_GIRTH_CONSTRAINT_BASE">MAX_GIRTH_CONSTRAINT_BASE</A><DD>The maximum girth constraint in base units.
+<DT><A NAME="WEIGHT_BREAK_PROFILE_GID">WEIGHT_BREAK_PROFILE_GID</A><DD>The GID for the weight break profile.
+<DT><A NAME="MULTI_STOP_COST_METHOD">MULTI_STOP_COST_METHOD</A><DD>HIDE
+<DT><A NAME="WEIGHT_UOM_CODE">WEIGHT_UOM_CODE</A><DD>The unit of measure for weight.
+<DT><A NAME="VOLUME_UOM_CODE">VOLUME_UOM_CODE</A><DD>The unit of measure for volume.
+<DT><A NAME="DISTANCE_UOM_CODE">DISTANCE_UOM_CODE</A><DD>The unit of measure for distance.
+<DT><A NAME="DIM_RATE_FACTOR_GID">DIM_RATE_FACTOR_GID</A><DD>The GID for the DIM rate factor.
+<DT><A NAME="PERSPECTIVE">PERSPECTIVE</A><DD>Indicates if the rate offering can be used for Buy shipment rating (B) or Sell shipment rating (S) or if the rate offering supports Both Buy and Sell shipment rating (A). Values (B/S/A).
+<DT><A NAME="CORPORATION_PROFILE_GID">CORPORATION_PROFILE_GID</A><DD>The GID for the corporation profile.
+<DT><A NAME="CAPACITY_GROUP_GID">CAPACITY_GROUP_GID</A><DD>The GID for the capacity group.
+<DT><A NAME="CM_MAX_NUM_SHIPMENTS">CM_MAX_NUM_SHIPMENTS</A><DD>The maximum shipments in a continuous move tour.
+<DT><A NAME="CM_IS_SAME_EQUIP">CM_IS_SAME_EQUIP</A><DD>Indicates whether the shipments in the continuous move tour are restricted to utilize the same equipment type.
+<DT><A NAME="CM_PREV_SHIPMENT_PERCENT">CM_PREV_SHIPMENT_PERCENT</A><DD>The percentage of the empty leg cost allocated to previous shipment.
+<DT><A NAME="CM_IS_PERCENT_OF_DISTANCE">CM_IS_PERCENT_OF_DISTANCE</A><DD>Indicates whether the percent of the total loaded distance is used to allocate the empty leg cost.
+<DT><A NAME="TARIFF_REFNUM_QUALIFIER">TARIFF_REFNUM_QUALIFIER</A><DD>Tariff Refnum Qualifier is an informational field that allows you to qualify the Tariff Ref Num field. For example you can qualify the Tariff Ref Num fields with the Tariff Refnum Qualifier fields using standard qualifier that describe the relationship of the shipper and service provider regarding the prices related to the rate offering. The property glog.shipment.tarifffields.active determines if tariff fields are automatically copied from a rate offering to a shipment.
+<DT><A NAME="TARIFF_REFNUM">TARIFF_REFNUM</A><DD>Tariff Refnum is an informational field that can be used to store the rate offerings related tariff number. The Tariff Refnum should be qualified by the Tariff Refnum Qualifier.
+<DT><A NAME="TARIFF_PUB_AUTHORITY">TARIFF_PUB_AUTHORITY</A><DD>Tariff Pub Authority is an informational field that can be used to store the rate offerings related tariff publication authority.
+<DT><A NAME="TARIFF_REG_AGENCY_CODE">TARIFF_REG_AGENCY_CODE</A><DD>The Tariff Reg Agency Code is an informational field that is meant to store information about the regulatory agency that the rates are fled with. For example the STB (Surface Transportation Board) or ICC) Interstate Commerce Commission.
+<DT><A NAME="TARIFF_AGENCY_CODE">TARIFF_AGENCY_CODE</A><DD>Tariff Agency Code is an informational field that can be used to store the service provider SCAC or initials of the entity who owns the tariff such as the Railroad Publication Service.
+
+<DT><A NAME="TARIFF_ISSUING_CARRIER_ID">TARIFF_ISSUING_CARRIER_ID</A><DD>The Tariff Issuing Carrier field is an informational field that is meant to store information from the service provider related to the tariff. Examples are C, JQ, SCQ, QTAMR, UPLQ, BNQ, X, BC, NSPQ.
+<DT><A NAME="TARIFF_REFNUM_SUFFIX">TARIFF_REFNUM_SUFFIX</A><DD>Tariff Refnum Suffix is a suffix field for the tariff reference number.
+<DT><A NAME="TARIFF_SUPPLEMENT_ID">TARIFF_SUPPLEMENT_ID</A><DD>The Tariff Supplement ID field is an informational field that is meant to provide information related to tariff amendments, revisions, or supplements of the rate authority. 
+<DT><A NAME="TARIFF_EFFECTIVE_DATE">TARIFF_EFFECTIVE_DATE</A><DD>The Tariff Effective Date is an informational field that stores the date when the tariff goes into effect or can be used. This is not the rate offering effective date.
+<DT><A NAME="ALLOW_UNCOSTED_LINE_ITEMS">ALLOW_UNCOSTED_LINE_ITEMS</A><DD>Allow Uncosted Line Items (Y/N) is used when there are one or more ratable objects on the shipment which are not charged or considered for rating when rating a shipment using rate record.
+Marked: Some basis options within a shipment pass through the rating engine without a charge if other basis options qualify. For example, if a shipment contains four line items, and a rate is found that contains charges for 3 of those items, that rate qualifies for the shipment and the fourth line item ships for free.
+<DT><A NAME="RAIL_INTER_MODAL_PLAN_GID">RAIL_INTER_MODAL_PLAN_GID</A><DD>The GID for the rail inter-modal plan.  I.e., Plan 20: door-to-door, Plan 25: ramp-to-ramp, etc.
+<DT><A NAME="CUSTOMER_RATE_CODE">CUSTOMER_RATE_CODE</A><DD>This code signifies what rate is used on a leg; either 'C' for the Customer's rate, or 'S' for the Shipper's rate.
+<DT><A NAME="COFC_TOFC">COFC_TOFC</A><DD>Container-On-Flat-Car Trailer-On-Flat-Car code used along with the Rail Inter Modal Plan to determine the rate.
+<DT><A NAME="IS_ACTIVE">IS_ACTIVE</A><DD>Indicates if the rate offering is active (Y) or inactive (N). If inactive (N) the rate offering will not be used in planning. Values (Y/N).
+<DT><A NAME="HANDLES_UNKNOWN_SHIPPER">HANDLES_UNKNOWN_SHIPPER</A><DD>HIDE
+<DT><A NAME="USES_TIME_BASED_RATES">USES_TIME_BASED_RATES</A><DD>HIDE
+<DT><A NAME="EXPIRE_MARK_ID">EXPIRE_MARK_ID</A><DD>Indicates that the rate has been marked for expiration.
+<DT><A NAME="MIN_DISTANCE_CONSTRAINT">MIN_DISTANCE_CONSTRAINT</A><DD>The minimum distance required for this rate offering to be valid.
+<DT><A NAME="MIN_DISTANCE_CONSTRNT_UOM_CODE">MIN_DISTANCE_CONSTRNT_UOM_CODE</A><DD>The unit of measure.
+<DT><A NAME="MIN_DISTANCE_CONSTRAINT_BASE">MIN_DISTANCE_CONSTRAINT_BASE</A><DD>The minimum distance required for this rate offering to be valid, in base units.
+<DT><A NAME="REGION_GROUP_GID">REGION_GROUP_GID</A><DD>The Region Group field is an informational region group that allows you to define a set of regions that represent the regions covered by the rate offering. 
+<DT><A NAME="IS_DEPOT_APPLICABLE">IS_DEPOT_APPLICABLE</A><DD>If the Depot Applicable option is selected, then the depot stops (source and/or destination locations) will be saved to the shipment. If it is not selected, the depot stops will not be saved to the shipment, but they will be charged and saved to the shipment financials if it is defined in the itinerary. Values (Y/N).
+<DT><A NAME="RECALCULATE_COST">RECALCULATE_COST</A><DD>For some time-based rates, the shipment cost calculated during bulk plan and build shipment process may need to be recalculated since it is time dependent. The Recalculate Cost option is used to force the recalculating of cost after a shipment is built. This option works in conjunction with the Rerate All Shipments After Bulk Plan parameter as follows. If the Recalculate Cost is set, planning logic will make sure to account for service time-based rating costs when making planning decisions, and that this has the potential for increasing run-time.
+If Rerate All Shipments After Bulk Plan is TRUE, shipments will be re-rated regardless of the Recalculate Cost check box.
+If Rerate All Shipments After Bulk Plan is FALSE and the Recalculate Cost check box is selected, then the system recalculates the shipment cost keeping the same service provider and equipment.
+If Rerate All Shipments After Bulk Plan is FALSE and the Recalculate Cost option check box is cleared, then the shipment cost is not recalculated.
+<DT><A NAME="TRACK_CAPACITY_USAGE">TRACK_CAPACITY_USAGE</A><DD>The Track Capacity Usage field when set to Y, and the Capacity Group field if provided, causes the system to track capacity usage during the planning process.
+If the Track Capacity Usage is N or the Capacity Group field is blank, the system will not track capacity usage during the planning process. Values (Y/N).
+<DT><A NAME="ROUNDING_TYPE">ROUNDING_TYPE</A><DD>The type of rounding that will occur during rating. Value are: N=no rounding, I=round to nearest interval, F=floor, and C=ceiling.
+<DT><A NAME="ROUNDING_INTERVAL">ROUNDING_INTERVAL</A><DD>Numbers will be rounded (or truncated) to the nearest increment of this value.
+<DT><A NAME="ROUNDING_FIELDS_LEVEL">ROUNDING_FIELDS_LEVEL</A><DD>Determines which kinds of fields will be affected by the rounding settings during costing. Values are 0-7, where 0=all fields, 1=none, 2=numeric fields only, 3=unit fields (weight, etc.), 4=currency, 5=numeric and unit fields, 6=numeric and currency fields, and 7=unit and currency fields.
+<DT><A NAME="ROUNDING_APPLICATION">ROUNDING_APPLICATION</A><DD>Determines when to apply the rounding rules. Values are A/N/C/O where A=always, N=never, C=conditionals only, and O=cost calculations only.
+<DT><A NAME="DEFICIT_CALCULATIONS_TYPE">DEFICIT_CALCULATIONS_TYPE</A><DD>When to apply deficit calculations. Values are Y/N/P where Y = Yes, N = No and P = Payant Pour
+<DT><A NAME="IS_CONTRACT_RATE">IS_CONTRACT_RATE</A><DD>Informational indicator to identify rate offerings that are managed for a client in a 3rd party logistics provider setup. Values (Y/N).
+<DT><A NAME="USE_TACT_AS_DISPLAY_RATE_1">USE_TACT_AS_DISPLAY_RATE_1</A><DD>If Y, the build shipment logic will invoke the rating engine a second time, restricting it's search to TACT rates only, and apply the result to the shipment as a display rate.
+<DT><A NAME="IS_DIRECT_ONLY_RATE">IS_DIRECT_ONLY_RATE</A><DD>If Y, this rate will only be applicable to direct shipments.
+<DT><A NAME="HAZARDOUS_RATE_TYPE">HAZARDOUS_RATE_TYPE</A><DD>N - Applies to shipments with no hazardous items, H - Applies only to shipments with hazardous items, A - Applies to hazardous and non-hazardous shipments.
+<DT><A NAME="USE_TACT_AS_DISPLAY_RATE_2">USE_TACT_AS_DISPLAY_RATE_2</A><DD>If Y, the build shipment logic will invoke the rating engine a second time, restricting it's search to TACT rates only, and apply the result.
+<DT><A NAME="USE_TACT_AS_DISPLAY_RATE_3">USE_TACT_AS_DISPLAY_RATE_3</A><DD>If Y, the build shipment logic will invoke the rating engine a second time, restricting it's search to TACT rates only, and apply the result.
+<DT><A NAME="DOMAIN_PROFILE_GID">DOMAIN_PROFILE_GID</A><DD>Providing a domain profile allows for the rate offering to be constrained to the domains in the domain profile and serves as a constraint on the rate offering.
+If none of the rate offerings have a customer domain profile constraint, then all rate offerings are returned.
+If some of the rate offerings have customer domain profiles, the rate offerings are grouped by service provider. For each service provider, only the offerings whose domain profile constraint is satisfied are returned. So, given two rate offerings, one with a constraint, and one without a constraint: if the order release domain list is compatible with the constraint, only the rate offering with the constraint is returned, otherwise, only the offering without the constraint is returned.
+<DT><A NAME="IS_ROUTE_EXECUTION_RATE">IS_ROUTE_EXECUTION_RATE</A><DD>If 'Y', this rate offering is used for Route Execution only. For migration: old existing rate offerings migrated to the default value ('N').
+<DT><A NAME="MIN_TENDER_LEAD_TIME">MIN_TENDER_LEAD_TIME</A><DD>The lower bound of a tender lead time. That is, if tender lead time of a shipment is less than this lower bound, rate would be invalid.
+<DT><A NAME="MIN_TENDER_LEAD_TIME_UOM_CODE">MIN_TENDER_LEAD_TIME_UOM_CODE</A><DD>The minimum tender lead time unit of measure. Days, Hours, minutes.
+<DT><A NAME="MIN_TENDER_LEAD_TIME_BASE">MIN_TENDER_LEAD_TIME_BASE</A><DD>Minimum tender lead time in base units of measure.
+<DT><A NAME="MAX_TENDER_LEAD_TIME">MAX_TENDER_LEAD_TIME</A><DD>The upper bound of tender lead time. That is, if tender lead time of a shipment is bigger than this upper bound, rate would be invalid.
+<DT><A NAME="MAX_TENDER_LEAD_TIME_UOM_CODE">MAX_TENDER_LEAD_TIME_UOM_CODE</A><DD>The maximum tender lead time unit of measure. Days, Hours, minutes.
+<DT><A NAME="MAX_TENDER_LEAD_TIME_BASE">MAX_TENDER_LEAD_TIME_BASE</A><DD>The maximum tender lead time in base units of measure.
+<DT><A NAME="PACKAGE_WEIGHT_MIN">PACKAGE_WEIGHT_MIN</A><DD>Not a constraint. Weight value used when calculating total shipment minimum package weight. During rating, it will be multiplied by the number of packages on the shipment, and accessed by the Minimum Package Weight RBI.
+<DT><A NAME="PACKAGE_WEIGHT_MIN_UOM_CODE">PACKAGE_WEIGHT_MIN_UOM_CODE</A><DD>Package weight minimum unit of measure.
+<DT><A NAME="PACKAGE_WEIGHT_MIN_BASE">PACKAGE_WEIGHT_MIN_BASE</A><DD>Package weight minimum in base unit of measure.
+<DT><A NAME="MAX_AVERAGE_PKG_WEIGHT">MAX_AVERAGE_PKG_WEIGHT</A><DD>Constraint. If the total shipment weight/number of packages > this constraint, the rate will not be considered.
+<DT><A NAME="MAX_AVERAGE_PKG_WEIGH_UOM_CODE">MAX_AVERAGE_PKG_WEIGH_UOM_CODE</A><DD>The unit of measure for the average package weight.
+<DT><A NAME="MAX_AVERAGE_PKG_WEIGH_BASE">MAX_AVERAGE_PKG_WEIGH_BASE</A><DD>Average package weight in base units of measure.
+<DT><A NAME="PACKAGE_COUNT_METHOD">PACKAGE_COUNT_METHOD</A><DD>Determines how packages are counted when testing the Maximum Average Package Weight constraint. L - Use line item package count. U - Ship unit count.
+<DT><A NAME="MAX_SHIPUNIT_LINE_PKG_WEIGHT">MAX_SHIPUNIT_LINE_PKG_WEIGHT</A><DD>The ship unit line weight maximum is used to match with ship unit lines. This field represents the maximum value allowed by this contract for the weight of a single package.
+<DT><A NAME="MAX_SHIPUNIT_LINE_PKG_UOM_CODE">MAX_SHIPUNIT_LINE_PKG_UOM_CODE</A><DD>The unit of measure for ship unit line weight maximum.
+<DT><A NAME="MAX_SHIPUNIT_LINE_PKG_BASE">MAX_SHIPUNIT_LINE_PKG_BASE</A><DD>The maximum ship unit line package base unit of measure.
+<DT><A NAME="MAX_NUM_OF_SHIPMENT_SEGMENTS">MAX_NUM_OF_SHIPMENT_SEGMENTS</A><DD>The Max Num of Shipment Segments field determines the maximum number of segments on a shipment. A segment is defined as starting when product is loaded on the equipment and ending when the equipment is completely emptied.
+<DT><A NAME="RO_TIME_PERIOD_DEF_GID">RO_TIME_PERIOD_DEF_GID</A><DD>The time period definition (if any) assigned to the rate offering for the purposes of tiered rating.
+<DT><A NAME="EXT_RE_FIELDSET_GID">EXT_RE_FIELDSET_GID</A><DD>Specifies the external rating engine fieldset to be used when invoking an external rating engine using our generic interface.
+<DT><A NAME="RATE_OFFERING_SEQ">RATE_OFFERING_SEQ</A><DD>System generated unique identifier for a rate offering. Internal use only.
+<DT><A NAME="LOGIC_CONFIG_GID">LOGIC_CONFIG_GID</A><DD>Specifies the logic config group ID used to look up any logic parameters specified as charge multipliers.
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="INSERT_USER">INSERT_USER</A><DD>The user ID of the data insert user.
+<DT><A NAME="INSERT_DATE">INSERT_DATE</A><DD>Date and time of data insert.
+<DT><A NAME="UPDATE_USER">UPDATE_USER</A><DD>The user ID of the data update user.
+<DT><A NAME="UPDATE_DATE">UPDATE_DATE</A><DD>Date and time of the most recent data update.
+<DT><A NAME="IS_TEMPLATE">IS_TEMPLATE</A><DD>Used to identify rate offerings that will be used as a rate record template for Sourcing. Values (Y/N).
+<DT><A NAME="IS_SOURCING_RATE">IS_SOURCING_RATE</A><DD>Indicates is the rate offering is a sourcing rate offering. Sourcing rates are view only within the system. Values (Y/N).
+<DT><A NAME="ATTRIBUTE1">ATTRIBUTE1</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE2">ATTRIBUTE2</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE3">ATTRIBUTE3</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE4">ATTRIBUTE4</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE5">ATTRIBUTE5</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE6">ATTRIBUTE6</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE7">ATTRIBUTE7</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE8">ATTRIBUTE8</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE9">ATTRIBUTE9</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE10">ATTRIBUTE10</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE11">ATTRIBUTE11</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE12">ATTRIBUTE12</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE13">ATTRIBUTE13</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE14">ATTRIBUTE14</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE15">ATTRIBUTE15</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE16">ATTRIBUTE16</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE17">ATTRIBUTE17</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE18">ATTRIBUTE18</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE19">ATTRIBUTE19</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE20">ATTRIBUTE20</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE_NUMBER1">ATTRIBUTE_NUMBER1</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER2">ATTRIBUTE_NUMBER2</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER3">ATTRIBUTE_NUMBER3</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER4">ATTRIBUTE_NUMBER4</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER5">ATTRIBUTE_NUMBER5</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER6">ATTRIBUTE_NUMBER6</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER7">ATTRIBUTE_NUMBER7</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER8">ATTRIBUTE_NUMBER8</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER9">ATTRIBUTE_NUMBER9</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER10">ATTRIBUTE_NUMBER10</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_DATE1">ATTRIBUTE_DATE1</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE2">ATTRIBUTE_DATE2</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE3">ATTRIBUTE_DATE3</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE4">ATTRIBUTE_DATE4</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE5">ATTRIBUTE_DATE5</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE6">ATTRIBUTE_DATE6</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE7">ATTRIBUTE_DATE7</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE8">ATTRIBUTE_DATE8</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE9">ATTRIBUTE_DATE9</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE10">ATTRIBUTE_DATE10</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="FALLBACK_RATE_SERVICE_GID">FALLBACK_RATE_SERVICE_GID</A><DD>The fall back rate service will be used for driving the shipment if the regular rate service is unable to drive the shipment. For example, you may typically have voyage information for two months into the future. However, sometimes a possible order will come in for three months into the future. This works for all rate inquiry types. For example, this will enable you to run rate inquiry Network Rate and Route for this order information, using the same itineraries and rates, and get answers for rate and route even though you do not have voyage information that far in the future. The parameter FALLBACK RS NUM OF DAYS determines how many days into the future to allow use of the fallback rate offering.
+<DT><A NAME="PARENT_RATE_OFFERING_GID">PARENT_RATE_OFFERING_GID</A><DD>The Parent Rate Offering field is used with rate maintenance. The Parent Rate Offering ID provides a way to track different versions of the rates during the approval process. To compare rate versions, you must specify either a parent rate offering ID or parent rate record ID on any template rate offerings or rate records.
+<DT><A NAME="CALC_CHARGEABLE_WT_VOL_WITH">CALC_CHARGEABLE_WT_VOL_WITH</A><DD>This field provides different options for calculating the shipments total weight and volume. "Shipment Total Dimensional Weight/Volume", the chargeable weight/volume will be calculated based on the Shipment Total Dimensional Weight/Volume. "Sum of Individual Ship Unit Dimensional Weight/Volume", the chargeable weight/volume will be calculated based on the Sum of Individual Ship Unit Dimensional Weight/Volume.
+<DT><A NAME="IS_DIGITAL_FREIGHT">IS_DIGITAL_FREIGHT</A><DD>If set to Y, then fetch rates from digital freight and use them only for tender.
+<DT><A NAME="MAX_DIGI_FRT_PCT">MAX_DIGI_FRT_PCT</A><DD>Define a percentage around how much higher the carrier rates are compared to the planned cost of the shipment when using rates from digital freight.
+<DT><A NAME="ABSOLUTE_COST_DF">ABSOLUTE_COST_DF</A><DD>Absolute cost for digital freight rates.
+<DT><A NAME="ABSOLUTE_COST_DF_BASE">ABSOLUTE_COST_DF_BASE</A><DD>Absolute cost in base units.
+<DT><A NAME="ABSOLUTE_COST_DF_CURR_GID">ABSOLUTE_COST_DF_CURR_GID</A><DD>The currency GID for the absolute cost.
+<DT><A NAME="IS_MARKET_RATE">IS_MARKET_RATE</A><DD>If Y then this rate will be used to fetch market rates for the shipment.
+<DT><A NAME="SERVPROV_PROFILE_GID">SERVPROV_PROFILE_GID</A><DD>A unique identifier to define the group profile for multiple service providers.
+<DT><A NAME="RATE_SERVICE_PROFILE_GID">RATE_SERVICE_PROFILE_GID</A><DD>A unique identifier to define the group profile for multiple rate services.
+<DT><A NAME="MODE_PROFILE_GID">MODE_PROFILE_GID</A><DD>A unique identifier to define the group profile for multiple modes.
+</DL>
+</BODY>
+</HTML>

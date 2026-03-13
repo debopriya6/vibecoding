@@ -1,0 +1,22 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - TRANSPORTATION_WORKBENCH</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - TRANSPORTATION_WORKBENCH</H1>
+<DL>
+<DT><A NAME="LAYOUT_GID">LAYOUT_GID</A><DD>The Layout GID provided by the user. This needs to be unique. What this means is that two users cannot share the same layout gid.
+<DT><A NAME="GL_USER_GID">GL_USER_GID</A><DD>gl_user_gid is deprecated as of 6.4.3
+<DT><A NAME="LAYOUT_NUMBER">LAYOUT_NUMBER</A><DD>This corersponds to the internal layout being used for a layout id for a user.  gl_user_gid and layout_number form a unique constraint
+<DT><A NAME="LAYOUT_SEQ_NUM">LAYOUT_SEQ_NUM</A><DD>A unique sequence number to identify the layout.
+<DT><A NAME="GENERATE_MDS">GENERATE_MDS</A><DD>Whether to re-generate related MDS customization documents from layout XML. Typically populated by migration project, checked and reset by Workbench Designer at runtime.
+<DT><A NAME="AUTO_REFRESH">AUTO_REFRESH</A><DD>Whether Workbench should auto refresh data for all components in the layout.
+<DT><A NAME="AUTO_REFRESH_INTERVAL">AUTO_REFRESH_INTERVAL</A><DD>Specify the frequency of auto refresh.  For performance purpose, the interval should be at least 5 minutes.
+<DT><A NAME="LAYOUT_FORMAT">LAYOUT_FORMAT</A><DD>An optional layout format (skin) predefined by Workbench
+<DT><A NAME="LAYOUT_JSON">LAYOUT_JSON</A><DD>Layout definition in JSON format
+<DT><A NAME="IS_LEGACY">IS_LEGACY</A><DD>Whether the layout is in legacy format (Using LAYOUT_XML for ADF Workbench) or not
+<DT><A NAME="OTM_RELEASE">OTM_RELEASE</A><DD>Release ID - full release string
+</DL>
+</BODY>
+</HTML>

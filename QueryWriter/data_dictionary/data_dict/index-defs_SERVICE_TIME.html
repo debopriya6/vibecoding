@@ -1,0 +1,15 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - SERVICE_TIME</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - SERVICE_TIME</H1>
+Associates a timeframe with a rate geo.  For instance, you could specify that it takes 6 hours to get from San Francisco to Los Angeles.  If you would prefer to group lanes together (time estimates don't need to be so specific), then you could create a RATE_ZONE_PROFILE, and then associate lanes together within the RATE_ZONE_PROFILE_D table.  The service time would then be associated in the RATE_ZONE_SERVICE_TIME table.<P>
+<DL>
+<DT><A NAME="X_LANE_GID">X_LANE_GID</A><DD>GC3 Global identifier for the entity. Is created by concatenating Domain Name,"." and XID.
+<DT><A NAME="RATE_SERVICE_GID">RATE_SERVICE_GID</A><DD>GC3 Global identifier for the entity. Is created by concatenating Domain Name,"." and XID.
+<DT><A NAME="SERVICE_TIME_VALUE_BASE">SERVICE_TIME_VALUE_BASE</A><DD>SERVICE_TIME_VALUE in base units.
+</DL>
+</BODY>
+</HTML>

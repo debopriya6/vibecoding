@@ -1,0 +1,69 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - LNM_SHIPMENT</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - LNM_SHIPMENT</H1>
+<DL>
+<DT><A NAME="SHIPMENT_GID">SHIPMENT_GID</A><DD>GC3 Global identifier for the entity. Is created by concatenating Domain Name,"." and XID.
+<DT><A NAME="SHIPMENT_XID">SHIPMENT_XID</A><DD>A system generated unique identifier for the shipment withoout the domain.
+<DT><A NAME="BULK_PLAN_GID">BULK_PLAN_GID</A><DD>If the shipment was planned via the bulk plan process, then the global identifier for the bulk plan.
+<DT><A NAME="SOURCE_LOCATION_GID">SOURCE_LOCATION_GID</A><DD>The global identifier of the source location of the shipment.
+<DT><A NAME="DEST_LOCATION_GID">DEST_LOCATION_GID</A><DD>The global identifier of the destination location of the shipment.
+<DT><A NAME="SERVPROV_GID">SERVPROV_GID</A><DD>GC3 Global identifier for the entity. Is created by concatenating Domain Name,"." and XID.
+<DT><A NAME="TRANSPORT_MODE_GID">TRANSPORT_MODE_GID</A><DD>A unique identifier to define the transportation modes. (includes the domain name as part of the key)
+<DT><A NAME="START_TIME">START_TIME</A><DD>The actual shipment start time. Initially it is the system expected start time. It is updated once the carrier actually starts the shipment.
+<DT><A NAME="END_TIME">END_TIME</A><DD>This is the time the shipment is delievered. Initially this is the system expected delivery time. It is updated with the actual delivery time when the shipment is delivered.
+<DT><A NAME="PLANNING_PARAMETER_SET_GID">PLANNING_PARAMETER_SET_GID</A><DD>This column holds the planning parameter set gid which is used in building this shipment
+<DT><A NAME="TOTAL_ACTUAL_COST">TOTAL_ACTUAL_COST</A><DD>This field stores the total actual cost of the shipment.
+<DT><A NAME="TOTAL_ACTUAL_COST_BASE">TOTAL_ACTUAL_COST_BASE</A><DD>TOTAL_ACTUAL_COST in base units.
+<DT><A NAME="TOTAL_WEIGHTED_COST_BASE">TOTAL_WEIGHTED_COST_BASE</A><DD>TOTAL_WEIGHTED_COST in base units.
+<DT><A NAME="NUM_ORDER_RELEASES">NUM_ORDER_RELEASES</A><DD>Number of order releases that are on this shipment.
+<DT><A NAME="NUM_STOPS">NUM_STOPS</A><DD>Number of shipment_stop records related to this shipment.
+<DT><A NAME="TOTAL_ITEM_PACKAGE_COUNT">TOTAL_ITEM_PACKAGE_COUNT</A><DD>Summary of ITEM_PACKAGE_COUNT of all line items.
+<DT><A NAME="TOTAL_WEIGHT_BASE">TOTAL_WEIGHT_BASE</A><DD>TOTAL_WEIGHT in base units.
+<DT><A NAME="TOTAL_VOLUME_BASE">TOTAL_VOLUME_BASE</A><DD>TOTAL_VOLUME in base units.
+<DT><A NAME="RATE_OFFERING_GID">RATE_OFFERING_GID</A><DD>GC3 Global identifier for the entity. Is created by concatenating Domain Name,"." and XID.
+<DT><A NAME="IS_TEMPLATE">IS_TEMPLATE</A><DD>Indicates whether a shipment is a template.
+<DT><A NAME="IS_SPOT_COSTED">IS_SPOT_COSTED</A><DD>Y/N based on whether the shipment cost is a spot cost specified by the service provider during a spot bid/broadcast tender.
+<DT><A NAME="SHIPMENT_AS_WORK">SHIPMENT_AS_WORK</A><DD>Flag to indicate the shipment as work
+<DT><A NAME="CM_PREV_DEST_LOCATION_GID">CM_PREV_DEST_LOCATION_GID</A><DD>Destination LOCATION_GID of the previous shipment in the CM tour.
+<DT><A NAME="CM_NEXT_SOURCE_LOCATION_GID">CM_NEXT_SOURCE_LOCATION_GID</A><DD>Source LOCATION_GID of the next shipment in the CM tour
+<DT><A NAME="CM_NAME">CM_NAME</A><DD>SHIPMENT_GID of the first shipment in the tour. If the CM tour is received as input to GC3, this is the supplied tour id
+<DT><A NAME="CM_SEQUENCE_NUM">CM_SEQUENCE_NUM</A><DD>Indicates the shipment's sequence in the CM tour
+<DT><A NAME="CM_COST">CM_COST</A><DD>The shipment cost when the shipment is part of a CM tour.
+<DT><A NAME="CM_COST_BASE">CM_COST_BASE</A><DD>CM_COST in base units.
+<DT><A NAME="CM_COST_CURRENCY_GID">CM_COST_CURRENCY_GID</A><DD>GC3 Global identifier for the entity. Is created by concatenating Domain Name,"." and XID.
+<DT><A NAME="CM_EMPTY_DISTANCE">CM_EMPTY_DISTANCE</A><DD>The empty leg distance between previous and this shipments
+<DT><A NAME="CM_EMPTY_DISTANCE_BASE">CM_EMPTY_DISTANCE_BASE</A><DD>CM_EMPTY_DISTANCE in base units.
+<DT><A NAME="CM_EMPTY_DISTANCE_UOM_CODE">CM_EMPTY_DISTANCE_UOM_CODE</A><DD>The unit of CM_EMPTY_DISTANCE
+<DT><A NAME="WEIGH_CODE">WEIGH_CODE</A><DD>THE TYPE OF WEIGHT.
+<DT><A NAME="RULE_7">RULE_7</A><DD>Y,N NOTIFICATION FROM SHIPPER TO CARRIER THAT SHIPPER IS NOT LIABLE FOR FREIGHT CHARGES.
+<DT><A NAME="SHIPMENT_RELEASED">SHIPMENT_RELEASED</A><DD>Y/N, USED IN RAIL SHIPPING TO INDICATE THAT THE SHIPMENT IS READY.
+<DT><A NAME="IS_COST_FIXED">IS_COST_FIXED</A><DD>Indicates shipment cost is a fixed cost.
+<DT><A NAME="IS_RATE_GEO_FIXED">IS_RATE_GEO_FIXED</A><DD>User assigned rate geo is fixed.
+<DT><A NAME="IS_RATE_OFFERING_FIXED">IS_RATE_OFFERING_FIXED</A><DD>User assigned rate offering is fixed.
+<DT><A NAME="IS_PREFERRED_CARRIER">IS_PREFERRED_CARRIER</A><DD>Flag indicating whether the carrier selected for the shipment is preferred.
+<DT><A NAME="IS_EQUIPMENT_FIXED">IS_EQUIPMENT_FIXED</A><DD>Is_Equipment_Fixed is used to check if a service provider can update the equipment_number and equipment_initials when accepting a tendered shipment.
+<DT><A NAME="IS_RECALC_TOTALS">IS_RECALC_TOTALS</A><DD>Turns on/off totaling logic
+<DT><A NAME="HAS_APPOINTMENTS">HAS_APPOINTMENTS</A><DD>Indicates if any stops on the shipment have appointments
+<DT><A NAME="IN_TRAILER_BUILD">IN_TRAILER_BUILD</A><DD>Flag indicating whether this shipment is in a Trailer Build shipment group
+<DT><A NAME="IS_FIXED_DISTANCE">IS_FIXED_DISTANCE</A><DD>Boolean, defaults to N.  When set to Y, this flag indicates a user-entered value for the total_loaded_distance field
+<DT><A NAME="WORK_ASSIGNMENT_BULK_PLAN_GID">WORK_ASSIGNMENT_BULK_PLAN_GID</A><DD>Work assignment bulk plan ID which is generated during work assignment bulk plan process.
+<DT><A NAME="ORIGINAL_SHIPMENT_GID">ORIGINAL_SHIPMENT_GID</A><DD>OTM Shipment GID
+<DT><A NAME="PLANNED_CO2_EMISSION">PLANNED_CO2_EMISSION</A><DD>CO2 emissions recorded while planning the shipment.
+<DT><A NAME="PLANNED_CO2_EMISSION_BASE">PLANNED_CO2_EMISSION_BASE</A><DD>Planned CO2 emissions in base unit of measure.
+<DT><A NAME="PLANNED_CO2_EMISSION_UOM">PLANNED_CO2_EMISSION_UOM</A><DD>Unit of Measure for the planned CO2 emissions.
+<DT><A NAME="ACTUAL_CO2_EMISSION">ACTUAL_CO2_EMISSION</A><DD>Actual CO2 emissions for the shipment.
+<DT><A NAME="ACTUAL_CO2_EMISSION_BASE">ACTUAL_CO2_EMISSION_BASE</A><DD>Actual CO2 emissions in base unit of measure.
+<DT><A NAME="ACTUAL_CO2_EMISSION_UOM">ACTUAL_CO2_EMISSION_UOM</A><DD>Unit of Measure for the actual CO2 emissions.
+<DT><A NAME="PLANNED_CO2_EQ_EMISSION">PLANNED_CO2_EQ_EMISSION</A><DD>CO2 equivalent emissions recorded while planning the shipment.
+<DT><A NAME="PLANNED_CO2_EQ_EMISSION_BASE">PLANNED_CO2_EQ_EMISSION_BASE</A><DD>Actual CO2 equivalent emissions in base unit of measure.
+<DT><A NAME="PLANNED_CO2_EQ_EMISSION_UOM">PLANNED_CO2_EQ_EMISSION_UOM</A><DD>Unit of Measure for the planned CO2 equivalent emissions.
+<DT><A NAME="ACTUAL_CO2_EQ_EMISSION">ACTUAL_CO2_EQ_EMISSION</A><DD>Actual CO2 equivalent emissions for the shipment.
+<DT><A NAME="ACTUAL_CO2_EQ_EMISSION_BASE">ACTUAL_CO2_EQ_EMISSION_BASE</A><DD>Actual CO2 equivalent emissions in base unit of measure.
+<DT><A NAME="ACTUAL_CO2_EQ_EMISSION_UOM">ACTUAL_CO2_EQ_EMISSION_UOM</A><DD>Unit of Measure for the actual CO2 equivalent emissions.
+</DL>
+</BODY>
+</HTML>

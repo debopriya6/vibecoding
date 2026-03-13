@@ -1,0 +1,23 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - PERF_METRIC_TYPE</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - PERF_METRIC_TYPE</H1>
+A common metric type for scalar metrics across a component. E.g., Backlog for Event Queues where the scalar metric is the Backlog for a specific Event Queue.<P>
+<DL>
+<DT><A NAME="PERF_METRIC_TYPE_GID">PERF_METRIC_TYPE_GID</A><DD>Metric Type ID
+<DT><A NAME="PERF_METRIC_COMPONENT_GID">PERF_METRIC_COMPONENT_GID</A><DD>Metric component
+<DT><A NAME="LABEL_GID">LABEL_GID</A><DD>Translatable type label
+<DT><A NAME="DESCRIPTION_GID">DESCRIPTION_GID</A><DD>Translatable type description
+<DT><A NAME="IS_COUNT">IS_COUNT</A><DD>If Y, the metric type represents an object count during the time window (e.g. logging requests). Otherwise, it represents an average performance over the time window (e.g. average execution time).
+<DT><A NAME="PRECISION">PRECISION</A><DD>For non-count metric types, the floating point precision for output.
+<DT><A NAME="IS_COLLECTING">IS_COLLECTING</A><DD>If Y, metrics collection for this type is enabled; otherwise, metrics are not collected.
+<DT><A NAME="IS_TRACKING_MAX_CAUSE">IS_TRACKING_MAX_CAUSE</A><DD>If Y, the metric is tracking the cause of the maximum value in the dataset.
+<DT><A NAME="MIN_THRESHOLD_COUNT">MIN_THRESHOLD_COUNT</A><DD>The minimum number of data points for meaningful threshold analysis.
+<DT><A NAME="MIN_PERSIST_COUNT">MIN_PERSIST_COUNT</A><DD>The minimum number of data points per hour before the metric persists into historical tables.
+<DT><A NAME="FORCE_COLLECT">FORCE_COLLECT</A><DD>If Y, users cannot turn off the metric.
+</DL>
+</BODY>
+</HTML>

@@ -1,0 +1,34 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - Q_INTEGRATION_OUT</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - Q_INTEGRATION_OUT</H1>
+<DL>
+<DT><A NAME="Q_EVENT_SEQ">Q_EVENT_SEQ</A><DD>Queue sequence for the outbound integration.
+<DT><A NAME="Q_PREEMPTION_PRIORITY">Q_PREEMPTION_PRIORITY</A><DD>A sequence used for queue preemption.
+<DT><A NAME="Q_START">Q_START</A><DD>Time the event was last queued. If the event is scheduled, this will equal the scheduled time. If resubmitted, the resubmit time. Otherwise it matches the insert date.
+<DT><A NAME="Q_STATE">Q_STATE</A><DD>Queue state of the event (QUEUED, ACTIVE, CANCELED, PROCESSED, FAILED)
+<DT><A NAME="Q_TIME">Q_TIME</A><DD>Time the event spent in queue
+<DT><A NAME="Q_TIME_UOM_CODE">Q_TIME_UOM_CODE</A><DD>Unit of measure for the q_time.
+<DT><A NAME="Q_TIME_BASE">Q_TIME_BASE</A><DD>Database base value for the q_time.
+<DT><A NAME="Q_PROCESS_START">Q_PROCESS_START</A><DD>Time the event was last dequeued and passed to the executor for processing.
+<DT><A NAME="Q_PROCESS_TIME">Q_PROCESS_TIME</A><DD>Time the event took to execute.
+<DT><A NAME="Q_PROCESS_TIME_UOM_CODE">Q_PROCESS_TIME_UOM_CODE</A><DD>Unit of measure for the q_process_time.
+<DT><A NAME="Q_PROCESS_TIME_BASE">Q_PROCESS_TIME_BASE</A><DD>Database base value for the q_process_time.
+<DT><A NAME="Q_LOG_PROCESS_ID">Q_LOG_PROCESS_ID</A><DD>ID linking the event execution to the system logs.
+<DT><A NAME="Q_PROCESS_MACHINE_GID">Q_PROCESS_MACHINE_GID</A><DD>The application machine that polled and executed the event
+<DT><A NAME="Q_APP_SERVER_GID">Q_APP_SERVER_GID</A><DD>The application server that polled and executed the event
+<DT><A NAME="Q_RELATED_QUEUE_SEQ">Q_RELATED_QUEUE_SEQ</A><DD>Sequence of the parent queue event that populated this event.
+<DT><A NAME="P_QUEUE_START_KEY">P_QUEUE_START_KEY</A><DD>Index for date-based partitioning
+<DT><A NAME="I_TRANSMISSION_NO">I_TRANSMISSION_NO</A><DD>Specifies the transmission number for the event.
+<DT><A NAME="EXTERNAL_SYSTEM_GID">EXTERNAL_SYSTEM_GID</A><DD>Specifies the external system ID for the outbound integration event.
+<DT><A NAME="COM_METHOD_GID">COM_METHOD_GID</A><DD>Specifies the communication method for the outbound integration event.
+<DT><A NAME="TOPIC_DESCRIPTION">TOPIC_DESCRIPTION</A><DD>A short description of the topic, displayed on the outbound integration events finder.
+<DT><A NAME="TOPIC_CLASS_NAME">TOPIC_CLASS_NAME</A><DD>Workflow topic class of the event.
+<DT><A NAME="TOPIC_PARAMETERS">TOPIC_PARAMETERS</A><DD>Workflow parameters for the event.
+<DT><A NAME="TYPE">TYPE</A><DD>Specifies if the type of event is a BUILD for generating the outbound xml, or TRANSPORT for actually sending the data.
+</DL>
+</BODY>
+</HTML>

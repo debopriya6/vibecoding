@@ -1,0 +1,21 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - AUDIT_EVENT_TYPE</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - AUDIT_EVENT_TYPE</H1>
+A type of auditable event.<P>
+<DL>
+<DT><A NAME="AUDIT_EVENT_TYPE_GID">AUDIT_EVENT_TYPE_GID</A><DD>A unique ID for the auditable event type.
+<DT><A NAME="AUDIT_EVENT_TYPE_XID">AUDIT_EVENT_TYPE_XID</A><DD>The XID for the auditable event type.
+<DT><A NAME="AUDIT_EVENT_ZONE">AUDIT_EVENT_ZONE</A><DD>Defines the security zone for this type of auditable event. To view an event a user must be granted the ACL representing its security zone. This is also used to organize OPS logging by security zone and set the logging lifespan.
+<DT><A NAME="REVERTIBLE">REVERTIBLE</A><DD>A flag denoting whether the auditable event type is revertible: NONE = no; LATEST = only the latest event; ALL = all events.
+<DT><A NAME="IS_STRUCTURED">IS_STRUCTURED</A><DD>If Y, the auditable event supports structured comparison of any changed (e.g. agents).
+<DT><A NAME="STRUCTURED_MIME_TYPE">STRUCTURED_MIME_TYPE</A><DD>A standard MIME type for structured details. If null, structured details are handled by an internal renderer.
+<DT><A NAME="LIFESPAN">LIFESPAN</A><DD>The maximum lifespan of this type of auditable event, in days.
+<DT><A NAME="LOGGING">LOGGING</A><DD>The level of OPS logging: NONE = none; TOP-LEVEL = event type/date/object; REASON-SOURCE = reason/source/user; ALL = previous/current values.
+<DT><A NAME="IS_ACTIVE">IS_ACTIVE</A><DD>If Y, the event type is actively auditing events.
+</DL>
+</BODY>
+</HTML>

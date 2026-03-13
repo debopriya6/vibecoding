@@ -1,0 +1,18 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - LNM_DATARULE_DEF</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - LNM_DATARULE_DEF</H1>
+Used to create the Data Rule Definitions for Logistics Network Modeling. Pre-defined rule type for data manipulation when creating a project or scenario. There are two types of pre-defined rules: columns and Java. Columns rule modifies data specified by the update_table and list of column_name specified in the LNM_DATARULE_PARAM. A Java rule uses a Java plugin of type LNM_DATARULE_DEF to update data.<P>
+<DL>
+<DT><A NAME="DATARULE_DEFINITION_GID">DATARULE_DEFINITION_GID</A><DD>The global identifier for lnm_data_rule_def.
+<DT><A NAME="DATARULE_DEFINITION_XID">DATARULE_DEFINITION_XID</A><DD>The xid column for the lnm_data_rule_def.
+<DT><A NAME="RULE_TYPE">RULE_TYPE</A><DD>Type of rule. Allowed values are COLUMNS and JAVA.
+<DT><A NAME="TABLE_NAME">TABLE_NAME</A><DD>Name of impacted table.
+<DT><A NAME="JAVA_PLUGIN_GID">JAVA_PLUGIN_GID</A><DD>Java plugin implementing the data rule interface. It must be of type LNM_DATARULE_DEF.
+<DT><A NAME="RULE_GROUP">RULE_GROUP</A><DD>Usability grouping for data rule.
+</DL>
+</BODY>
+</HTML>

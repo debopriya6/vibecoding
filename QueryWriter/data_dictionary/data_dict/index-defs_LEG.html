@@ -1,0 +1,106 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - LEG</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - LEG</H1>
+The leg defines the path between the source and destination. It identifies other constraints like mode of transportation (only trucks allowed, air mode etc.)<P>
+<DL>
+<DT><A NAME="LEG_GID">LEG_GID</A><DD>Contains the GID for the leg.
+<DT><A NAME="LEG_XID">LEG_XID</A><DD>Contains the XID for the leg.
+<DT><A NAME="LEG_NAME">LEG_NAME</A><DD>The leg name for this itinerary leg. Note: If entering an Itinerary Leg from an Itinerary Leg Detail, instead of entering an Itinerary Leg Name, a Sequence Number is entered.
+<DT><A NAME="LEG_CLASSIFICATION_GID">LEG_CLASSIFICATION_GID</A><DD>The GID for the leg classification. An itinerary leg classification allows you to apply a specific label to any leg for identification purposes or to associate order release constraints with a leg.
+<DT><A NAME="SOURCE_LOCATION_GID">SOURCE_LOCATION_GID</A><DD>Contains the GID for the source location for the leg.
+<DT><A NAME="DEST_LOCATION_PROFILE_GID">DEST_LOCATION_PROFILE_GID</A><DD>Contains the GID for the destination location profile for the leg.
+<DT><A NAME="DEST_LOCATION_RADIUS">DEST_LOCATION_RADIUS</A><DD>The Location Radius field creates a radius around the destination location. The leg can use any location within the radius with the same role as the destination location. Enter a numeric value and a distance measure (miles, kilometers, or nautical miles) to represent size of the area. You can limit the number of locations that are evaluated by the planning logic when building a shipment by using the Max Location Count field.
+<DT><A NAME="DEST_LOCATION_RADIUS_UOM_CODE">DEST_LOCATION_RADIUS_UOM_CODE</A><DD>The unit of measure for the destination location radius.
+<DT><A NAME="DEST_LOCATION_RADIUS_BASE">DEST_LOCATION_RADIUS_BASE</A><DD>The destination location radius in base units.
+<DT><A NAME="DEST_RADIUS_EMPHASIS">DEST_RADIUS_EMPHASIS</A><DD>Use the Location Radius Emphasis field to determine the location that acts as the geographic center for the location radius. Make a selection from the Location Radius Emphasis drop-down menu: Select Order Source or Order Destination to assign a radius around locations defined on the order, or select Leg Location to assign the location defined on the leg.
+Note: For itineraries based on regions, if the Location Radius Emphasis field is valued, but the Location Radius field is not, destination locations are determined based on the region ID and the location role defined on the leg. All locations in the region with the same location role as the one defined on the itinerary can act as the destination. You can use this method to pinpoint locations in a region as destination that have specific roles, such as airports or seaports.
+<DT><A NAME="CREATE_SINGLE_SHIPMENT">CREATE_SINGLE_SHIPMENT</A><DD>Indicates whether or not there should be one shipment created per equipment needed on this leg (N) or one shipment for all equipment needed on this leg (Y).
+<DT><A NAME="IS_PRIMARY">IS_PRIMARY</A><DD>Check box used to designate the primary leg for multi-leg itineraries. The primary leg obeys the constraints of order releases that use the itinerary. For example, it uses the transport mode, service provider, and equipment that appear on the order release.
+<DT><A NAME="SOURCE_LOCATION_ROLE_GID">SOURCE_LOCATION_ROLE_GID</A><DD>Contains the GID for the source location role for the leg.
+<DT><A NAME="DEST_LOCATION_GID">DEST_LOCATION_GID</A><DD>Contains the GID for the destination location for the leg.
+<DT><A NAME="DEST_LOCATION_ROLE_GID">DEST_LOCATION_ROLE_GID</A><DD>Contains the GID for the destination location role for the leg.
+<DT><A NAME="SERVPROV_PROFILE_GID">SERVPROV_PROFILE_GID</A><DD>Contains the GID for the service provider's profile for the leg.
+<DT><A NAME="EQUIPMENT_GROUP_PROFILE_GID">EQUIPMENT_GROUP_PROFILE_GID</A><DD>Contains the GID for the equipment group profile for the leg.
+<DT><A NAME="MODE_PROFILE_GID">MODE_PROFILE_GID</A><DD>Contains the GID for the mode profile for the leg.
+<DT><A NAME="QUALITY_FACTOR_PROFILE_GID">QUALITY_FACTOR_PROFILE_GID</A><DD>Contains the GID for the quality factor profile.
+<DT><A NAME="EXPECTED_TRANSIT_TIME">EXPECTED_TRANSIT_TIME</A><DD>Contains the expected time for this leg of the shipment to take.
+<DT><A NAME="EXPECTED_TRANSIT_TIME_UOM_CODE">EXPECTED_TRANSIT_TIME_UOM_CODE</A><DD>Unit of measure for the expected transit time.
+<DT><A NAME="EXPECTED_TRANSIT_TIME_BASE">EXPECTED_TRANSIT_TIME_BASE</A><DD>The expected transit time in base units.
+<DT><A NAME="EXPECTED_COST">EXPECTED_COST</A><DD>Contains the expected cost for this leg.
+<DT><A NAME="EXPECTED_COST_BASE">EXPECTED_COST_BASE</A><DD>The expected cost in base units.
+<DT><A NAME="EXPECTED_COST_CURRENCY_GID">EXPECTED_COST_CURRENCY_GID</A><DD>Contains the currency for the expected cost of the leg.
+<DT><A NAME="ARRANGEMENT_RESPONSIBILITY">ARRANGEMENT_RESPONSIBILITY</A><DD>N/A
+<DT><A NAME="EQUIPMENT_ASSIGNMENT_TYPE">EQUIPMENT_ASSIGNMENT_TYPE</A><DD>Indicates how equipment groups are assigned for this Leg. A value of 'N' indicates that No Equipment will be used (i.e. it's loose freight), 'O' stands for Optimize Equipment (i.e. run through Container Optimization), and 'R' stands for Re-use Equipment from Previous Leg (or Optimize if no previous equipment is available).
+<DT><A NAME="CALCULATE_CONTRACTED_RATE">CALCULATE_CONTRACTED_RATE</A><DD>The Calculate Contracted Rate check box should be selected if you want Oracle Transportation Management to calculate the cost and service time associated with the leg. When selected, Oracle Transportation Management runs processing to locate a rate for the leg. Oracle Transportation Management searches for a rate based on the lane information and matches that to the source and destination on the leg of the itinerary.
+<DT><A NAME="CALCULATE_SERVICE_TIME">CALCULATE_SERVICE_TIME</A><DD>The Calculate Service Time check box should be selected if you want to allow Oracle Transportation Management to select the service time from the rate offering that applies to the leg. Service time is made up of details such as, drive time, work time, and rest time which are associated with travelling from one location to another. For the transportation modes air, rail, and vessel travel, the service times are calculated based on transportation schedules available for each mode. Note: If using arbitrary locations on an itinerary, this check box must be selected, otherwise OTM will not be able to calculate a service time for that leg and when trying to plan the order via show routing options, planning will fail.
+<DT><A NAME="RATE_OFFERING_GID">RATE_OFFERING_GID</A><DD>The rate offering GID.
+<DT><A NAME="RATE_GEO_GID">RATE_GEO_GID</A><DD>The Rate Geo GID.
+<DT><A NAME="X_DOCK_LOCATION_GID">X_DOCK_LOCATION_GID</A><DD>The cross dock location GID.
+<DT><A NAME="HAZMAT_REGION_GID">HAZMAT_REGION_GID</A><DD>The hazmat region GID.
+<DT><A NAME="INTERMEDIARY_CORPORATION_GID">INTERMEDIARY_CORPORATION_GID</A><DD>A GID that represents the corporation that the location represents. The GID contains the domain portion.
+<DT><A NAME="RULE_11_INDICATOR">RULE_11_INDICATOR</A><DD>If this is not null, it identifies the leg as being part of a rail rule 11 Itinerary segment and determines if the shipment built from the leg is tendered or not.
+<DT><A NAME="RAIL_INTER_MODAL_PLAN_GID">RAIL_INTER_MODAL_PLAN_GID</A><DD>This is the rail inter-modal plan GID. E.g. Plan 20 - door-to-door, Plan 25 - ramp-to-ramp, etc.
+<DT><A NAME="CUSTOMER_RATE_CODE">CUSTOMER_RATE_CODE</A><DD>This code signifies what rate is used on a Leg, either 'C' for the Customer's rate, or 'S' for the Shipper's rate.
+<DT><A NAME="COFC_TOFC">COFC_TOFC</A><DD>Container-On-Flat-Car_Trailer-On-Flat-Car code used along with the Rail_Inter_Modal_Plan_gid to determine the rate.
+<DT><A NAME="EQUIP_GROUP_PROFILE_SET_GID">EQUIP_GROUP_PROFILE_SET_GID</A><DD>The GID for the Multi-Modal Equipment Set. The Multi-Modal Equipment Sets allows Oracle Transportation Management to evaluate multiple equipment options within an itinerary for both the multi-leg and multi-stop algorithms. You can specify an equipment group profile set on the leg of an itinerary that supports multi-stop planning. You can specify a single equipment group profile or a set containing multiple equipment group profiles and Oracle Transportation Management will select the best fit equipment group from within each profile and rate it. The least-cost feasible option across all these equipment groups will be chosen.
+<DT><A NAME="SERVPROV_ASSIGNMENT_TYPE">SERVPROV_ASSIGNMENT_TYPE</A><DD>Valid values are O and R, which stand for Optimize and Re-use. "Optimize" will be the default and allow the system to find the best service provider for each leg. "Re-use" will force the system to keep the same service provider on this leg that was used on the previous one.
+<DT><A NAME="MAX_LOCATION_COUNT">MAX_LOCATION_COUNT</A><DD>Allows you to limit the number of locations that are evaluated by the planning logic when building a shipment by using the Max Location Count field.
+<DT><A NAME="AUTO_CONSOLIDATION_TYPE">AUTO_CONSOLIDATION_TYPE</A><DD>The Auto Consolidation Type defines the way shipments on this leg get consolidated. Choose one of the following options:
+No Auto Consolidation indicates that there is no consolidation or multi-stop planning on this leg.
+Multi-stop into One Equipment indicates that shipments built on this leg are sent to multi-stop algorithm to consolidate into multi-stop shipments with one piece of equipment for each multi-stop shipment. Only the first leg and last leg of an itinerary can have this Auto Consolidation Type.
+Consolidate into One Equipment: indicates that shipments built on this leg with the same Source and Destination Locations are consolidated together if they can fit into one piece of equipment.
+Consolidate into One Shipment/Multiple Equipment indicates that all shipments built on this leg will be consolidated into one shipment (if time window is feasible) with multiple equipment.
+<DT><A NAME="INTERIM_POINT_OPTION">INTERIM_POINT_OPTION</A><DD>The Interim Point Option indicates whether insert all, or best of the interim points of this leg in shipments that are built on this leg.
+ALL inserts all the interim points for this leg this leg in their sequence.
+ALL BEFORE DELIVERY add all interim points without validation prior to the first delivery stop on the shipment.
+BEST only the best interim point will be inserted based on the following: minimum of (distance-from-source-to-interim-point + distance-from-interim-point-to-destination).
+There are two parts to the interim point insertion from the algorithm point view: changes to build shipment process and multi-stop process.
+Interim Points for Multi-stop Shipment
+If the BEST option is selected with the following 2 shipments and each has an interim point:
+Shipment 1 has Pickup 1 --> Interim Point A --> Delivery 1
+Shipment 2 has Pickup 2 ---> Interim Point B --> Delivery 2
+If Oracle Transportation Management plans the two shipments like this: P1, P2, D2, D1, then Interim Point B is inserted between P2, D2.
+If Oracle Transportation Management plans the two shipments like this: P2, P1, D1, D2, then Interim Point A is inserted between P1, D1.
+If the ALL option is selected, then Oracle Transportation Management inserts all the interim point between in the last pickup stop and first drop off stop.
+Interim Point for Pool/Cross-dock Shipment
+When there is a pool or cross-dock involved in an itinerary, multiple upstream-downstream shipments will be created for on one leg. For example, an order going through a pool may have a shipment from the source to pool and from the pool to destination. If there are interim points defined for this leg, Oracle Transportation Management inserts the Interim Points as follows:
+For a consolidation pool, Oracle Transportation Management always inserts the Interim Points into the shipment that is out of the consolidation pool.
+If an order goes to a deconsolidation pool and then destination, Oracle Transportation Management inserts the Interim Points into the shipment to the consolidation pool.
+If an order goes though a cross-dock, Interim Points are inserted in the following way:
+If the cross-dock is inbound biased, insert the Interim Points into the shipment that goes to the cross-dock
+Otherwise insert the Interim Points into the shipment from cross-dock.
+<DT><A NAME="RATE_SERVICE_PROFILE_GID">RATE_SERVICE_PROFILE_GID</A><DD>The GID for the rate service profile. The rate service profile provides a way to group rate services that have some similar attributes. A Rate Service determines the time required to transport goods from one location to another.
+<DT><A NAME="PAYMENT_METHOD_CODE_GID">PAYMENT_METHOD_CODE_GID</A><DD>Payment method on the leg which will be copied to the corresponding shipment.
+<DT><A NAME="VIA_SRC_LOC_PROFILE_GID">VIA_SRC_LOC_PROFILE_GID</A><DD>The list of valid source VIA locations to evaluate in rating and routing.
+<DT><A NAME="VIA_DEST_LOC_PROFILE_GID">VIA_DEST_LOC_PROFILE_GID</A><DD>The list of valid destination VIA locations to evaluate in rating and routing.
+<DT><A NAME="VIA_SRC_LOC_GID">VIA_SRC_LOC_GID</A><DD>Used when only a single VIA source location is valid. Will be used in rating and routing.
+<DT><A NAME="VIA_DEST_LOC_GID">VIA_DEST_LOC_GID</A><DD>Used when only a single VIA destination location is valid. Will be used in rating and routing.
+<DT><A NAME="PLAN_TO_OPERATIONAL_LOC">PLAN_TO_OPERATIONAL_LOC</A><DD>If Y, shipments for this leg should be planned to a specific operational location such as a terminal at a port.
+<DT><A NAME="IS_TEMPORARY">IS_TEMPORARY</A><DD>N/A
+<DT><A NAME="TRANS_ARB_SEARCH_TYPE">TRANS_ARB_SEARCH_TYPE</A><DD>Describes when to search for trans-shipment arbitraries.
+<DT><A NAME="IS_USE_CONSOL">IS_USE_CONSOL</A><DD>The Use Consol check box is used to indicate that this itinerary leg can be used as a candidate for building a consol shipment for a charter voyage or flight.
+<DT><A NAME="CPCTY_OVERRIDE_LEAD_TIME">CPCTY_OVERRIDE_LEAD_TIME</A><DD>A capacity override allows you to model specific weight/volume restrictions by transport mode or equipment that can be assigned to any itinerary leg to control whether a shipment can be planned for that leg. For example, some countries or regions have specific capacity restrictions such as bridges that have maximum weight limits. By creating a capacity override and assigning it to a specific itinerary leg, Oracle Transportation Management will override the equipment capacity. For example, if an equipment has a capacity of 30000 pounds, but the capacity override says 27000 pounds, then Oracle Transportation Management will not plan more than 27000 pounds in the equipment. Weight and volume are restricted by service provider as well as equipment group and transport mode. Note: The lower of either the Equipment or the Equipment Capacity Override will be used and the Equipment Capacity Override is used only to reduce the equipment capacity that can be used.
+<DT><A NAME="CPCTY_OVERRIDE_LEAD_T_UOM_CODE">CPCTY_OVERRIDE_LEAD_T_UOM_CODE</A><DD>Days, hours or minutes.
+<DT><A NAME="CPCTY_OVERRIDE_LEAD_T_BASE">CPCTY_OVERRIDE_LEAD_T_BASE</A><DD>Equipment capacity lead time in base unit of measure.
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="INSERT_USER">INSERT_USER</A><DD>The user ID of the data insert user.
+<DT><A NAME="INSERT_DATE">INSERT_DATE</A><DD>Date and time of data insert.
+<DT><A NAME="UPDATE_USER">UPDATE_USER</A><DD>The user ID of the data update user.
+<DT><A NAME="UPDATE_DATE">UPDATE_DATE</A><DD>Date and time of the most recent data update.
+<DT><A NAME="LEG_TYPE">LEG_TYPE</A><DD>N/A
+<DT><A NAME="ROUTING_NETWORK_GID">ROUTING_NETWORK_GID</A><DD>The GID for the related network. 
+<DT><A NAME="SOURCE_REGION_GID">SOURCE_REGION_GID</A><DD>The GID for the Source Region. An order using the routing network must enter the network on a leg that has a source region, and exit the network on a leg that has a destination region. Thus, a routing network will be unusable unless it has at least one network leg with a source region, and at least one network leg with a destination region.
+<DT><A NAME="DEST_REGION_GID">DEST_REGION_GID</A><DD>The GID for the Destination Region. An order using the routing network must enter the network on a leg that has a source region, and exit the network on a leg that has a destination region. Thus, a routing network will be unusable unless it has at least one network leg with a source region, and at least one network leg with a destination region.
+<DT><A NAME="LEG_CONSOLIDATION_GROUP_GID">LEG_CONSOLIDATION_GROUP_GID</A><DD>The GID for the leg consolidation group. The Leg Consolidation Group makes shipment consolidation easier to control. It allows for order movement grouping in order movement planning to facilitate shipment timing and consolidation. Leg consolidation groups are available for the following: Network Leg, Itinerary Leg, Order Release, Order Movement, and Order Release Leg Constraint. Planning will not set or modify the leg consolidation group values for these entities. These are just inputs for planning. For order movement creation, planning populates the leg consolidation group on order movements.
+Note: You still need the ALLOW DIFF ORIG LEG GID OMS CONSOLIDATE parameter set to true to allow orders on different legs to consolidate onto the same shipment.
+<DT><A NAME="DEPOT_PROFILE_GID">DEPOT_PROFILE_GID</A><DD>The GID for the depot profile. The depot profile defines the lane and Source and/or Destination Depot Locations that are considered during planning for service providers that start and end at depot locations.
+<DT><A NAME="ALLOW_CROSS_CONSOLIDATION">ALLOW_CROSS_CONSOLIDATION</A><DD>Allow Cross Consolidation check box indicates whether to allow cross-consolidation out of the source location of the leg. This is only used when the destination of the leg is a region and the source of the leg is a location. The purpose of this check box is to model how some deconsolidation pools work, where orders going out of the pool on the same shipment must have gone into the pool in the same shipment. That is, orders coming into the pool on different shipments may not cross-consolidate onto the same out-of-pool shipment. This behavior is enforced when this check box is off. It is on by default.
+<DT><A NAME="ALLOCATION_GROUP_GID">ALLOCATION_GROUP_GID</A><DD>The GID for the allocation group. The Allocation Group provides a direct association between the leg and the allocation. This allocation group is used to match the allocation group on the commitment allocation record if the parameter Allocation Group Strategy is set to '1. Use Allocation Group on Leg'.
+<DT><A NAME="IGNORE_REP_LOCATION">IGNORE_REP_LOCATION</A><DD>This Y/N indicator specifies whether Network Routing logic will ignore the representative locations of the source and destination regions of the leg.
+</DL>
+</BODY>
+</HTML>

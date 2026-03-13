@@ -1,0 +1,44 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - OB_SHIP_UNIT_CONTENT</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - OB_SHIP_UNIT_CONTENT</H1>
+This table links to the OB_SHIP_UNIT to identify and define the contents of the box, package or pallet. For e.g., the shipment unit may be a 100 lb. Pallet and the contents may be ## Nike shoes.<P>
+<DL>
+<DT><A NAME="OB_SHIP_UNIT_GID">OB_SHIP_UNIT_GID</A><DD>The GID for the ship unit associated with the order base.
+<DT><A NAME="SEQUENCE_NO">SEQUENCE_NO</A><DD>The unique sequence within the ship unit to define the individual line items.
+<DT><A NAME="PACKAGED_ITEM_GID">PACKAGED_ITEM_GID</A><DD>The packaged item GID defining the content line for the ship unit.
+<DT><A NAME="INITIAL_ITEM_GID">INITIAL_ITEM_GID</A><DD>The initial packaged item GID, this value can be used to handle the original packaged item order and the substituted and item to be processed in the packaged item GID field.
+<DT><A NAME="TAG1">TAG1</A><DD>Additional information about the item. Like the color, size, code.
+<DT><A NAME="TAG2">TAG2</A><DD>Additional information about the item. Like the color, size, code.
+<DT><A NAME="TAG3">TAG3</A><DD>Additional information about the item. Like the color, size, code.
+<DT><A NAME="TAG4">TAG4</A><DD>Additional information about the item. Like the color, size, code.
+<DT><A NAME="WEIGHT">WEIGHT</A><DD>The gross weight of the item.
+<DT><A NAME="WEIGHT_UOM_CODE">WEIGHT_UOM_CODE</A><DD>Unit of measure for gross weight column.
+<DT><A NAME="WEIGHT_BASE">WEIGHT_BASE</A><DD>The gross weight in base units.
+<DT><A NAME="VOLUME">VOLUME</A><DD>The gross volume of the item.
+<DT><A NAME="VOLUME_UOM_CODE">VOLUME_UOM_CODE</A><DD>Unit of measure for the gross volume.
+<DT><A NAME="VOLUME_BASE">VOLUME_BASE</A><DD>The gross volume in base units.
+<DT><A NAME="DECLARED_VALUE">DECLARED_VALUE</A><DD>The declared value, commercial value of the ship unit line contents for sale of goods.
+<DT><A NAME="DECLARED_VALUE_BASE">DECLARED_VALUE_BASE</A><DD>The declared value in the base currency.
+<DT><A NAME="DECLARED_VALUE_CURRENCY_GID">DECLARED_VALUE_CURRENCY_GID</A><DD>The declared value currency identifier.
+<DT><A NAME="PACKAGED_COUNT">PACKAGED_COUNT</A><DD>The number of packages in this order release ship unit line for one ship unit. Its ship unit may represent more than one same ship units. E.g., for 20 ship units that contains 4 cases of 24 cans of cocoa, each order release ship unit line row will have an item GID: cocoa, item count 4x24, item package specification: case-of-24-cans, item package count: 4. The ship unit count will be 20.
+<DT><A NAME="WEIGHT_PER_SHIP_UNIT">WEIGHT_PER_SHIP_UNIT</A><DD>The weight per ship unit order base content line to handle shipping a multiple count number of ship units.
+<DT><A NAME="WEIGHT_PER_SHIP_UNIT_UOM_CODE">WEIGHT_PER_SHIP_UNIT_UOM_CODE</A><DD>The weight per ship unit unit of measure.
+<DT><A NAME="WEIGHT_PER_SHIP_UNIT_BASE">WEIGHT_PER_SHIP_UNIT_BASE</A><DD>The weight per ship unit in the base unit of measure.
+<DT><A NAME="COUNT_PER_SHIP_UNIT">COUNT_PER_SHIP_UNIT</A><DD>The packaged item count per ship unit order base content line count to handle shipping a multiple count number of ship units.
+<DT><A NAME="VOLUME_PER_SHIP_UNIT">VOLUME_PER_SHIP_UNIT</A><DD>The volume per order base content line to handle shipping a multiple count number of ship units.
+<DT><A NAME="VOLUME_PER_SHIP_UNIT_UOM_CODE">VOLUME_PER_SHIP_UNIT_UOM_CODE</A><DD>The volume per ship unit unit of measure.
+<DT><A NAME="VOLUME_PER_SHIP_UNIT_BASE">VOLUME_PER_SHIP_UNIT_BASE</A><DD>The volume per ship unit in the base unit of measure.
+<DT><A NAME="PACKAGING_UNIT_GID">PACKAGING_UNIT_GID</A><DD>The packaging unit identifier for any inner packaging associated to the ship unit such as carton configuration.
+<DT><A NAME="PACKAGING_UNIT_COUNT">PACKAGING_UNIT_COUNT</A><DD>The packaging unit count for the inner pack.
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="INSERT_USER">INSERT_USER</A><DD>The user ID of the data insert user.
+<DT><A NAME="INSERT_DATE">INSERT_DATE</A><DD>Date and time of data insert.
+<DT><A NAME="UPDATE_USER">UPDATE_USER</A><DD>The user ID of the data update user.
+<DT><A NAME="UPDATE_DATE">UPDATE_DATE</A><DD>Date and time of the most recent data update.
+</DL>
+</BODY>
+</HTML>

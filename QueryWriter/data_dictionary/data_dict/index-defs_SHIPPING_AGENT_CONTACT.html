@@ -1,0 +1,41 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - SHIPPING_AGENT_CONTACT</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - SHIPPING_AGENT_CONTACT</H1>
+Used to define the agent contacts for a given agent.<P>
+<DL>
+<DT><A NAME="SHIPPING_AGENT_CONTACT_GID">SHIPPING_AGENT_CONTACT_GID</A><DD>Internal Id of the shipping agent contact
+<DT><A NAME="SHIPPING_AGENT_CONTACT_XID">SHIPPING_AGENT_CONTACT_XID</A><DD>External Id of the shipping agent contact
+<DT><A NAME="SHIPPING_AGENT_GID">SHIPPING_AGENT_GID</A><DD>Id of the related shipping agent
+<DT><A NAME="INVOLVED_PARTY_QUAL_GID">INVOLVED_PARTY_QUAL_GID</A><DD>The role of the agent
+<DT><A NAME="INVOLVED_PARTY_CONTACT_GID">INVOLVED_PARTY_CONTACT_GID</A><DD>The primary contact id of the agent
+<DT><A NAME="COM_METHOD_GID">COM_METHOD_GID</A><DD>The preferred communication method of the agent
+<DT><A NAME="IS_ACTIVE">IS_ACTIVE</A><DD>Indicator of whether or not the agent is active
+<DT><A NAME="EFFECTIVE_DATE">EFFECTIVE_DATE</A><DD>Date the agent becomes effective
+<DT><A NAME="EXPIRATION_DATE">EXPIRATION_DATE</A><DD>Date the agent expires
+<DT><A NAME="PRIMARY_LEG_MODE_PROFILE_GID">PRIMARY_LEG_MODE_PROFILE_GID</A><DD>Mode profile to be compared to transport mode of primary leg sell/buy shipment depending on agent type
+<DT><A NAME="DEST_LOC_REGION_GID">DEST_LOC_REGION_GID</A><DD>Location profile to be compared with dest location of primary leg sell/buy shipment depending on agent type
+<DT><A NAME="SHIPPER_LOCATION_PROFILE_GID">SHIPPER_LOCATION_PROFILE_GID</A><DD>Location profile to be compared with location related to 'SHIPPER' involved party on the order
+<DT><A NAME="CONSIGNEE_LOCATION_PROFILE_GID">CONSIGNEE_LOCATION_PROFILE_GID</A><DD>Location profile to be compared with location related to 'CONSIGNEE' involved party on the order
+<DT><A NAME="IS_PRIMARY">IS_PRIMARY</A><DD>Indicator of whether or not the agent is considered the primary in the corresponding geography
+<DT><A NAME="IS_ALLOW_HOUSE_COLLECT">IS_ALLOW_HOUSE_COLLECT</A><DD>Indicator of whether or not the house bill is allowed to have a 'COLLECT' payment method
+<DT><A NAME="MAX_HOUSE_COLLECT_AMT">MAX_HOUSE_COLLECT_AMT</A><DD>Maximum amount of freight charges on the house bill that can be 'COLLECT'
+<DT><A NAME="MAST_BL_TYPE">MAST_BL_TYPE</A><DD>Type of Master B/L ('Express', or 'Original')
+<DT><A NAME="MAST_BL_CONSIGNEE_TYPE">MAST_BL_CONSIGNEE_TYPE</A><DD>Determines who to make the Master B/L Consignee party ('Consol Agent', 'House B/L Consignee', House B/L Notify Party')
+<DT><A NAME="MAST_BL_CONS_CONTACT_GID">MAST_BL_CONS_CONTACT_GID</A><DD>Contact Id of the Master B/L Consignee if assigned by the 'Consol Agent'.
+<DT><A NAME="MAST_BL_CONS_COM_METH_GID">MAST_BL_CONS_COM_METH_GID</A><DD>Communication Method of the Master B/L Consignee.
+<DT><A NAME="MAST_BL_NOTIFY_TYPE">MAST_BL_NOTIFY_TYPE</A><DD>Determines who to make the Master B/L Notify party ('Consol Agent', 'House B/L Consignee', 'House B/L Notify Party')
+<DT><A NAME="MAST_BL_NOTIFY_CONTACT_GID">MAST_BL_NOTIFY_CONTACT_GID</A><DD>Contact Id of the Master B/L Notify if assigned by the 'Consol Agent'.
+<DT><A NAME="MAST_BL_NOTIFY_COM_METH_GID">MAST_BL_NOTIFY_COM_METH_GID</A><DD>Communication Method of the Master B/L Notify.
+<DT><A NAME="MAST_BL_A_NOTIFY_TYPE">MAST_BL_A_NOTIFY_TYPE</A><DD>Determines who to make the Master B/L Also Notify party ('Consol Agent', 'House B/L Consignee', 'House B/L Notify Party')
+<DT><A NAME="MAST_BL_A_NOTIFY_CONTACT_GID">MAST_BL_A_NOTIFY_CONTACT_GID</A><DD>Contact Id of the Master B/L Also Notify if assigned by the 'Consol Agent'.
+<DT><A NAME="MAST_BL_A_NOTIFY_COM_METH_GID">MAST_BL_A_NOTIFY_COM_METH_GID</A><DD>Communication Method of the Master B/L Also Notify.
+<DT><A NAME="IS_INTERNAL">IS_INTERNAL</A><DD>Indicator of whether or not the 'Sales Agent' is an internal or external sales agent
+<DT><A NAME="NFRC_RULE_GID">NFRC_RULE_GID</A><DD>This field will be used to create NFRC shipment when run assign shipping agent to job action.
+<DT><A NAME="SHIPPING_AGENT_TYPE_GID">SHIPPING_AGENT_TYPE_GID</A><DD>Indicates which shipping agent type this agent is.
+</DL>
+</BODY>
+</HTML>

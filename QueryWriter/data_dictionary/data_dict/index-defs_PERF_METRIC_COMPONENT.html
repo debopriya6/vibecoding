@@ -1,0 +1,19 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - PERF_METRIC_COMPONENT</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - PERF_METRIC_COMPONENT</H1>
+A high level component holding comparable metrics. E.g., Event Queues<P>
+<DL>
+<DT><A NAME="PERF_METRIC_COMPONENT_GID">PERF_METRIC_COMPONENT_GID</A><DD>Metric Component ID
+<DT><A NAME="LABEL_GID">LABEL_GID</A><DD>Translatable component label
+<DT><A NAME="DESCRIPTION_GID">DESCRIPTION_GID</A><DD>Translatable component description
+<DT><A NAME="IS_COLLECTING">IS_COLLECTING</A><DD>If Y, metrics collection for this component is enabled; otherwise, metrics are not collected.
+<DT><A NAME="IS_POLLING">IS_POLLING</A><DD>If Y, the component represents a set of polled metrics, collected at recurring points within the hour.
+<DT><A NAME="POLLING_FREQUENCY">POLLING_FREQUENCY</A><DD>Frequency of polled metrics. If null, the metrics are only polled at collection.
+<DT><A NAME="FORCE_COLLECT">FORCE_COLLECT</A><DD>If Y, users cannot turn off the metric component (though individual metric types may be turned off).
+</DL>
+</BODY>
+</HTML>

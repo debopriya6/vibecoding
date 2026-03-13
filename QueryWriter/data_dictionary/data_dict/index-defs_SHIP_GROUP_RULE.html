@@ -1,0 +1,51 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - SHIP_GROUP_RULE</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - SHIP_GROUP_RULE</H1>
+Rules that relate to the shipment group.<P>
+<DL>
+<DT><A NAME="SHIP_GROUP_RULE_GID">SHIP_GROUP_RULE_GID</A><DD>GC3 global identifier for the entity.  Created by concatenating Domain Name, "." And xid.
+<DT><A NAME="SHIP_GROUP_RULE_XID">SHIP_GROUP_RULE_XID</A><DD>System generated unique identifier for the record (without the domain)
+<DT><A NAME="SHIP_GROUP_TYPE_GID">SHIP_GROUP_TYPE_GID</A><DD>GC3 global identifier for the entity.  Created by concatenating Domain Name, "." And xid.
+<DT><A NAME="SHIP_GROUP_GEO_DEF_GID">SHIP_GROUP_GEO_DEF_GID</A><DD>GC3 global identifier for the entity.  Created by concatenating Domain Name, "." And xid.
+<DT><A NAME="DESCRIPTION">DESCRIPTION</A><DD>Description to define the record
+<DT><A NAME="X_LANE_GID">X_LANE_GID</A><DD>GC3 global identifier for the entity.  Created by concatenating Domain Name, "." And xid.
+<DT><A NAME="MODE_PROFILE_GID">MODE_PROFILE_GID</A><DD>GC3 global identifier for the entity.  Created by concatenating Domain Name, "." And xid.
+<DT><A NAME="SHIP_GROUP_CONTENT_DEF_GID">SHIP_GROUP_CONTENT_DEF_GID</A><DD>GC3 global identifier for the entity.  Created by concatenating Domain Name, "." And xid.
+<DT><A NAME="EXPIRATION_DATE">EXPIRATION_DATE</A><DD>Date this rule expires.
+<DT><A NAME="EFFECTIVE_DATE">EFFECTIVE_DATE</A><DD>Date this rule is effective
+<DT><A NAME="ITINERARY_PROFILE_GID">ITINERARY_PROFILE_GID</A><DD>GC3 global identifier for the entity.  Created by concatenating Domain Name, "." And xid.
+<DT><A NAME="SERVPROV_GID">SERVPROV_GID</A><DD>SERVPROV_GID for Trailer Build
+<DT><A NAME="EQUIPMENT_GROUP_GID">EQUIPMENT_GROUP_GID</A><DD>EQUIPMENT_GROUP_GID for Trailer Build
+<DT><A NAME="BREAKBULK_LOCATION_GID">BREAKBULK_LOCATION_GID</A><DD>Destination LOCATION_GID for Trailer Build
+<DT><A NAME="MIN_WEIGHT">MIN_WEIGHT</A><DD>Minimum weight for Trailer Build
+<DT><A NAME="MIN_WEIGHT_UOM_CODE">MIN_WEIGHT_UOM_CODE</A><DD>Unit of measure for MIN_WEIGHT column
+<DT><A NAME="MIN_WEIGHT_BASE">MIN_WEIGHT_BASE</A><DD>MIN_WEIGHT in base units
+<DT><A NAME="MIN_VOLUME">MIN_VOLUME</A><DD>Minimum volume for Trailer Build
+<DT><A NAME="MIN_VOLUME_UOM_CODE">MIN_VOLUME_UOM_CODE</A><DD>Unit of measure for MIN_VOLUME column
+<DT><A NAME="MIN_VOLUME_BASE">MIN_VOLUME_BASE</A><DD>MIN_VOLUME in base units
+<DT><A NAME="SHIP_GROUPS_PER_PERIOD">SHIP_GROUPS_PER_PERIOD</A><DD>The maximum number of shipment groups allowed per selected period
+<DT><A NAME="SHIP_GROUPS_PERIOD_LEVEL">SHIP_GROUPS_PERIOD_LEVEL</A><DD>Shipment groups capacity can be defined at DAY, WEEK, MONTH levels
+<DT><A NAME="MATCH_SERVICE_PROVIDER">MATCH_SERVICE_PROVIDER</A><DD>Indicates if grouped by same service provider
+<DT><A NAME="MATCH_SCHEDULE">MATCH_SCHEDULE</A><DD>Indicates if grouped by same service schedule
+<DT><A NAME="MATCH_PORT_OF_LOADING">MATCH_PORT_OF_LOADING</A><DD>Indicates if grouped by same port of loading
+<DT><A NAME="MATCH_PORT_OF_DISCHARGE">MATCH_PORT_OF_DISCHARGE</A><DD>Indicates if grouped by same port of discharge
+<DT><A NAME="MATCH_SHIPMENT_INV_PARTY">MATCH_SHIPMENT_INV_PARTY</A><DD>If not null indicates if grouped by same Shipment reference num for this qualifier
+<DT><A NAME="MATCH_SHIPMENT_REFNUM_QUAL">MATCH_SHIPMENT_REFNUM_QUAL</A><DD>If not null indicates if grouped by same Shipment reference num for this qualifier
+<DT><A NAME="SAME_EQUIPMENT">SAME_EQUIPMENT</A><DD>Indicates if group split based on equipment 
+<DT><A NAME="MATCH_OR_INV_PARTY">MATCH_OR_INV_PARTY</A><DD>If not null indicates if split by order release involved party for this qualifier
+<DT><A NAME="MATCH_OR_REFNUM_QUAL">MATCH_OR_REFNUM_QUAL</A><DD>If not null indicates if split by order release reference number for this qualifier
+<DT><A NAME="MATCH_OR_LINE_REFNUM_QUAL">MATCH_OR_LINE_REFNUM_QUAL</A><DD>If not null indicates if split by order release reference number for this qualifier
+<DT><A NAME="MATCH_ORDER_SHIPMENTS">MATCH_ORDER_SHIPMENTS</A><DD>Indicates if group split based on whether orders are flowing together or not 
+<DT><A NAME="VALIDATE_MATCHING_CRITERIA">VALIDATE_MATCHING_CRITERIA</A><DD>Indicates if the rule should be used to validate the shipments before adding them to any of the existing shipment groups associated with this rule.
+<DT><A NAME="SHIPMENT_SG_REFNUM_QUAL_GID">SHIPMENT_SG_REFNUM_QUAL_GID</A><DD>Indicates the value of the Shipment Group Refnum Qualifier mapped against the Match Shipment Refnum Qualifer defined on the rule.
+<DT><A NAME="OR_SG_REFNUM_QUAL_GID">OR_SG_REFNUM_QUAL_GID</A><DD>Indicates the value of the Shipment Group Refnum Qualifier mapped against the Match Order Release Refnum Qualifer defined on the rule.
+<DT><A NAME="ORL_SG_REFNUM_QUAL_GID">ORL_SG_REFNUM_QUAL_GID</A><DD>Indicates the value of the Shipment Group Refnum Qualifier mapped against the Match Order Release Line Refnum Qualifer defined on the rule.
+<DT><A NAME="SHIP_GROUP_MATCH_DATE_PERIOD">SHIP_GROUP_MATCH_DATE_PERIOD</A><DD>Shipment Group rule criteria to create shipment groups by start time or to create the shipment groups for every day between shipment start and end time. For example, when the value is START DATE, two shipments with the same start time can go into one shipment group. When the value is DAILY, a shipment having the start and end date spanning two days, will create two shipment groups, one for day one and another for day two and the shipment will be part of both shipment groups.To create shipment group on monthly or weekly basis select MONTHLY or WEEKLY option.
+<DT><A NAME="FIRST_DAY_OF_WEEK">FIRST_DAY_OF_WEEK</A><DD>Select the first day of the week. For example : MONDAY.
+</DL>
+</BODY>
+</HTML>

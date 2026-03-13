@@ -1,0 +1,84 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - W_ML_EVENT_DETAIL_F</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - W_ML_EVENT_DETAIL_F</H1>
+<DL>
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="W_INSERT_DT">W_INSERT_DT</A><DD>Date and time of data insert.
+<DT><A NAME="W_UPDATE_DT">W_UPDATE_DT</A><DD>Date and time of data update.
+<DT><A NAME="CREATED_BY_USER">CREATED_BY_USER</A><DD>The user ID of the data update user.
+<DT><A NAME="CHANGED_BY_USER">CHANGED_BY_USER</A><DD>The user ID of the data creation user.
+<DT><A NAME="CREATED_ON_DT">CREATED_ON_DT</A><DD>Date and time of data creation.
+<DT><A NAME="CHANGED_ON_DT">CHANGED_ON_DT</A><DD>Date and time of data change.
+<DT><A NAME="ERPC">ERPC</A><DD>If the tracking stop is for a rail location the Eastern Railroad President's Conference (ERPC) can be used.
+<DT><A NAME="I_TRANSACTION_NO">I_TRANSACTION_NO</A><DD>The transaction identifier for the shipment data of the tracking event.
+<DT><A NAME="I_REC_NO">I_REC_NO</A><DD>The record number primary key identifier for the tracking event specified.
+<DT><A NAME="STOP_SEQUENCE">STOP_SEQUENCE</A><DD>The stop sequence associated with the stop if a shipment identifier is entered and stop tracking event is for an existing stop.
+<DT><A NAME="PORT_LOCATION_FUNCTION_CODE">PORT_LOCATION_FUNCTION_CODE</A><DD>The port location function code for ocean tracking events.
+<DT><A NAME="LOCATION_REFNUM_QUAL_GID">LOCATION_REFNUM_QUAL_GID</A><DD>The location reference number quantifier associated with a location reference number if supplied on the tracking event.
+<DT><A NAME="LOCATION_ID_VALUE">LOCATION_ID_VALUE</A><DD>The location reference value associated with the reference number qualifier.
+<DT><A NAME="LOCATION_NAME">LOCATION_NAME</A><DD>A location name if supplied with the tracking event.
+<DT><A NAME="EVENT_CITY">EVENT_CITY</A><DD>The city associated with the tracking event.
+<DT><A NAME="EVENT_STATE">EVENT_STATE</A><DD>The state associated with the tracking event.
+<DT><A NAME="EVENT_COUNTRY">EVENT_COUNTRY</A><DD>The country associated with the tracking event.
+<DT><A NAME="SPLC_CODE">SPLC_CODE</A><DD>If the tracking stop is for a rail location the Standard Point Location Code (SPLC) can be used.
+<DT><A NAME="LATITUDE">LATITUDE</A><DD>A latitude and longitude value for a stop level tracking event can be supplied instead of a location based event.
+<DT><A NAME="LONGITUDE">LONGITUDE</A><DD>A latitude and longitude value for a stop level tracking event can be supplied instead of a location based event.
+<DT><A NAME="TERMINAL_NAME">TERMINAL_NAME</A><DD>The terminal name for port associated with the tracking event status.
+<DT><A NAME="GATE_PIER_DOOR_NUMBER">GATE_PIER_DOOR_NUMBER</A><DD>The gate pier door number assigned to the shipment tracking status.
+<DT><A NAME="TIME_ZONE_GID">TIME_ZONE_GID</A><DD>The time zone identifier for the tracking event.
+<DT><A NAME="AEI_INDICATOR">AEI_INDICATOR</A><DD>The AEI indicator for the tracking event.
+<DT><A NAME="REFERENCE_POSITION">REFERENCE_POSITION</A><DD>The position of this stop relative to the yet-to-be-created new stop.
+<DT><A NAME="STOP_TYPE">STOP_TYPE</A><DD>The stop type for the new stop created with tracking event.
+<DT><A NAME="STOP_LOCATION_GID">STOP_LOCATION_GID</A><DD>Typically a location GID is not supplied on a stop tracking event if you have entered the stop sequence number. If adding an additional stop to the shipment, this field together with the reference position is required.
+<DT><A NAME="S_EQUIPMENT_INDEX">S_EQUIPMENT_INDEX</A><DD>The standing order of the equipment on the shipment.
+<DT><A NAME="AAR_CAR_TYPE">AAR_CAR_TYPE</A><DD>The AAR car type associated with the rail equipment on the tracking event.
+<DT><A NAME="S_EQUIPMENT_GID">S_EQUIPMENT_GID</A><DD>The shipment equipment GID linking an equipment record to the shipment.
+<DT><A NAME="EQUIPMENT_INITIAL">EQUIPMENT_INITIAL</A><DD>The equipment initial is a mark that is registered with national or international authorities that is associated with a specific owner.
+<DT><A NAME="EQUIPMENT_NUMBER">EQUIPMENT_NUMBER</A><DD>Number identifying the equipment used.
+<DT><A NAME="EQUIPMENT_INITIAL_NUMBER">EQUIPMENT_INITIAL_NUMBER</A><DD>The Equipment Initial Number field is a concatenation of equipment initial and equipment number.
+<DT><A NAME="EQUIPMENT_TYPE_GID">EQUIPMENT_TYPE_GID</A><DD>An equipment type is a category of equipment. The system uses equipment types when it determines equipment capacity.
+<DT><A NAME="INTERMODAL_EQUIPMENT_LENGTH">INTERMODAL_EQUIPMENT_LENGTH</A><DD>The reported length of the equipment in the tracking event.
+<DT><A NAME="TARE_WEIGHT">TARE_WEIGHT</A><DD>The tare weight recorded on the tracking event for the shipment equipment.
+<DT><A NAME="TARE_WEIGHT_UOM_CODE">TARE_WEIGHT_UOM_CODE</A><DD>The tare weight unit of measure.
+<DT><A NAME="SCALE_WEIGHT">SCALE_WEIGHT</A><DD>The scale weight recorded on the tracking event for the shipment equipment.
+<DT><A NAME="SCALE_WEIGHT_UOM_CODE">SCALE_WEIGHT_UOM_CODE</A><DD>The scale weight unit of measure.
+<DT><A NAME="SCALE_NAME">SCALE_NAME</A><DD>The received volume recorded on the tracking event for the shipment ship unit.
+<DT><A NAME="SCALE_LOCATION">SCALE_LOCATION</A><DD>The scale location recorded for the tracking event.
+<DT><A NAME="SCALE_TICKET">SCALE_TICKET</A><DD>Sequence ID printed on the scale ticket when weight is recorded.
+<DT><A NAME="WEIGHT_QUALIFIER">WEIGHT_QUALIFIER</A><DD>The type of weight that is represented by the scale weight; Estimate, Net, or Gross weight. E = Estimated, G = Gross, N = Net
+<DT><A NAME="EQUIPMENT_GID">EQUIPMENT_GID</A><DD>The equipment GID if the equipment is an asset managed in the product.
+<DT><A NAME="EQUIPMENT_REFNUM_QUAL_GID">EQUIPMENT_REFNUM_QUAL_GID</A><DD>The equipment reference number qualifier to identify an equipment entity for a tracking event.
+<DT><A NAME="EQUIPMENT_REFNUM_VALUE">EQUIPMENT_REFNUM_VALUE</A><DD>The equipment reference value associated with the equipment reference number qualifier.
+<DT><A NAME="CHASSIS_INITIAL">CHASSIS_INITIAL</A><DD>The chassis initial is a mark that is registered with national or international authorities that is associated with a specific owner.
+<DT><A NAME="CHASSIS_NUMBER">CHASSIS_NUMBER</A><DD>Number identifying the used in conjunction with the equipment on the tracking event.
+<DT><A NAME="CHASSIS_INITIAL_NUMBER">CHASSIS_INITIAL_NUMBER</A><DD>The Chassis Initial Number field is a concatenation of chassis initial and chassis number.
+<DT><A NAME="SPECIAL_SERVICE_GID">SPECIAL_SERVICE_GID</A><DD>The special service identifier that is being reported against with the tracking event being reported.
+<DT><A NAME="SS_SERVICE_DURATION">SS_SERVICE_DURATION</A><DD>The time duration that occurred for the special service on the tracking event.
+<DT><A NAME="SS_SERVICE_DURATION_UOM_CODE">SS_SERVICE_DURATION_UOM_CODE</A><DD>The service duration unit of measure.
+<DT><A NAME="SS_SERVICE_TIME">SS_SERVICE_TIME</A><DD>The time for the special service activity on the tracking event.
+<DT><A NAME="SS_WEIGHT">SS_WEIGHT</A><DD>The weight for the special service activity recorded on the tracking event for the shipment.
+<DT><A NAME="SS_WEIGHT_UOM_CODE">SS_WEIGHT_UOM_CODE</A><DD>The special service weight unit of measure.
+<DT><A NAME="SS_VOLUME">SS_VOLUME</A><DD>The volume for the special service activity recorded on the tracking event for the shipment.
+<DT><A NAME="SS_VOLUME_UOM_CODE">SS_VOLUME_UOM_CODE</A><DD>The special service volume unit of measure.
+<DT><A NAME="SS_DISTANCE">SS_DISTANCE</A><DD>The distance for the special service activity recorded on the tracking event for the shipment.
+<DT><A NAME="SS_DISTANCE_UOM_CODE">SS_DISTANCE_UOM_CODE</A><DD>The special service distance unit of measure.
+<DT><A NAME="SS_ITEM_COUNT">SS_ITEM_COUNT</A><DD>The item piece count for the special service activity recorded on the tracking event for the shipment.
+<DT><A NAME="SS_SHIP_UNIT_COUNT">SS_SHIP_UNIT_COUNT</A><DD>The ship unit count for the special service activity recorded on the tracking event for the shipment.
+<DT><A NAME="SERVICE_COMPLETION_STATE">SERVICE_COMPLETION_STATE</A><DD>An indication if the special service activity was completed with the tracking event.
+<DT><A NAME="PROJECT_GID">PROJECT_GID</A><DD>The project GID used for loading event data.
+<DT><A NAME="TARE_WEIGHT_BASE">TARE_WEIGHT_BASE</A><DD>The tare weight base recorded on the tracking event for the shipment equipment.
+<DT><A NAME="SCALE_WEIGHT_BASE">SCALE_WEIGHT_BASE</A><DD>The scale weight base recorded on the tracking event for the shipment equipment.
+<DT><A NAME="SS_SERVICE_DURATION_BASE">SS_SERVICE_DURATION_BASE</A><DD>The time duration base that occurred for the special service on the tracking event.
+<DT><A NAME="SS_WEIGHT_BASE">SS_WEIGHT_BASE</A><DD>The weight base for the special service activity recorded on the tracking event for the shipment.
+<DT><A NAME="SS_VOLUME_BASE">SS_VOLUME_BASE</A><DD>The volume base for the special service activity recorded on the tracking event for the shipment.
+<DT><A NAME="SS_DISTANCE_BASE">SS_DISTANCE_BASE</A><DD>The distance base for the special service activity recorded on the tracking event for the shipment.
+<DT><A NAME="SPEED">SPEED</A><DD>The speed value from the previous event to the current event. 
+<DT><A NAME="SPEED_UOM_CODE">SPEED_UOM_CODE</A><DD>The speed unit of measure. 
+<DT><A NAME="SPEED_BASE">SPEED_BASE</A><DD>The speed base value from the previous event to the current event. 
+</DL>
+</BODY>
+</HTML>

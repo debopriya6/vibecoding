@@ -1,0 +1,18 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - PERFM_THRESH_NOTIFY</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - PERFM_THRESH_NOTIFY</H1>
+Profile for Metric Alert Notification. Defines recipients and actions to take on the alert.<P>
+<DL>
+<DT><A NAME="CONSOLIDATION_UOM_CODE">CONSOLIDATION_UOM_CODE</A><DD>Time for consolidation of disparate thresholds for this notification profile. I.e., send a single notification in this time period, containing a list of all thresholds exceeded.
+<DT><A NAME="TRIGGER_QDLOGS">TRIGGER_QDLOGS</A><DD>If Y, a qdlogs request will be made along with the notification. The notification e-mail will include the qdlogs archive name.
+<DT><A NAME="TRIGGER_QDLOGS_JRA">TRIGGER_QDLOGS_JRA</A><DD>If 'Y', a JRA recording should be grabbed when qdlogs are triggered.
+<DT><A NAME="TRIGGER_QDLOGS_HEAP_DUMP">TRIGGER_QDLOGS_HEAP_DUMP</A><DD>If 'Y', a heap dump should be grabbed when qdlogs are triggered.
+<DT><A NAME="TRIGGER_PERF_COLLECTION">TRIGGER_PERF_COLLECTION</A><DD>A comma-delimited list of Performance collectors to retrieve and attach as a zip file to the notification. Also supports 'STANDARD' and 'ALL' collections.
+<DT><A NAME="IS_RESERVED">IS_RESERVED</A><DD>If ''Y'', the record is reserved for use with OTM staged thresholds. It cannot be edited or removed by a user.
+</DL>
+</BODY>
+</HTML>

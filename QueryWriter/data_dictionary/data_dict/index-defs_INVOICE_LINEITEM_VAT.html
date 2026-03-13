@@ -1,0 +1,42 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - INVOICE_LINEITEM_VAT</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - INVOICE_LINEITEM_VAT</H1>
+The CUMULATIVE and PROVINCE_CODE fields are included for future Canadian tax, and are *not* implemented as of VAT50<P>
+<DL>
+<DT><A NAME="INVOICE_GID">INVOICE_GID</A><DD>The GID for the invoice.
+<DT><A NAME="LINEITEM_SEQ_NO">LINEITEM_SEQ_NO</A><DD>The Line Item Sequence number specifies the order of items on the invoice or bill.
+<DT><A NAME="VAT_SEQNO">VAT_SEQNO</A><DD>The VAT Sequence number is used when more than one VAT is applicable to the line item. This field tells the system what order to charge the taxes in.
+<DT><A NAME="VAT_CODE_GID">VAT_CODE_GID</A><DD>The GID for the VAT tax that is being applied to the line item.
+<DT><A NAME="VAT_COUNTRY_CODE3_GID">VAT_COUNTRY_CODE3_GID</A><DD>Country for which this VAT item applies
+<DT><A NAME="VAT_PROVINCE_CODE">VAT_PROVINCE_CODE</A><DD>Province for which this VAT item applies (used for Canada).
+<DT><A NAME="VAT_RATE">VAT_RATE</A><DD>The VAT charge rate.
+<DT><A NAME="VAT_AMOUNT">VAT_AMOUNT</A><DD>This is the actual VAT amount.
+<DT><A NAME="VAT_AMOUNT_CURRENCY_GID">VAT_AMOUNT_CURRENCY_GID</A><DD>The GID for the VAT amount currency.
+<DT><A NAME="VAT_AMOUNT_BASE">VAT_AMOUNT_BASE</A><DD>The VAT amount in the base currency.
+<DT><A NAME="VAT_CALC_AMT">VAT_CALC_AMT</A><DD>This is the VAT amount calculated from the rate and base value.
+<DT><A NAME="VAT_CALC_AMT_CURRENCY_GID">VAT_CALC_AMT_CURRENCY_GID</A><DD>The GID for the VAT calculated amount currency.
+<DT><A NAME="VAT_CALC_AMT_BASE">VAT_CALC_AMT_BASE</A><DD>The VAT calculated amount in the base currency.
+<DT><A NAME="VAT_OVERRIDE_AMT">VAT_OVERRIDE_AMT</A><DD>This is a manually entered amount to set the VAT regardless of rate.
+<DT><A NAME="VAT_OVERRIDE_AMT_CURRENCY_GID">VAT_OVERRIDE_AMT_CURRENCY_GID</A><DD>The GID for the VAT override amount currency. 
+<DT><A NAME="VAT_OVERRIDE_AMT_BASE">VAT_OVERRIDE_AMT_BASE</A><DD>The VAT override amount in the base currency.
+<DT><A NAME="IS_CUMULATIVE">IS_CUMULATIVE</A><DD>If 'Y', the amount of this tax is based on the base cost plus the previously-calculated taxes.
+<DT><A NAME="EXCHANGE_RATE_DATE">EXCHANGE_RATE_DATE</A><DD>Indicates the date to be used for any currency conversions; if null, the latest conversion should be used.
+<DT><A NAME="EXCHANGE_RATE_GID">EXCHANGE_RATE_GID</A><DD>Indicates the set of exchange rates to use for currency conversions; if null, the default set should be used.
+<DT><A NAME="VAT_AMOUNT_FN">VAT_AMOUNT_FN</A><DD>The functional currency amount for the VAT amount.
+<DT><A NAME="VAT_AMOUNT_FN_CURRENCY_GID">VAT_AMOUNT_FN_CURRENCY_GID</A><DD>The GID for the  functional currency for the VAT amount.
+<DT><A NAME="VAT_CALC_AMT_FN">VAT_CALC_AMT_FN</A><DD>The functional currency amount for the vat_calc_amt.
+<DT><A NAME="VAT_CALC_AMT_FN_CURRENCY_GID">VAT_CALC_AMT_FN_CURRENCY_GID</A><DD>The GID for the functional currency for the VAT calculated amount.
+<DT><A NAME="VAT_OVERRIDE_A_FN">VAT_OVERRIDE_A_FN</A><DD>The functional currency amount for the VAT override amount.
+<DT><A NAME="VAT_OVERRIDE_A_FN_CURRENCY_GID">VAT_OVERRIDE_A_FN_CURRENCY_GID</A><DD>The GID for the functional currency for the VAT override currency amount.
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="INSERT_USER">INSERT_USER</A><DD>The user ID of the data insert user.
+<DT><A NAME="INSERT_DATE">INSERT_DATE</A><DD>Date and time of data insert.
+<DT><A NAME="UPDATE_USER">UPDATE_USER</A><DD>The user ID of the data update user.
+<DT><A NAME="UPDATE_DATE">UPDATE_DATE</A><DD>Date and time of the most recent data update.
+</DL>
+</BODY>
+</HTML>

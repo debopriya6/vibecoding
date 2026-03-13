@@ -1,0 +1,90 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - W_GTM_TRANSACTION_F</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - W_GTM_TRANSACTION_F</H1>
+<DL>
+<DT><A NAME="CONVEYANCE_NAME">CONVEYANCE_NAME</A><DD>The conveyance name for the border transport movement.
+<DT><A NAME="CONVEYANCE_FLAG">CONVEYANCE_FLAG</A><DD>The conveyance flag for the border transport movement.
+<DT><A NAME="RELATED_OBJECT_XID">RELATED_OBJECT_XID</A><DD>This column contains the related order release or shipment id for a particular transaction
+<DT><A NAME="ASSIST_FREIGHT_BASE">ASSIST_FREIGHT_BASE</A><DD>Assist frieght cost for Transaction
+<DT><A NAME="ASSIST_VALUE_BASE">ASSIST_VALUE_BASE</A><DD>Assist value cost for Transaction
+<DT><A NAME="BANK_FEE_BASE">BANK_FEE_BASE</A><DD>Bank fee cost for Transaction
+<DT><A NAME="BROKERAGE_FEE_BASE">BROKERAGE_FEE_BASE</A><DD>brokerage fee cost of Transaction
+<DT><A NAME="BUYING_COMMISSION_BASE">BUYING_COMMISSION_BASE</A><DD>buying commision cost of Transaction
+<DT><A NAME="CHARGES_BASE">CHARGES_BASE</A><DD>Charges cost of Transaction
+<DT><A NAME="CUSTOMS_VALUE_BASE">CUSTOMS_VALUE_BASE</A><DD>Charges value cost of Transaction
+<DT><A NAME="DOMESTIC_INLAND_FRT_BASE">DOMESTIC_INLAND_FRT_BASE</A><DD>Domestic inland freight cost value
+<DT><A NAME="DUTIABLE_INTL_FRT_BASE">DUTIABLE_INTL_FRT_BASE</A><DD>Dutiable international freight cost of transaction
+<DT><A NAME="DUTY_BASE">DUTY_BASE</A><DD>Duty cost of Transaction
+<DT><A NAME="ELC_BASE">ELC_BASE</A><DD>ELC cost of Transaction
+<DT><A NAME="EXCISE_TAX_BASE">EXCISE_TAX_BASE</A><DD>Excise tax of Transaction
+<DT><A NAME="FOB_VALUE_BASE">FOB_VALUE_BASE</A><DD>FOB value of Transaction
+<DT><A NAME="FOREIGN_INLAND_FRT_BASE">FOREIGN_INLAND_FRT_BASE</A><DD>Foreign inland freight cost of transaction
+<DT><A NAME="HANDLING_BASE">HANDLING_BASE</A><DD>Handling cost of transaction
+<DT><A NAME="HMF_BASE">HMF_BASE</A><DD>HMF of transaction
+<DT><A NAME="INTERNATIONAL_FRT_BASE">INTERNATIONAL_FRT_BASE</A><DD>International freight cost of transaction
+<DT><A NAME="INSURANCE_BASE">INSURANCE_BASE</A><DD>Insurance cost of transaction
+<DT><A NAME="INVOICE_VALUE_BASE">INVOICE_VALUE_BASE</A><DD>Invoice value of transaction
+<DT><A NAME="INTEREST_BASE">INTEREST_BASE</A><DD>Interest of transaction
+<DT><A NAME="LETTER_OF_CREDIT_BASE">LETTER_OF_CREDIT_BASE</A><DD>Letter of Credit
+<DT><A NAME="LICENSE_FEE_BASE">LICENSE_FEE_BASE</A><DD>License fee of transaction
+<DT><A NAME="LOADING_BASE">LOADING_BASE</A><DD>Loading of transaction
+<DT><A NAME="MARKETING_FEE_BASE">MARKETING_FEE_BASE</A><DD>Marketing fee of transaction
+<DT><A NAME="MPF_BASE">MPF_BASE</A><DD>MPF of transaction
+<DT><A NAME="OTHER_BASE">OTHER_BASE</A><DD>Other cost of transaction
+<DT><A NAME="OTHER_TAX_BASE">OTHER_TAX_BASE</A><DD>Other tax information
+<DT><A NAME="PACKING_FEE_BASE">PACKING_FEE_BASE</A><DD>Packing fee of transaction
+<DT><A NAME="PRICE_PER_UNIT_BASE">PRICE_PER_UNIT_BASE</A><DD>Price per unit base
+<DT><A NAME="SELLING_COMMISSION_BASE">SELLING_COMMISSION_BASE</A><DD>Selling comission base of transaction
+<DT><A NAME="STORAGE_FEE_BASE">STORAGE_FEE_BASE</A><DD>Storage fee base
+<DT><A NAME="TAX_BASE">TAX_BASE</A><DD>Tax amount
+<DT><A NAME="UNLOADING_BASE">UNLOADING_BASE</A><DD>Unloading cost
+<DT><A NAME="VAT_BASE">VAT_BASE</A><DD>VAT amount
+<DT><A NAME="GTM_DECLARATION_TYPE_GID">GTM_DECLARATION_TYPE_GID</A><DD>The declaration type ID across all domains.It is a foreign key to gtm_declaration_type table.
+<DT><A NAME="GTM_DECLARATION_TYPE_WID">GTM_DECLARATION_TYPE_WID</A><DD>This holds the WID value associated to the declaration type GID in the w_declaration_type_d table.
+<DT><A NAME="GTM_DECL_S_TYPE_WID">GTM_DECL_S_TYPE_WID</A><DD>This holds the WID value associated to the declaration sub type GID in the w_decl_s_type_d table.
+<DT><A NAME="GTM_DECL_S_TYPE_GID">GTM_DECL_S_TYPE_GID</A><DD>The declaration sub type ID. It is foreign key reference to gtm_decl_s_type table.
+<DT><A NAME="GTM_PROCEDURE_WID">GTM_PROCEDURE_WID</A><DD>This holds the WID value associated to the gtm procedure GID in the w_gtm_procedure_d table.
+<DT><A NAME="GTM_PROCEDURE_GID">GTM_PROCEDURE_GID</A><DD>This is the customs procedure being requested for this declaration. Examples include Inward Processing Procedure in the EU or Consumption - Foreign Trade Zone in the US. It is a foreign key to gtm_procedure.
+<DT><A NAME="GTM_PROCEDURE_DETAIL_WID">GTM_PROCEDURE_DETAIL_WID</A><DD>This holds the WID value associated to the gtm procedure detail GID in the w_gtm_procedure_det_d table.
+<DT><A NAME="GTM_PROCEDURE_DETAIL_GID">GTM_PROCEDURE_DETAIL_GID</A><DD>The procedure detail GID.
+<DT><A NAME="GTM_PRIOR_PROCEDURE_WID">GTM_PRIOR_PROCEDURE_WID</A><DD>This holds the WID value associated to the gtm prior procedure GID in the w_gtm_procedure_d table.
+<DT><A NAME="GTM_PRIOR_PROCEDURE_GID">GTM_PRIOR_PROCEDURE_GID</A><DD>Specifies the previous customs procedure that occurred before the current one. For example, before your goods are released for free circulation, they may have entered a bonded warehouse first. This field is used to indicate the entry into the bonded warehouse. It is a foreign key reference to gtm_procedure.
+<DT><A NAME="GTM_TRADE_PREFERENCE_WID">GTM_TRADE_PREFERENCE_WID</A><DD>This holds the WID value associated to the gtm trade preference GID in the w_gtm_trade_preference_d table.
+<DT><A NAME="GTM_TRADE_PREFERENCE_GID">GTM_TRADE_PREFERENCE_GID</A><DD>The trade preference ID which is the tariff treatment of the goods. It is a foreign key reference to gtm_trade_preference table.
+<DT><A NAME="GTM_BOND_WID">GTM_BOND_WID</A><DD>This holds the WID value associated to the gtm bond GID in the w_gtm_bond_d table.
+<DT><A NAME="GTM_BOND_GID">GTM_BOND_GID</A><DD>The bond or guarantee used for the import duties and taxes of the GTM trade transaction.
+<DT><A NAME="GTM_VALUATION_METHOD_WID">GTM_VALUATION_METHOD_WID</A><DD>This holds the WID value associated to the gtm valuation method GID in the w_valuation_method_d table.
+<DT><A NAME="GTM_VALUATION_METHOD_GID">GTM_VALUATION_METHOD_GID</A><DD>The valuation method ID.
+<DT><A NAME="DEPART_TRANSPORT_MODE_GID">DEPART_TRANSPORT_MODE_GID</A><DD>The transport mode GID used for the departure transport movement.
+<DT><A NAME="INLAND_TRANSPORT_MODE_GID">INLAND_TRANSPORT_MODE_GID</A><DD>The transport mode GID used for the inland transport movement.
+<DT><A NAME="DEPARTURE_CONVEYANCE_NAME">DEPARTURE_CONVEYANCE_NAME</A><DD>The conveyance name for the departure transport movement.
+<DT><A NAME="DEPARTURE_CONVEYANCE_FLAG">DEPARTURE_CONVEYANCE_FLAG</A><DD>The conveyance flag for the departure transport movement.
+<DT><A NAME="INLAND_CONVEYANCE_NAME">INLAND_CONVEYANCE_NAME</A><DD>The conveyance name for the inland transport movement.
+<DT><A NAME="INLAND_CONVEYANCE_FLAG">INLAND_CONVEYANCE_FLAG</A><DD>The conveyance flag for the inland transport movement.
+<DT><A NAME="ATTRIBUTE_NUMBER11">ATTRIBUTE_NUMBER11</A><DD>A number flex field as defined in OTM for this object.
+<DT><A NAME="ATTRIBUTE_NUMBER12">ATTRIBUTE_NUMBER12</A><DD>A number flex field as defined in OTM for this object.
+<DT><A NAME="ATTRIBUTE_NUMBER13">ATTRIBUTE_NUMBER13</A><DD>A number flex field as defined in OTM for this object.
+<DT><A NAME="ATTRIBUTE_NUMBER14">ATTRIBUTE_NUMBER14</A><DD>A number flex field as defined in OTM for this object.
+<DT><A NAME="ATTRIBUTE_NUMBER15">ATTRIBUTE_NUMBER15</A><DD>A number flex field as defined in OTM for this object.
+<DT><A NAME="ATTRIBUTE_NUMBER16">ATTRIBUTE_NUMBER16</A><DD>A number flex field as defined in OTM for this object.
+<DT><A NAME="ATTRIBUTE_NUMBER17">ATTRIBUTE_NUMBER17</A><DD>A number flex field as defined in OTM for this object.
+<DT><A NAME="ATTRIBUTE_NUMBER18">ATTRIBUTE_NUMBER18</A><DD>A number flex field as defined in OTM for this object.
+<DT><A NAME="ATTRIBUTE_NUMBER19">ATTRIBUTE_NUMBER19</A><DD>A number flex field as defined in OTM for this object.
+<DT><A NAME="ATTRIBUTE_NUMBER20">ATTRIBUTE_NUMBER20</A><DD>A number flex field as defined in OTM for this object.
+<DT><A NAME="ATTRIBUTE_DATE11">ATTRIBUTE_DATE11</A><DD> A date flex field as defined in OTM for this object.
+<DT><A NAME="ATTRIBUTE_DATE12">ATTRIBUTE_DATE12</A><DD> A date flex field as defined in OTM for this object.
+<DT><A NAME="ATTRIBUTE_DATE13">ATTRIBUTE_DATE13</A><DD> A date flex field as defined in OTM for this object.
+<DT><A NAME="ATTRIBUTE_DATE14">ATTRIBUTE_DATE14</A><DD> A date flex field as defined in OTM for this object.
+<DT><A NAME="ATTRIBUTE_DATE15">ATTRIBUTE_DATE15</A><DD> A date flex field as defined in OTM for this object.
+<DT><A NAME="ATTRIBUTE_DATE16">ATTRIBUTE_DATE16</A><DD> A date flex field as defined in OTM for this object.
+<DT><A NAME="ATTRIBUTE_DATE17">ATTRIBUTE_DATE17</A><DD> A date flex field as defined in OTM for this object.
+<DT><A NAME="ATTRIBUTE_DATE18">ATTRIBUTE_DATE18</A><DD> A date flex field as defined in OTM for this object.
+<DT><A NAME="ATTRIBUTE_DATE19">ATTRIBUTE_DATE19</A><DD> A date flex field as defined in OTM for this object.
+<DT><A NAME="ATTRIBUTE_DATE20">ATTRIBUTE_DATE20</A><DD> A date flex field as defined in OTM for this object.
+</DL>
+</BODY>
+</HTML>

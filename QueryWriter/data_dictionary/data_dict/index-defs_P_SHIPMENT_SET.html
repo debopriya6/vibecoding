@@ -1,0 +1,18 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - P_SHIPMENT_SET</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - P_SHIPMENT_SET</H1>
+Defines selection criterion for building a shipment set<P>
+<DL>
+<DT><A NAME="BEGIN_DATE">BEGIN_DATE</A><DD>Only shipments whose start date is after the begin_date are selected
+<DT><A NAME="END_DATE">END_DATE</A><DD>Only shipments whose end date is before the end_date are selected
+<DT><A NAME="SAVED_QUERY_GID">SAVED_QUERY_GID</A><DD>Only shipments that meet the criterion specified in this saved query are selected
+<DT><A NAME="GEO_HIERARCHY_PROFILE_GID">GEO_HIERARCHY_PROFILE_GID</A><DD>Defines the "good" geographies so we know which lanes to bring over to procurement
+<DT><A NAME="EQUIPMENT_REFERENCE_UNIT_GID">EQUIPMENT_REFERENCE_UNIT_GID</A><DD>Shipments which are present with this Equipment Reference Unit ID.
+<DT><A NAME="IS_SPOT_SHIPMENT_SET">IS_SPOT_SHIPMENT_SET</A><DD>This column determines if the shipment set contains spot shipments or normal shipments. The default is N which is for normal shipmments. Set to Y for a shipment set with spot shipments.
+</DL>
+</BODY>
+</HTML>

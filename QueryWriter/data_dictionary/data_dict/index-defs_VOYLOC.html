@@ -1,0 +1,30 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - VOYLOC</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - VOYLOC</H1>
+This table defines the individual locations within the voyage path. Each location can be a Pickup or Delivery point, identified by a "D" for Pickup and "A" for Delivery in the database.<P>
+<DL>
+<DT><A NAME="VOYAGE_GID">VOYAGE_GID</A><DD>The GID for the voyage.
+<DT><A NAME="SEQ_NO">SEQ_NO</A><DD>The sequence number for the location of the voyage.
+<DT><A NAME="LOCATION_GID">LOCATION_GID</A><DD>The GID for the location of the voyage.
+<DT><A NAME="D_OR_A">D_OR_A</A><DD>Defines whether the location is a pickup (D) or delivery (A) point for the voyage.
+<DT><A NAME="D_OR_A_DATE">D_OR_A_DATE</A><DD>The date for the pickup (D) or delivery (A) for the voyage.
+<DT><A NAME="ESTIMATED_D_OR_A_DATE">ESTIMATED_D_OR_A_DATE</A><DD>The estimated date at port sometimes sent by a carrier.
+<DT><A NAME="ACTUAL_D_OR_A_DATE">ACTUAL_D_OR_A_DATE</A><DD>The actual date at port sometimes sent by carrier.
+<DT><A NAME="DATA_SOURCE_PARTITION_KEY">DATA_SOURCE_PARTITION_KEY</A><DD>Partition key used to parse the data based on the data source.
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="INSERT_USER">INSERT_USER</A><DD>The user ID of the data insert user.
+<DT><A NAME="INSERT_DATE">INSERT_DATE</A><DD>Date and time of data insert.
+<DT><A NAME="UPDATE_USER">UPDATE_USER</A><DD>The user ID of the data update user.
+<DT><A NAME="UPDATE_DATE">UPDATE_DATE</A><DD>Date and time of the most recent data update.
+<DT><A NAME="IS_TRANSLOAD">IS_TRANSLOAD</A><DD>For composite voyages. The transload point check box identifies the transload port in the rotation. The Transload check box is used by OTM to indicate a transload stop (the stop type will be "T" for transload.)
+<DT><A NAME="VOYAGE_SERVICE_TYPE_GID">VOYAGE_SERVICE_TYPE_GID</A><DD>The GID for the voyage service type. The Voyage Service Type ID field is the voyage service type of the operator of the leg. It is a validated field but is only used for information and documentation. The Voyage Service Type ID on the header is operational and used to link the voyage to the rate service. The voyage service type of the mother vessel should be the voyage service type on the header.
+<DT><A NAME="VOYAGE_DESCRIPTION">VOYAGE_DESCRIPTION</A><DD>The Voyage Description field is the voyage of the operator of the leg. This is for information only and is not a validated field.
+<DT><A NAME="VESSEL_DESCRIPTION">VESSEL_DESCRIPTION</A><DD>The Vessel Description field is for further information about the vessel for the leg. It is for information only.
+<DT><A NAME="IS_MOTHER_VESSEL">IS_MOTHER_VESSEL</A><DD>You can select the Mother check box to indicate that this is the mother vessel or "vessel of record" for the leg for customs.
+</DL>
+</BODY>
+</HTML>

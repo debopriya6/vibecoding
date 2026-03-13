@@ -1,0 +1,99 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - SERVPROV</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - SERVPROV</H1>
+This table stores the information about the service providers.<P>
+<DL>
+<DT><A NAME="SERVPROV_GID">SERVPROV_GID</A><DD>The service provider GID.
+<DT><A NAME="SERVPROV_XID">SERVPROV_XID</A><DD>The service provider XID.
+<DT><A NAME="TENDER_RESPONSE_TIME">TENDER_RESPONSE_TIME</A><DD>The expected response time by this service provider for shipment tenders.
+<DT><A NAME="TENDER_RESPONSE_TIME_UOM_CODE">TENDER_RESPONSE_TIME_UOM_CODE</A><DD>Unit of measure for TENDER_RESPONSE_TIME column.
+<DT><A NAME="TENDER_RESPONSE_TIME_BASE">TENDER_RESPONSE_TIME_BASE</A><DD>Tender response time in base units.
+<DT><A NAME="MODE_PROFILE_GID">MODE_PROFILE_GID</A><DD>A GID to define the mode profiles(group) that the service provider uses.
+<DT><A NAME="MATCH_RULE_PROFILE_GID">MATCH_RULE_PROFILE_GID</A><DD>The GID for the match rule profile. Match Rule Profile Invoices are matched with existing shipments using an ordered list of rules. The Match Rule Profile is a group of service providers that follow the same rules for matching invoices to shipments.
+<DT><A NAME="MATCH_VALID_RULE_PROFILE_GID">MATCH_VALID_RULE_PROFILE_GID</A><DD>A profile for the match validation rules that should be tested if the Validate Match action is run on an invoice for this service provider.
+<DT><A NAME="AUTO_PAYMENT_FLAG">AUTO_PAYMENT_FLAG</A><DD>Mark Autopay to have Oracle Transportation Management automatically create an invoice with every shipment for this service provider. Clear the check box, if you want to generate invoices manually in Settlement instead.
+<DT><A NAME="AUTO_APPROVE_RULE_PROFILE_GID">AUTO_APPROVE_RULE_PROFILE_GID</A><DD>The GID for the auto approve rule profile.
+<DT><A NAME="ALLOCATION_RULE_PROFILE_GID">ALLOCATION_RULE_PROFILE_GID</A><DD>The GID for the allocation rule profile. Allocation Rule Profile governs how your shipping costs are allocated.
+<DT><A NAME="IS_DISPATCH_BY_REGION">IS_DISPATCH_BY_REGION</A><DD>A flag to turn on/off the Tender by Locale feature.
+<DT><A NAME="ALLOW_TENDER">ALLOW_TENDER</A><DD>Allow Tender determines whether the system can automatically tender (ordinary tender as opposed to Broadcast or Spot Bid tenders mentioned below) shipments to this service provider. Clear the check box to prevent the system from automatically tendering shipments to this service provider. If you have not loaded any rates into the system but still want to be able to create shipments, you may want to set up a dummy service provider with this check box cleared. You must mark this check box if you also plan to configure Broadcast/Spot Bid tendering for the service provider.
+Note: Setting up a service provider's tender timeout requirements is done via the Contact Manager Notification Tab.
+<DT><A NAME="OUT_XML_PROFILE_GID">OUT_XML_PROFILE_GID</A><DD>Associates the service provider with an out_xml_profile, which helps define the content of outgoing XML to this service provider.
+<DT><A NAME="RATE_SERVICE_GID">RATE_SERVICE_GID</A><DD>Rate Service GID. This will be the default Rate Service used to re-drive the shipment if the service provider does not have a rate offering that matches the shipment
+<DT><A NAME="IS_ACCEPT_SPOT_BIDS">IS_ACCEPT_SPOT_BIDS</A><DD>Is set to Y(es) if the service provider will participate in spot bid tendering.
+<DT><A NAME="IS_ACCEPT_BROADCAST_TENDERS">IS_ACCEPT_BROADCAST_TENDERS</A><DD>Is set to Y(es) if the service provider will participate in broadcast tendering.
+<DT><A NAME="IS_LOCALIZE_BROADCAST_CONTACT">IS_LOCALIZE_BROADCAST_CONTACT</A><DD>If "Y", use the preference /language, etc. of BROADCAST_SPOT_CONTACT. Otherwise, use shipment's LOGISTICS involved party's preference is used for broadcast notification.
+<DT><A NAME="SPOT_RATE_ADJUSTMENT_FACTOR">SPOT_RATE_ADJUSTMENT_FACTOR</A><DD>Spot Rate Adjustment Factor is the percentage factor to be applied to the spot rate for a service provider to adjust the spot rate for service provider performance. For example, 10% means a spot rate of $100 will be adjusted to 100 + 0.1 * 100 = $110.
+<DT><A NAME="BROADCAST_SPOT_CONTACT_GID">BROADCAST_SPOT_CONTACT_GID</A><DD>Overrides the shipper's primary contact to be used to determine localization preferences for tender notification.
+<DT><A NAME="DO_CONDITIONAL_ACCEPTS">DO_CONDITIONAL_ACCEPTS</A><DD>Determines if the service provider can participate in conditional booking.
+<DT><A NAME="IS_INTERNAL_NVOCC">IS_INTERNAL_NVOCC</A><DD>The Internal NVOCC check box identifies whether the service provider acts as an NVOCC (Non-Vessel Operating Common Carrier). If this check box is marked, you can use the Book with Internal NVOCC action from a sell shipment (that is assigned a service provider with this setting) on a job to create buy shipments and link them to a new job. 
+<DT><A NAME="NVOCC_DOMAIN_NAME">NVOCC_DOMAIN_NAME</A><DD>The NVOCC Domain field determines the domain in which the buy shipments and new job are created.
+<DT><A NAME="IS_ACCEPT_BY_SSU_ALLOWED">IS_ACCEPT_BY_SSU_ALLOWED</A><DD>Mark the Allow Accept By Ship Unit check box to let a service provider partially accept a tender by its shipment's Transport Handling Units. Allowing a service provider to partially accept a tender gives service providers a role on the planning process. A new shipment and tender are created based off the amount the Service provider accepts. The original tender (minus the partially accepted units) is still available for future tendering.
+<DT><A NAME="IS_COPY_INV_DELTA_BACK_TO_SHIP">IS_COPY_INV_DELTA_BACK_TO_SHIP</A><DD>The Copy Invoice Delta to Shipment check box indicates whether differences between the approved amount and the amount on the actual invoice should be copied to the shipment. So for example, the shipment was $100, and the invoice was $100, but only $80 was approved and this check box was selected. Then the change, or delta, of $20 will be added to the shipment as an extra adjustment charge. This is not supported when the parent/consolidated invoice is approved by total.
+<DT><A NAME="INVOICING_PROCESS">INVOICING_PROCESS</A><DD>The Invoicing Process drop-down list box determines what type of invoice will be generated for shipments from this carrier. If it is set to Standard, then regular invoices will be generated. If you set it to BOL Back, then a BOL Back will be generated. BOL backs are often used for ocean shipments.
+<DT><A NAME="LINE_APPROVE_TOL_PROFILE_GID">LINE_APPROVE_TOL_PROFILE_GID</A><DD>Indicates the line approval tolerance rule profile to apply.
+<DT><A NAME="SCAC_GID">SCAC_GID</A><DD>The Standard Carrier Alpha Code for this Service Provider.
+<DT><A NAME="EQUIPMENT_MARK_LIST_GID">EQUIPMENT_MARK_LIST_GID</A><DD>The Equipment Mark List for this Service Provider.
+<DT><A NAME="IS_MINORITY">IS_MINORITY</A><DD>Select the Minority check box if the business is minority-owned.
+<DT><A NAME="INCUMBENT">INCUMBENT</A><DD>Select the Incumbent check box to indicate that this service provider has been used previously.
+<DT><A NAME="TIER">TIER</A><DD>Enter a value in the Tier field to assign a numerical value to a service provider. The tier value is used to signify which service providers are more important than others.
+<DT><A NAME="SCORECARD_VALUE">SCORECARD_VALUE</A><DD>If you use a scorecard to organize your bids, enter a value in the Scorecard Value field.
+<DT><A NAME="EPA_INDEX_VALUE">EPA_INDEX_VALUE</A><DD>If the provider participates in the EPA Smartway program, record it's SIF in the EPA Smartway SIF field.
+<DT><A NAME="IS_FLEET">IS_FLEET</A><DD>Only shipments created for fleet service providers can perform fleet related actions.
+<DT><A NAME="SOURCING_CONTACT_GID">SOURCING_CONTACT_GID</A><DD>The GID for the contact at the service provider who is responsible for sourcing activities.
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="INSERT_USER">INSERT_USER</A><DD>The user ID of the data insert user.
+<DT><A NAME="INSERT_DATE">INSERT_DATE</A><DD>Date and time of data insert.
+<DT><A NAME="UPDATE_USER">UPDATE_USER</A><DD>The user ID of the data update user.
+<DT><A NAME="UPDATE_DATE">UPDATE_DATE</A><DD>Date and time of the most recent data update.
+<DT><A NAME="ALLOW_SPOT_RATING">ALLOW_SPOT_RATING</A><DD>Flag to indicate that service provider is valid for Spot Rating actions
+<DT><A NAME="ATTRIBUTE1">ATTRIBUTE1</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE2">ATTRIBUTE2</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE3">ATTRIBUTE3</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE4">ATTRIBUTE4</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE5">ATTRIBUTE5</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE6">ATTRIBUTE6</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE7">ATTRIBUTE7</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE8">ATTRIBUTE8</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE9">ATTRIBUTE9</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE10">ATTRIBUTE10</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE11">ATTRIBUTE11</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE12">ATTRIBUTE12</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE13">ATTRIBUTE13</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE14">ATTRIBUTE14</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE15">ATTRIBUTE15</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE16">ATTRIBUTE16</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE17">ATTRIBUTE17</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE18">ATTRIBUTE18</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE19">ATTRIBUTE19</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE20">ATTRIBUTE20</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE_DATE1">ATTRIBUTE_DATE1</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE2">ATTRIBUTE_DATE2</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE3">ATTRIBUTE_DATE3</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE4">ATTRIBUTE_DATE4</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE5">ATTRIBUTE_DATE5</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE6">ATTRIBUTE_DATE6</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE7">ATTRIBUTE_DATE7</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE8">ATTRIBUTE_DATE8</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE9">ATTRIBUTE_DATE9</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE10">ATTRIBUTE_DATE10</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_NUMBER1">ATTRIBUTE_NUMBER1</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER2">ATTRIBUTE_NUMBER2</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER3">ATTRIBUTE_NUMBER3</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER4">ATTRIBUTE_NUMBER4</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER5">ATTRIBUTE_NUMBER5</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER6">ATTRIBUTE_NUMBER6</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER7">ATTRIBUTE_NUMBER7</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER8">ATTRIBUTE_NUMBER8</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER9">ATTRIBUTE_NUMBER9</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER10">ATTRIBUTE_NUMBER10</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="OBT_XML_PROFILE_GID">OBT_XML_PROFILE_GID</A><DD>Associates the service provider with an online_booking_xml_profile, Which helps to define the content of XML to this service provider for UI display.
+<DT><A NAME="IS_ACTIVE">IS_ACTIVE</A><DD>This flag will define whether service provider is active or not.By default this flag will be Y.
+<DT><A NAME="SG_TENDER_OUT_XML_PROFILE_GID">SG_TENDER_OUT_XML_PROFILE_GID</A><DD>Associates the service provider with an out_xml_profile, which helps define the content of outgoing ship group tender XML to this service provider.
+<DT><A NAME="ALLOW_SG_TENDER">ALLOW_SG_TENDER</A><DD>Ship group allow tender determines whether the system can automatically tender  ship group to this service provider.By default it is set to 'N'
+</DL>
+</BODY>
+</HTML>

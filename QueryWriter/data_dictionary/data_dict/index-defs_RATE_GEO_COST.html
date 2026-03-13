@@ -1,0 +1,155 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - RATE_GEO_COST</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - RATE_GEO_COST</H1>
+Contains the cost information for transporting goods in a particular geo, and the number of units included per cost.  For example, the cost could be $10 per unit, or could indicate $100 per 50 units.<P>
+<DL>
+<DT><A NAME="RATE_GEO_COST_GROUP_GID">RATE_GEO_COST_GROUP_GID</A><DD>The GID for the rate geo cost group.
+<DT><A NAME="RATE_GEO_COST_SEQ">RATE_GEO_COST_SEQ</A><DD>An internal sequencing number for costs defined on a rate.
+<DT><A NAME="DESCRIPTION">DESCRIPTION</A><DD>Records additional information about the rate cost. This description will appear as the shipment cost type on the Financial tab of the Shipment Manager when this rate cost is applied to a shipment. If this field is left blank, a default shipment cost type appears such as Base or Discount.
+<DT><A NAME="TARIFF_ITEM_NUMBER">TARIFF_ITEM_NUMBER</A><DD>The Tariff fields are a set of informational field that let the service provider know the rate being used. The tariff item number can be used for all types of prices. If the service provider assigns an item number or a numeric extension for the authority number in the reference number to the price, then this field can be used to capture that information. The tariff item number is the next step below the tariff section. 
+<DT><A NAME="TARIFF_SECTION">TARIFF_SECTION</A><DD>The tariff section is the first division of granularity of a tariff and describes where the rate can be found. An informational field. 
+<DT><A NAME="TARIFF_ITEM_NUMBER_SUFFIX">TARIFF_ITEM_NUMBER_SUFFIX</A><DD>The tariff item number suffix, if you have a suffix with your tariff item number. The tariff item number suffix works with the tariff item number. An informational field.
+<DT><A NAME="TARIFF_ITEM_PART">TARIFF_ITEM_PART</A><DD>The item part is a subdivision of an item. The item part is like the house number on a street (tariff item number) in a city (tariff section) in a state (tariff reference number).
+<DT><A NAME="TARIFF_FREIGHT_CLASS_CODE">TARIFF_FREIGHT_CLASS_CODE</A><DD>The tariff freight class code specifies the freight classification associated with this tariff. Tariff freight class code references a system where the motor carrier industry has classified "goods" by their shipping density instead of their composition or use. An informational field.
+<DT><A NAME="EX_PARTE">EX_PARTE</A><DD>Stores information related to the authority/government agency that relates to this rate.
+<DT><A NAME="RATE_BASIS_NUMBER">RATE_BASIS_NUMBER</A><DD>The mileage factor published for rating purposes. This number is qualified by the rate basis qualifier. An informational field.
+<DT><A NAME="TARIFF_COLUMN">TARIFF_COLUMN</A><DD>A commodity classification that is used, as a means of control, for grouping of commodities in tariff applications.
+<DT><A NAME="TARIFF_DISTANCE">TARIFF_DISTANCE</A><DD>The distance on which the rate is based.
+<DT><A NAME="TARIFF_DISTANCE_UOM_CODE">TARIFF_DISTANCE_UOM_CODE</A><DD>Identifies the distance unit. Select a distance qualifier.
+<DT><A NAME="TARIFF_DISTANCE_BASE">TARIFF_DISTANCE_BASE</A><DD>The tariff distance in base units.
+<DT><A NAME="DISTANCE_QUALIFIER">DISTANCE_QUALIFIER</A><DD>Identifies the distance unit for the tariff. Informational. Values ( A/B/D/F/K/L/M/T/X).
+<DT><A NAME="RATE_BASIS_QUALIFIER">RATE_BASIS_QUALIFIER</A><DD>Provides context for the rate basis number. Informational. For example, if the rate basis number is "83" as defined by the household goods miles definition which would explain the geography for the rate basis number. Values (A/B/C/D/E/F/H/M/T/X/Y).
+<DT><A NAME="RATE_GEO_COST_OPERAND_SEQ">RATE_GEO_COST_OPERAND_SEQ</A><DD>Internal sequencing number for costs operand.
+<DT><A NAME="OPER1_GID">OPER1_GID</A><DD>The GID for the operator.
+<DT><A NAME="LEFT_OPERAND1">LEFT_OPERAND1</A><DD>The operator for the conditional. For example, <=: Less than or equal to, >: Greater than, <: Less than, >=: Greater than or equal to, =: Equal to etc.
+<DT><A NAME="LOW_VALUE1">LOW_VALUE1</A><DD>Operand value or low value if the operand requires low/high values. For example where the operator is between: value1 < Basis <= value2.
+<DT><A NAME="HIGH_VALUE1">HIGH_VALUE1</A><DD>Operand value high value if the operand requires low/high values. For example where the operator is between: value1 < Basis <= value2.
+<DT><A NAME="AND_OR1">AND_OR1</A><DD>Used to combine conditional rules with values of SELECTED, AND, or OR. If you choose SELECTED, the system first finds matches for the first conditional rule, and then passes only those matches on to the next conditional rule, etc..
+<DT><A NAME="OPER2_GID">OPER2_GID</A><DD>The GID for the operator.
+<DT><A NAME="LEFT_OPERAND2">LEFT_OPERAND2</A><DD>The operator for the conditional. For example, <=: Less than or equal to, >: Greater than, <: Less than, >=: Greater than or equal to, =: Equal to etc.
+<DT><A NAME="LOW_VALUE2">LOW_VALUE2</A><DD>Operand value or low value if the operand requires low/high values. For example where the operator is between: value1 < Basis <= value2.
+<DT><A NAME="HIGH_VALUE2">HIGH_VALUE2</A><DD>Operand value high value if the operand requires low/high values. For example where the operator is between: value1 < Basis <= value2.
+<DT><A NAME="AND_OR2">AND_OR2</A><DD>Used to combine conditional rules with values of SELECTED, AND, or OR. If you choose SELECTED, the system first finds matches for the first conditional rule, and then passes only those matches on to the next conditional rule, etc..
+<DT><A NAME="OPER3_GID">OPER3_GID</A><DD>The GID for the operator.
+<DT><A NAME="LEFT_OPERAND3">LEFT_OPERAND3</A><DD>The operator for the conditional. For example, <=: Less than or equal to, >: Greater than, <: Less than, >=: Greater than or equal to, =: Equal to etc.
+<DT><A NAME="LOW_VALUE3">LOW_VALUE3</A><DD>Operand value or low value if the operand requires low/high values. For example where the operator is between: value1 < Basis <= value2.
+<DT><A NAME="HIGH_VALUE3">HIGH_VALUE3</A><DD>Operand value high value if the operand requires low/high values. For example where the operator is between: value1 < Basis <= value2.
+<DT><A NAME="AND_OR3">AND_OR3</A><DD>Used to combine conditional rules with values of SELECTED, AND, or OR. If you choose SELECTED, the system first finds matches for the first conditional rule, and then passes only those matches on to the next conditional rule, etc..
+<DT><A NAME="OPER4_GID">OPER4_GID</A><DD>The GID for the operator.
+<DT><A NAME="LEFT_OPERAND4">LEFT_OPERAND4</A><DD>The operator for the conditional. For example, <=: Less than or equal to, >: Greater than, <: Less than, >=: Greater than or equal to, =: Equal to etc.
+<DT><A NAME="LOW_VALUE4">LOW_VALUE4</A><DD>Operand value or low value if the operand requires low/high values. For example where the operator is between: value1 < Basis <= value2.
+<DT><A NAME="HIGH_VALUE4">HIGH_VALUE4</A><DD>Operand value high value if the operand requires low/high values. For example where the operator is between: value1 < Basis <= value2.
+<DT><A NAME="CHARGE_AMOUNT">CHARGE_AMOUNT</A><DD>Amount to be charged per unit code and unit count. For example, the amount to be charge is 1 USD for every 3 pounds.
+<DT><A NAME="CHARGE_CURRENCY_GID">CHARGE_CURRENCY_GID</A><DD>The currency code related to the charge amount.
+<DT><A NAME="CHARGE_AMOUNT_BASE">CHARGE_AMOUNT_BASE</A><DD>The charge amount in base units.
+<DT><A NAME="CHARGE_UNIT_UOM_CODE">CHARGE_UNIT_UOM_CODE</A><DD>The charge per unit of measure. For example, the amount to be charged is 1 USD for every 3 pounds. In this example pounds is the charge unit of measure code.
+<DT><A NAME="CHARGE_UNIT_COUNT">CHARGE_UNIT_COUNT</A><DD>The charge unit count indicates the per amount for the charge. For example, the amount to be charged is 1 USD for every 3 pounds. In this example 3 is the charge unit count - 1 USD is charged for every 3 pounds.
+<DT><A NAME="CHARGE_MULTIPLIER">CHARGE_MULTIPLIER</A><DD>This is the basis option for which the cost accrues from the Basis field. Values (A/L/S/G/E/I).
+
+<DT><A NAME="CHARGE_MULTIPLIER_SCALAR">CHARGE_MULTIPLIER_SCALAR</A><DD>Enter the number of basis options that go with each amount in the Unit field.
+<DT><A NAME="CHARGE_ACTION">CHARGE_ACTION</A><DD>Charge action to be applied. Values (A/M/X/D/W).
+<DT><A NAME="CHARGE_BREAK_COMPARATOR">CHARGE_BREAK_COMPARATOR</A><DD>Comparator between charges.
+<DT><A NAME="CHARGE_TYPE">CHARGE_TYPE</A><DD>There are the following cost types:
+Charge
+Discount
+External
+Profile
+<DT><A NAME="CHARGE_MULTIPLIER_OPTION">CHARGE_MULTIPLIER_OPTION</A><DD>Controls how charge multipliers are applied against the specified cost. Values (A/L/S/G/E/I). There are a set of options: 
+Add individual multiplier values
+Greatest individual cost
+Choose lowest individual cost
+Collect costs separately
+<DT><A NAME="CHARGE_MULTIPLIER2">CHARGE_MULTIPLIER2</A><DD>The basis option for which the cost accrues from the Basis field. 
+<DT><A NAME="CHARGE_UNIT_COUNT2">CHARGE_UNIT_COUNT2</A><DD>The number of basis options that go with each amount in the Unit field.
+<DT><A NAME="CHARGE_UNIT_UOM_CODE2">CHARGE_UNIT_UOM_CODE2</A><DD>The charge per unit of measure. For example, the amount to be charged is 1 USD for every 3 pounds. In this example pounds is the charge unit of measure code.
+<DT><A NAME="CHARGE_SEQUENCE">CHARGE_SEQUENCE</A><DD>Charge sequence controls, in the order that the costs are calculated. Charge Sequence 1 is calculated before Charge Sequence 2.
+<DT><A NAME="DIM_RATE_FACTOR_GID">DIM_RATE_FACTOR_GID</A><DD>The Dimensional (Dim) Rate Factor ID links to the definition of the dim rate factor. The dim rate factor calculates the dimensional weight of a shipment, typically for goods shipped via air or sea. The weight is calculated as: Volume of the shipment/Dimensional rate factor. The system uses the greater of dimensional weight and actual weight which is called the chargeable weight. This chargeable weight is used while rating the shipment.
+<DT><A NAME="ROUNDING_TYPE">ROUNDING_TYPE</A><DD>The type of rounding that will occur during rating. Value are: N=no rounding, I=round to nearest interval, F=floor, and C=ceiling.
+<DT><A NAME="ROUNDING_INTERVAL">ROUNDING_INTERVAL</A><DD>Numbers will be rounded (or truncated) to the nearest increment of this value.
+<DT><A NAME="ROUNDING_FIELDS_LEVEL">ROUNDING_FIELDS_LEVEL</A><DD>Determines which kinds of fields will be affected by the rounding settings during costing. Values are 0-7, where 0=all fields, 1=none, 2=numeric fields only, 3=unit fields (weight, etc.), 4=currency, 5=numeric and unit fields, 6=numeric and currency fields, and 7=unit and currency fields.
+<DT><A NAME="ROUNDING_APPLICATION">ROUNDING_APPLICATION</A><DD>Determines when to apply the rounding rules. Values are A/N/C/O where A=always, N=never, C=conditionals only, and O=cost calculations only.
+<DT><A NAME="DEFICIT_CALCULATIONS_TYPE">DEFICIT_CALCULATIONS_TYPE</A><DD>When to apply deficit calculations. Values are Y/N/P where Y = Yes, N = No, and P = Payant Pour
+<DT><A NAME="MIN_COST">MIN_COST</A><DD>The minimum charge for a shipment. The minimum charge is absolute minimum charge that applies; so the calculated cost of a shipment will be compared to the minimum charge and the cost will always be greater than or equal to the minimum charge.
+<DT><A NAME="MIN_COST_CURRENCY_GID">MIN_COST_CURRENCY_GID</A><DD>The minimum charge currency code.
+<DT><A NAME="MIN_COST_BASE">MIN_COST_BASE</A><DD>The minimum charge in the base currency.
+<DT><A NAME="MAX_COST">MAX_COST</A><DD>The maximum cost is the absolute maximum rate that can be charged. The calculated rate cost is comparted to the maximum cost and the lower of the two values is what is charged.
+<DT><A NAME="MAX_COST_CURRENCY_GID">MAX_COST_CURRENCY_GID</A><DD>The maximum cost currency code.
+<DT><A NAME="MAX_COST_BASE">MAX_COST_BASE</A><DD>The maximum cost in the base currency.
+<DT><A NAME="PAYMENT_METHOD_CODE_GID">PAYMENT_METHOD_CODE_GID</A><DD>The minimum charge in the base currency.
+<DT><A NAME="EFFECTIVE_DATE">EFFECTIVE_DATE</A><DD>Date the rate is effective from.
+<DT><A NAME="EXPIRATION_DATE">EXPIRATION_DATE</A><DD>Date the rate expires, and should no longer be considered for planning.
+<DT><A NAME="CALENDAR_GID">CALENDAR_GID</A><DD>If the costs being defined is to be based on a calendar provide the Calendar ID.
+<DT><A NAME="IS_FILED_AS_TARIFF">IS_FILED_AS_TARIFF</A><DD>Indicates if this rate cost has been filed as tariff. This is set to 'N' for new spot rates. Users may wish to set up a saved query to notify users if this rate is used.
+<DT><A NAME="TIER">TIER</A><DD>If using tiered rating, assigning a number to this field allows RIQ to query tiered rates by simply specifying a tier number.
+<DT><A NAME="COST_TYPE">COST_TYPE</A><DD>Designates the type of the cost. C = Charge, D = Discount, P = Profile, E = External.
+<DT><A NAME="CALENDAR_ACTIVITY_GID">CALENDAR_ACTIVITY_GID</A><DD>Allows the user to select a calendar activity for the calendar validation test.
+<DT><A NAME="RATE_UNIT_BREAK_PROFILE_GID">RATE_UNIT_BREAK_PROFILE_GID</A><DD>The main rate unit break profile.
+<DT><A NAME="RATE_UNIT_BREAK_PROFILE2_GID">RATE_UNIT_BREAK_PROFILE2_GID</A><DD>The secondary rate unit break profile. It cannot have a value if the main profile GID is NULL.
+<DT><A NAME="CHARGE_BREAK_COMPARATOR2_GID">CHARGE_BREAK_COMPARATOR2_GID</A><DD>The RBI used to lookup values in the secondary rate unit break profile.
+<DT><A NAME="EXTERNAL_RATING_ENGINE_GID">EXTERNAL_RATING_ENGINE_GID</A><DD>For a cost type of E, specifies the external rating engine GID.
+<DT><A NAME="EXT_RE_FIELDSET_GID">EXT_RE_FIELDSET_GID</A><DD>For external rating engine GIDs of type GENERIC, this specifies the fieldset used to call out to the external engine.
+<DT><A NAME="COST_CODE_GID">COST_CODE_GID</A><DD>Tags a cost with an accessorial code. This does not indicate that the cost is an accessorial. It is a way of identifying groups of costs.
+<DT><A NAME="LOGIC_PARAM_QUAL_GID">LOGIC_PARAM_QUAL_GID</A><DD>For a cost type of L, specifies the logic parameter qualifier (of type Currency) which contains the cost value used as the charge multiplier.
+<DT><A NAME="COST_CATEGORY_GID">COST_CATEGORY_GID</A><DD>The cost category can be assigned to one or more rate costs in a rate record. The cost category can then be grouped into cost category sets which can then be used during the driver assignment process. During the rating process, only rate costs whose categories are contained in the specified set will be evaluated. The results will be sorted based on total weighted cost and the best option assigned.
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="INSERT_USER">INSERT_USER</A><DD>The user ID of the data insert user.
+<DT><A NAME="INSERT_DATE">INSERT_DATE</A><DD>Date and time of data insert.
+<DT><A NAME="UPDATE_USER">UPDATE_USER</A><DD>The user ID of the data update user.
+<DT><A NAME="UPDATE_DATE">UPDATE_DATE</A><DD>Date and time of the most recent data update.
+<DT><A NAME="ATTRIBUTE1">ATTRIBUTE1</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE2">ATTRIBUTE2</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE3">ATTRIBUTE3</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE4">ATTRIBUTE4</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE5">ATTRIBUTE5</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE6">ATTRIBUTE6</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE7">ATTRIBUTE7</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE8">ATTRIBUTE8</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE9">ATTRIBUTE9</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE10">ATTRIBUTE10</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE11">ATTRIBUTE11</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE12">ATTRIBUTE12</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE13">ATTRIBUTE13</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE14">ATTRIBUTE14</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE15">ATTRIBUTE15</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE16">ATTRIBUTE16</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE17">ATTRIBUTE17</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE18">ATTRIBUTE18</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE19">ATTRIBUTE19</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE20">ATTRIBUTE20</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE_NUMBER1">ATTRIBUTE_NUMBER1</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER2">ATTRIBUTE_NUMBER2</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER3">ATTRIBUTE_NUMBER3</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER4">ATTRIBUTE_NUMBER4</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER5">ATTRIBUTE_NUMBER5</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER6">ATTRIBUTE_NUMBER6</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER7">ATTRIBUTE_NUMBER7</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER8">ATTRIBUTE_NUMBER8</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER9">ATTRIBUTE_NUMBER9</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER10">ATTRIBUTE_NUMBER10</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_DATE1">ATTRIBUTE_DATE1</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE2">ATTRIBUTE_DATE2</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE3">ATTRIBUTE_DATE3</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE4">ATTRIBUTE_DATE4</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE5">ATTRIBUTE_DATE5</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE6">ATTRIBUTE_DATE6</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE7">ATTRIBUTE_DATE7</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE8">ATTRIBUTE_DATE8</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE9">ATTRIBUTE_DATE9</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE10">ATTRIBUTE_DATE10</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ALLOW_ZERO_RBI_VALUE">ALLOW_ZERO_RBI_VALUE</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="CALC_CHARGEABLE_WT_VOL_WITH">CALC_CHARGEABLE_WT_VOL_WITH</A><DD>Calculate Chargeable Weight/Volume Using provides you with options for calculating the chargeable weight. If you select this field value as "Shipment Total Dimensional Weight/Volume", chargeable weight/volume will be calculated based on the Shipment Total Dimensional Weight/Volume. If you select this field value as "Sum of Individual Ship Unit Dimensional Weight/Volume", chargeable weight/volume will be calculated based on the Sum of Individual Ship Unit Dimensional Weight/Volume.
+<DT><A NAME="OPERAND_QUALIFIER1">OPERAND_QUALIFIER1</A><DD>Determines the attribute/qualifier of the object on which the condition is based. For example, if the condition checks the value for flex field attribute1 = TEST, this column will hold value as attribute1, the flex field column name. If condition is on the reference number qualifier GLOG = ORDER_01 then this column will hold the value GLOG, the qualifier name.
+<DT><A NAME="OPERAND_QUALIFIER2">OPERAND_QUALIFIER2</A><DD>Determines the attribute/qualifier of the object on which the second condition is based. For example, if the condition checks the value for flex field attribute1 = TEST, this column will hold value as attribute1, the flex field column name. If condition is on the reference number qualifier GLOG = ORDER_01 then this column will hold the value GLOG, the qualifier name.
+<DT><A NAME="OPERAND_QUALIFIER3">OPERAND_QUALIFIER3</A><DD>Determines the attribute/qualifier of the object on which the third condition is based. For example, if the condition checks the value for flex field attribute1 = TEST, this column will hold value as attribute1, the flex field column name. If the condition is on the reference number qualifier GLOG = ORDER_01 then this column will hold the value GLOG, the qualifier name.
+<DT><A NAME="OPERAND_QUALIFIER4">OPERAND_QUALIFIER4</A><DD>Determines the attribute/qualifier of the object on which the condition is based. For example, if the condition checks the value for flex field attribute1 = TEST, this column will hold value as attribute1, the flex field column name. If the condition is on the reference number qualifier GLOG = ORDER_01 then this column will hold the value GLOG, the qualifier name.
+<DT><A NAME="CHARGE_QUALIFIER1">CHARGE_QUALIFIER1</A><DD>Determines the attribute/qualifier of the object based on which the charge is to be calculated. For example, if the charge is based on some flex field attribute1, this column will hold value as attribute1, the flex field column name. If the charge is based on the reference number qualifier GLOG = ORDER_01 then this column will hold the value GLOG, the qualifier name.
+<DT><A NAME="CHARGE_QUALIFIER2">CHARGE_QUALIFIER2</A><DD>Determines the attribute/qualifier of the object based on which the charge is to be calculated. For example, if the charge is based on some flex field attribute1, this column will hold value as attribute1, the flex field column name. If the charge is based on the reference number qualifier GLOG = ORDER_01 then this column will hold the value GLOG, the qualifier name.
+<DT><A NAME="CHARGE_BREAK_COMP_QUALIFIER1">CHARGE_BREAK_COMP_QUALIFIER1</A><DD>Determines the attribute/qualifier of the object based on which the charge using unit breaks is to be calculated. For example, if the rate break is based on flex field attribute1, this column will hold value as attribute1, the flex field column name. If the rate break is based on the reference number qualifier GLOG = ORDER_01 then this column will hold the value GLOG, the qualifier name.
+<DT><A NAME="CHARGE_BREAK_COMP_QUALIFIER2">CHARGE_BREAK_COMP_QUALIFIER2</A><DD>Determines the attribute/qualifier of the object based on which the charge using unit breaks is to be calculated. For example, if rate break is based on flex field attribute1, this column will hold value as attribute1, the flex field column name. If rate break is based on the reference number qualifier GLOG = ORDER_01 then this column will hold the value GLOG, the qualifier name.
+</DL>
+</BODY>
+</HTML>

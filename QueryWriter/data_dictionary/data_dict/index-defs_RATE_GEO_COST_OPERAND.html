@@ -1,0 +1,22 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - RATE_GEO_COST_OPERAND</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - RATE_GEO_COST_OPERAND</H1>
+Private data that drives the internal behavior of the Rating Engine.<P>
+<DL>
+<DT><A NAME="RATE_GEO_COST_OPERAND_GID">RATE_GEO_COST_OPERAND_GID</A><DD>GC3 Global identifier for the entity. Is created by concatenating Domain Name,"." and XID.
+<DT><A NAME="RATE_GEO_COST_OPERAND_XID">RATE_GEO_COST_OPERAND_XID</A><DD>GC3 Unique identifier for the entity. Is used for creating the GID
+<DT><A NAME="DATA_TYPE">DATA_TYPE</A><DD>S for String types, I for Number type, N is for Numbers, D is for Dates, G is for Gids, U for Unit of measure, C is for Currency, B is for Boolean type, X is for Xids, P for profile tables, Q for Flex field Qualifiers.
+<DT><A NAME="DATA_TYPE_HIGH">DATA_TYPE_HIGH</A><DD>S for String types, I for Number type, N is for Numbers, D is for Dates, G is for Gids, U for Unit of measure, C is for Currency, B is for Boolean type, X is for Xids, P for profile tables, Q for Flex field Qualifiers.
+<DT><A NAME="DEFAULT_FIELD_WIDTH">DEFAULT_FIELD_WIDTH</A><DD>This field specifies the default length used by the external rating engine generic functionality when using a fixed-width fieldset.
+<DT><A NAME="TRANSLATION_KEY_GID">TRANSLATION_KEY_GID</A><DD>This column holds the RBI description translation key gid.
+<DT><A NAME="IS_QUALIFIER_REQUIRED">IS_QUALIFIER_REQUIRED</A><DD>Set to Y to indicate that the RBI needs a qualifier to be specified.
+<DT><A NAME="QUALIFIER_QUERY_CLASS">QUALIFIER_QUERY_CLASS</A><DD>The query class used for the qualifier field.
+<DT><A NAME="QUALIFIER_FIELD_TYPE">QUALIFIER_FIELD_TYPE</A><DD>The type of the field. F denotes fixed list. P denotes picklist.
+<DT><A NAME="REST_ATTRIBUTE_NAME">REST_ATTRIBUTE_NAME</A><DD>Specifies the rest attribute name for the rate record cost operand. This name will be used as the key in the JSON request when invoking the external engine.
+</DL>
+</BODY>
+</HTML>

@@ -1,0 +1,92 @@
+<HTML>
+<HEAD>
+<TITLE>Data Dictionary</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Data Dictionary</H1>
+<TABLE BORDER="0">
+<TR><TD COLSPAN="5"><A NAME="X_LANE"><STRONG><FONT SIZE="+1">X_LANE</FONT></STRONG></A>&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A></TD>
+<TR><TD ALIGN="center"><STRONG>*</STRONG></TD><TD NOWRAP>X_LANE_GID&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#X_LANE_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>X_LANE_XID&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#X_LANE_XID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(50)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SOURCE_LOCATION_GID&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#SOURCE_LOCATION_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_LOCATION.html">LOCATION</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SOURCE_CITY&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#SOURCE_CITY" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(240)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SOURCE_PROVINCE_CODE&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#SOURCE_PROVINCE_CODE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(6)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SOURCE_POSTAL_CODE&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#SOURCE_POSTAL_CODE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(240)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SOURCE_COUNTRY_CODE3_GID&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#SOURCE_COUNTRY_CODE3_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_COUNTRY_CODE.html">COUNTRY_CODE</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SOURCE_ZONE4&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#SOURCE_ZONE4" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(30)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SOURCE_ZONE1&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#SOURCE_ZONE1" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(30)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SOURCE_ZONE2&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#SOURCE_ZONE2" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(30)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SOURCE_ZONE3&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#SOURCE_ZONE3" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(30)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SOURCE_GEO_HIERARCHY_GID&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#SOURCE_GEO_HIERARCHY_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_GEO_HIERARCHY.html">GEO_HIERARCHY</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DEST_LOCATION_GID&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#DEST_LOCATION_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_LOCATION.html">LOCATION</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DEST_CITY&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#DEST_CITY" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(240)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DEST_PROVINCE_CODE&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#DEST_PROVINCE_CODE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(6)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DEST_POSTAL_CODE&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#DEST_POSTAL_CODE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(240)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DEST_COUNTRY_CODE3_GID&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#DEST_COUNTRY_CODE3_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_COUNTRY_CODE.html">COUNTRY_CODE</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DEST_ZONE4&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#DEST_ZONE4" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(30)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DEST_ZONE1&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#DEST_ZONE1" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(30)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DEST_ZONE2&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#DEST_ZONE2" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(30)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DEST_ZONE3&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#DEST_ZONE3" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(30)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DEST_GEO_HIERARCHY_GID&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#DEST_GEO_HIERARCHY_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_GEO_HIERARCHY.html">GEO_HIERARCHY</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SOURCE_REGION_GID&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#SOURCE_REGION_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_REGION.html">REGION</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DEST_REGION_GID&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#DEST_REGION_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_REGION.html">REGION</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>CONSTRAINT_SET_GID&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_CONSTRAINT_SET.html">CONSTRAINT_SET</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>PLANNING_PARAMETER_SET_GID&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_PLANNING_PARAMETER_SET.html">PLANNING_PARAMETER_SET</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SOURCE_RAIL_SPLC_GID&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#SOURCE_RAIL_SPLC_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_SPLC.html">SPLC</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DEST_RAIL_SPLC_GID&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#DEST_RAIL_SPLC_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_SPLC.html">SPLC</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SOURCE_RAIL_STATION_CODE_GID&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#SOURCE_RAIL_STATION_CODE_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_STATION_CODE.html">STATION_CODE</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DEST_RAIL_STATION_CODE_GID&nbsp;&nbsp;<A HREF="index-defs_X_LANE.html#DEST_RAIL_STATION_CODE_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_STATION_CODE.html">STATION_CODE</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>P_RULE_SET_GID&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_P_RULE_SET.html">P_RULE_SET</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DOMAIN_NAME</TD><TD NOWRAP>VARCHAR2(50)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>INSERT_USER</TD><TD NOWRAP>VARCHAR2(128)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>INSERT_DATE</TD><TD NOWRAP>DATE</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>UPDATE_USER</TD><TD NOWRAP>VARCHAR2(128)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>UPDATE_DATE</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD COLSPAN="5">&nbsp;</TD>
+<TR><TD COLSPAN="5">Tables that FK into this one:</TD>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_AUTO_SEC_RES_PROFILE_LANE_JOIN.html">AUTO_SEC_RES_PROFILE_LANE_JOIN</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CAPACITY_COMMITMENT.html">CAPACITY_COMMITMENT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CAPACITY_COMMITMENT_ALLOC.html">CAPACITY_COMMITMENT_ALLOC</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CAPACITY_LIMIT.html">CAPACITY_LIMIT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CAPACITY_USAGE.html">CAPACITY_USAGE</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CM_RULE.html">CM_RULE</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_DEPOT_PROFILE_D.html">DEPOT_PROFILE_D</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_DISTANCE_LOOKUP.html">DISTANCE_LOOKUP</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_EQUIP_GROUP_AVG_TA_DURATION.html">EQUIP_GROUP_AVG_TA_DURATION</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_IM_MILEAGE.html">IM_MILEAGE</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_ITINERARY.html">ITINERARY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_LANE.html">LANE</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_LANE_ATTRIBUTE.html">LANE_ATTRIBUTE</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_LANE_CALENDAR.html">LANE_CALENDAR</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_LANE_REMARK.html">LANE_REMARK</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_LANE_SUMMARY_STAT.html">LANE_SUMMARY_STAT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_LANE_TENDER_INFO.html">LANE_TENDER_INFO</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_ORDER_ROUTING_RULE_D.html">ORDER_ROUTING_RULE_D</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_ORDER_SCHEDULE.html">ORDER_SCHEDULE</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_P_BID.html">P_BID</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_P_LANE_ACCESSORIAL_DURATION.html">P_LANE_ACCESSORIAL_DURATION</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_P_LANE_ATTRIBUTES.html">P_LANE_ATTRIBUTES</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_P_LANE_BUSINESSUNIT.html">P_LANE_BUSINESSUNIT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_P_LANE_CUSTOMER.html">P_LANE_CUSTOMER</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_P_SHIPMENT.html">P_SHIPMENT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_P_SHIPMENT_ARB_LANE.html">P_SHIPMENT_ARB_LANE</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_RATE_GEO.html">RATE_GEO</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_RATE_PREFERENCE.html">RATE_PREFERENCE</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_RATE_SERVICE_ACCESSORIAL_TIME.html">RATE_SERVICE_ACCESSORIAL_TIME</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_RATE_ZONE_PROFILE_D.html">RATE_ZONE_PROFILE_D</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_RO_LANE_SPECIAL_SERVICE.html">RO_LANE_SPECIAL_SERVICE</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_RUSH_HOUR.html">RUSH_HOUR</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_SECONDARY_CHARGE_RULE.html">SECONDARY_CHARGE_RULE</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_SERVICE_TIME.html">SERVICE_TIME</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_SHIP_GROUP_RULE.html">SHIP_GROUP_RULE</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_UNITIZATION_RULE.html">UNITIZATION_RULE</A></TD></TR>
+<TR><TD COLSPAN="5">&nbsp;</TD>
+<TR><TD COLSPAN="5">Indices:</TD>
+<TR><TD>&nbsp;<TD COLSPAN="4">IND_XLANE_DLOCATION_GID (DEST_LOCATION_GID)</TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4">IND_XLANE_DREGION_GID (DEST_REGION_GID)</TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4">IND_XLANE_SLOCATION_GID (SOURCE_LOCATION_GID)</TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4">IND_XLANE_SREGION_GID (SOURCE_REGION_GID)</TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4">IX_X_LANE_XID (X_LANE_XID)</TD></TR>
+</TABLE></BODY>
+</HTML>

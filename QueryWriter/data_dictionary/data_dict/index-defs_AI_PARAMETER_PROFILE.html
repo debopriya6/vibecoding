@@ -1,0 +1,27 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - AI_PARAMETER_PROFILE</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - AI_PARAMETER_PROFILE</H1>
+Parameter profile for generative AI. This includes Cohere-specific parameters.<P>
+<DL>
+<DT><A NAME="AI_PARAMETER_PROFILE_GID">AI_PARAMETER_PROFILE_GID</A><DD>AI Parameter Profile GID.
+<DT><A NAME="AI_PARAMETER_PROFILE_XID">AI_PARAMETER_PROFILE_XID</A><DD>AI Parameter Profile XID.
+<DT><A NAME="FREQUENCY_PENALTY">FREQUENCY_PENALTY</A><DD>To reduce repetitiveness of generated tokens, this number penalizes new tokens based on their frequency in the generated text so far.
+<DT><A NAME="MAX_TOKENS">MAX_TOKENS</A><DD>The maximum number of output tokens that the model will generate for the response.
+<DT><A NAME="PRESENCE_PENALTY">PRESENCE_PENALTY</A><DD>To reduce repetitiveness of generated tokens, this number penalizes new tokens based on whether they have appeared in the generated text so far.
+<DT><A NAME="SAFETY_MODE">SAFETY_MODE</A><DD>Safety mode: Adds a safety instruction for the model to use when generating responses.
+<DT><A NAME="SEED">SEED</A><DD>If specified, the backend will make a best effort to sample tokens deterministically, so that repeated requests with the same seed and parameters yield the same result.
+<DT><A NAME="TEMPERATURE">TEMPERATURE</A><DD>A number that sets the randomness of the generated output.
+<DT><A NAME="TOP_K">TOP_K</A><DD>A sampling method in which the model chooses the next token randomly from the top k most likely tokens.
+<DT><A NAME="TOP_P">TOP_P</A><DD>If set to a probability 0.0 < p < 1.0, it ensures that only the most likely tokens, with total probability mass of p, are considered for generation at each step.
+<DT><A NAME="IS_ECHO">IS_ECHO</A><DD>Whether or not the prompt should be echoed in the AI respons.
+<DT><A NAME="IS_STREAM">IS_STREAM</A><DD>If Y, results should be streamed back to the user.
+<DT><A NAME="SUMMARY_FORMAT">SUMMARY_FORMAT</A><DD>Format for AI summarizations.
+<DT><A NAME="SUMMARY_LENGTH">SUMMARY_LENGTH</A><DD>Length for AI summarizations.
+<DT><A NAME="TRANSLATION_GID">TRANSLATION_GID</A><DD>Translation label for the parameter profile.
+</DL>
+</BODY>
+</HTML>

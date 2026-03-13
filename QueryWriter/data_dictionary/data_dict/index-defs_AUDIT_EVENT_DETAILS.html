@@ -1,0 +1,16 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - AUDIT_EVENT_DETAILS</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - AUDIT_EVENT_DETAILS</H1>
+Detailed previous/current information for an audit event. This allows before/after details to be longer than 2000 characters. E.g., an agent modification can be viewed as the difference between the full agent.<P>
+<DL>
+<DT><A NAME="AUDIT_EVENT_SEQ">AUDIT_EVENT_SEQ</A><DD>The Audit Event ID.
+<DT><A NAME="PARTITION_KEY">PARTITION_KEY</A><DD>A key (from 1-4) based upon the insert_date which helps purge data periodically.
+<DT><A NAME="PREVIOUS_CLOB">PREVIOUS_CLOB</A><DD>The previous details for the event.
+<DT><A NAME="NEW_CLOB">NEW_CLOB</A><DD>The current details for the event.
+</DL>
+</BODY>
+</HTML>

@@ -1,0 +1,69 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - S_SHIP_UNIT_LINE</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - S_SHIP_UNIT_LINE</H1>
+This table stores the line item entry for each shipment ship unit entry for S_SHIP_UNIT table.<P>
+<DL>
+<DT><A NAME="S_SHIP_UNIT_GID">S_SHIP_UNIT_GID</A><DD>The GID for the ship unit associated with the shipment.
+<DT><A NAME="S_SHIP_UNIT_LINE_NO">S_SHIP_UNIT_LINE_NO</A><DD>The unique sequence within the ship unit to define the individual line items.
+<DT><A NAME="WEIGHT">WEIGHT</A><DD>The weight of the item.
+<DT><A NAME="WEIGHT_UOM_CODE">WEIGHT_UOM_CODE</A><DD>Unit of measure for weight column.
+<DT><A NAME="WEIGHT_BASE">WEIGHT_BASE</A><DD>The weight in base units.
+<DT><A NAME="VOLUME">VOLUME</A><DD>The volume of the item.
+<DT><A NAME="VOLUME_UOM_CODE">VOLUME_UOM_CODE</A><DD>Unit of measure for the volume.
+<DT><A NAME="VOLUME_BASE">VOLUME_BASE</A><DD>The volume in base units.
+<DT><A NAME="TRACKING_TAG1">TRACKING_TAG1</A><DD>Additional information about the item. This could be any tracking numbers, SKU codes, SPLC codes etc.
+<DT><A NAME="TRACKING_TAG2">TRACKING_TAG2</A><DD>Additional information about the item. This could be any tracking numbers, SKU codes, SPLC codes etc.
+<DT><A NAME="TRACKING_TAG3">TRACKING_TAG3</A><DD>Additional information about the item. This could be any tracking numbers, SKU codes, SPLC codes etc.
+<DT><A NAME="TRACKING_TAG4">TRACKING_TAG4</A><DD>Additional information about the item. This could be any tracking numbers, SKU codes, SPLC codes etc.
+<DT><A NAME="OR_LINE_GID">OR_LINE_GID</A><DD>A unique identifier to define the multiple order release lines per order release. The GID has the domain portion.
+<DT><A NAME="ORDER_RELEASE_GID">ORDER_RELEASE_GID</A><DD>A unique identifier created by the system for the order release. The GID contains the domain portion.
+<DT><A NAME="ORDER_BASE_GID">ORDER_BASE_GID</A><DD>The GID for the order base that is related to the shipment line.
+<DT><A NAME="PACKAGING_UNIT_GID">PACKAGING_UNIT_GID</A><DD>The GID for the packaging unit that is related to the shipment line.
+<DT><A NAME="PACKAGING_UNIT_COUNT">PACKAGING_UNIT_COUNT</A><DD>The packaging unit count for the packaged unit that is being shipped.
+<DT><A NAME="ITEM_PACKAGE_COUNT">ITEM_PACKAGE_COUNT</A><DD>The number of packages in this shipment ship unit line for one ship unit. Its shipment ship unit may represent more than one same ship units. E.g., for 20 ship units that contains 4 cases of 24 cans of cocoa, each shipment ship unit line row will have an item GID: cocoa, item count 4x24, item package specification: case-of-24-cans, item package count: 4. The ship unit count will be 20.
+<DT><A NAME="DECLARED_VALUE">DECLARED_VALUE</A><DD>The declared value of the packaged item quantity being shipped.
+<DT><A NAME="DECLARED_VALUE_BASE">DECLARED_VALUE_BASE</A><DD>The declared value in the base currency.
+<DT><A NAME="DECLARED_VALUE_CURRENCY_GID">DECLARED_VALUE_CURRENCY_GID</A><DD>The currency identifier for the declared value.
+<DT><A NAME="PACKAGED_ITEM_GID">PACKAGED_ITEM_GID</A><DD>The GID for the packaged item.
+<DT><A NAME="HAZMAT_ITEM_GID">HAZMAT_ITEM_GID</A><DD>The GID for the hazmat item.
+<DT><A NAME="RECEIVED_WEIGHT">RECEIVED_WEIGHT</A><DD>The received weight of the shipment line. It can be entered as a stop debrief. Used for reporting purposes.
+<DT><A NAME="RECEIVED_WEIGHT_UOM">RECEIVED_WEIGHT_UOM</A><DD>The received weight unit of measure.
+<DT><A NAME="RECEIVED_WEIGHT_BASE">RECEIVED_WEIGHT_BASE</A><DD>The received weight in the base unit of measure.
+<DT><A NAME="RECEIVED_VOLUME">RECEIVED_VOLUME</A><DD>The received volume of the shipment line. It can be entered as a stop debrief. Used for reporting purposes.
+<DT><A NAME="RECEIVED_VOLUME_UOM">RECEIVED_VOLUME_UOM</A><DD>The received volume unit of measure.
+<DT><A NAME="RECEIVED_VOLUME_BASE">RECEIVED_VOLUME_BASE</A><DD>The received volume in the base unit of measure.
+<DT><A NAME="RECEIVED_ITEM_PACKAGE_COUNT">RECEIVED_ITEM_PACKAGE_COUNT</A><DD>The received item package count. It can be entered as a stop debrief.
+<DT><A NAME="SHIP_UNIT_GID">SHIP_UNIT_GID</A><DD>The GID for the ship unit that contains this shipping line.
+<DT><A NAME="SHIP_UNIT_LINE_NO">SHIP_UNIT_LINE_NO</A><DD>The ship unit line number defined for this shipping line.
+<DT><A NAME="WEIGHT_PER">WEIGHT_PER</A><DD>The weight per shipping line count to handle shipping a multiple count.
+<DT><A NAME="WEIGHT_PER_UOM_CODE">WEIGHT_PER_UOM_CODE</A><DD>The weight per unit of measure.
+<DT><A NAME="WEIGHT_PER_BASE">WEIGHT_PER_BASE</A><DD>The weight per in the base unit of measure.
+<DT><A NAME="VOLUME_PER">VOLUME_PER</A><DD>The weight per shipping line count to handle shipping a multiple count.
+<DT><A NAME="VOLUME_PER_UOM_CODE">VOLUME_PER_UOM_CODE</A><DD>The weight per unit of measure.
+<DT><A NAME="VOLUME_PER_BASE">VOLUME_PER_BASE</A><DD>The weight per in the base unit of measure.
+<DT><A NAME="COUNT_PER_SHIP_UNIT">COUNT_PER_SHIP_UNIT</A><DD>The count per ship unit.
+<DT><A NAME="RECEIVED_PACKAGING_UNIT_COUNT">RECEIVED_PACKAGING_UNIT_COUNT</A><DD>The received packaging unit count of the shipment line. It can be entered as stop debrief. Used for reporting purposes.
+<DT><A NAME="RECEIVED_COUNT_PER_SHIP_UNIT">RECEIVED_COUNT_PER_SHIP_UNIT</A><DD>The received count per ship unit. It can be entered as stop debrief. Used for reporting purposes.
+<DT><A NAME="T_ORDER_RELEASE_GID">T_ORDER_RELEASE_GID</A><DD>Used as a non-foreign key reference to the order release.
+<DT><A NAME="T_OR_LINE_GID">T_OR_LINE_GID</A><DD>Used as a non-foreign key reference to the order release line.
+<DT><A NAME="T_SHIP_UNIT_GID">T_SHIP_UNIT_GID</A><DD>Used as a non-foreign key reference to the order release ship unit line.
+<DT><A NAME="T_SHIP_UNIT_LINE_NO">T_SHIP_UNIT_LINE_NO</A><DD>Used as a non-foreign key reference to the order release ship unit line.
+<DT><A NAME="USER_DEFINED_COMMODITY_GID">USER_DEFINED_COMMODITY_GID</A><DD>The user defined commodity identifier associated with the item that is being shipped.
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="INSERT_USER">INSERT_USER</A><DD>The user ID of the data insert user.
+<DT><A NAME="INSERT_DATE">INSERT_DATE</A><DD>Date and time of data insert.
+<DT><A NAME="UPDATE_USER">UPDATE_USER</A><DD>The user ID of the data update user.
+<DT><A NAME="UPDATE_DATE">UPDATE_DATE</A><DD>Date and time of the most recent data update.
+<DT><A NAME="USER_DEFINED1_ICON_GID">USER_DEFINED1_ICON_GID</A><DD>Stores a user-defined icon that will appear within the user interface to help visually identify attributes for the ship unit line.
+<DT><A NAME="USER_DEFINED2_ICON_GID">USER_DEFINED2_ICON_GID</A><DD>Stores a user-defined icon that will appear within the user interface to help visually identify attributes for the ship unit line.
+<DT><A NAME="USER_DEFINED3_ICON_GID">USER_DEFINED3_ICON_GID</A><DD>Stores a user-defined icon that will appear within the user interface to help visually identify attributes for the ship unit line.
+<DT><A NAME="MARINE_POLLUTANT_INDICATOR">MARINE_POLLUTANT_INDICATOR</A><DD>A Y/N indicator if the shipment line item is a marine pollutant.
+<DT><A NAME="HOT_INDICATOR">HOT_INDICATOR</A><DD>A Y/N indicator if the shipment line item is hot.
+<DT><A NAME="LOAD_CONFIG_SETUP_GID">LOAD_CONFIG_SETUP_GID</A><DD>A load configuration set up identifier to be used by the load configuration engine as the input rules during ship unit building during repack.
+</DL>
+</BODY>
+</HTML>

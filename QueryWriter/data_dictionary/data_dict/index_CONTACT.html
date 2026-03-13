@@ -1,0 +1,255 @@
+<HTML>
+<HEAD>
+<TITLE>Data Dictionary</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Data Dictionary</H1>
+<TABLE BORDER="0">
+<TR><TD COLSPAN="5"><A NAME="CONTACT"><STRONG><FONT SIZE="+1">CONTACT</FONT></STRONG></A>&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A></TD>
+<TR><TD ALIGN="center"><STRONG>*</STRONG></TD><TD NOWRAP>CONTACT_GID&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#CONTACT_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>CONTACT_XID&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#CONTACT_XID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(50)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>FIRST_NAME&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#FIRST_NAME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>LAST_NAME&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#LAST_NAME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>JOB_TITLE&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#JOB_TITLE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(100)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>EMAIL_ADDRESS&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#EMAIL_ADDRESS" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(2000)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>PHONE1&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#PHONE1" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(80)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>PHONE2&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#PHONE2" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(80)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>FAX&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#FAX" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(80)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>LANGUAGE_SPOKEN&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#LANGUAGE_SPOKEN" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(30)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>IS_PRIMARY_CONTACT&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#IS_PRIMARY_CONTACT" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>CHAR(1)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP>Y/N</TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>TELEX&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#TELEX" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(30)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>EXTERNAL_SYSTEM_GID&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#EXTERNAL_SYSTEM_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_EXTERNAL_SYSTEM.html">EXTERNAL_SYSTEM</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>NOTES&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#NOTES" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(2000)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>GL_USER_GID&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#GL_USER_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_GL_USER.html">GL_USER</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>RECIPIENT_DOMAIN_NAME&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#RECIPIENT_DOMAIN_NAME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(50)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ROUTE_THROUGH_LOCATION&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ROUTE_THROUGH_LOCATION" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>CHAR(1)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP>Y/N</TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>CONTACT_TYPE&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#CONTACT_TYPE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(30)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP>PERSON/GROUP</TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>IS_BROADCAST&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#IS_BROADCAST" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(1)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP>Y/N</TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>GROUP_SAVED_QUERY_GID&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#GROUP_SAVED_QUERY_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>LOCATION_GID&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#LOCATION_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_LOCATION.html">LOCATION</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>IS_EMAIL_VIRUS_PROTECTED&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#IS_EMAIL_VIRUS_PROTECTED" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(1)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP>Y/N</TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>CONSOLIDATION_PROFILE_GID&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#CONSOLIDATION_PROFILE_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_CONSOLIDATION_PROFILE.html">CONSOLIDATION_PROFILE</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>CONSOLIDATED_NOTIFY_ONLY&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#CONSOLIDATED_NOTIFY_ONLY" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(1)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP>Y/N</TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>IS_NOTIFICATION_ON&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#IS_NOTIFICATION_ON" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(1)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP>Y/N</TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>TIME_ZONE_GID&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#TIME_ZONE_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_TIME_ZONE.html">TIME_ZONE</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>FROM_ADDR_CONTACT_GID&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#FROM_ADDR_CONTACT_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_CONTACT.html">CONTACT</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>IS_FROM_ADDRESS&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#IS_FROM_ADDRESS" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(1)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP>Y/N</TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>MIDDLE_NAME&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#MIDDLE_NAME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(60)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>CELL_PHONE&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#CELL_PHONE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(80)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SEND_AS_MESSAGE&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#SEND_AS_MESSAGE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(1)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP>Y/N</TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>MESSAGE_PROFILE_GID&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#MESSAGE_PROFILE_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_MESSAGE_PROFILE.html">MESSAGE_PROFILE</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DOMAIN_NAME&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#DOMAIN_NAME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(50)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>INSERT_USER&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#INSERT_USER" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(128)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>INSERT_DATE&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#INSERT_DATE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>UPDATE_USER&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#UPDATE_USER" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(128)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>UPDATE_DATE&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#UPDATE_DATE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ALTERNATE_NAME&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ALTERNATE_NAME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(360)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>COMPANY_NAME&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#COMPANY_NAME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(360)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DESCRIPTION&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#DESCRIPTION" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(4000)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>IPP_PRINTER_GID&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#IPP_PRINTER_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ECM_USER&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ECM_USER" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(200)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE1&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE1" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE2&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE2" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE3&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE3" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE4&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE4" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE5&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE5" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE6&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE6" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE7&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE7" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE8&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE8" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE9&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE9" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE10&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE10" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE11&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE11" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE12&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE12" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE13&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE13" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE14&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE14" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE15&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE15" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE16&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE16" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE17&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE17" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE18&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE18" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE19&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE19" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE20&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE20" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(150)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_NUMBER1&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_NUMBER1" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_NUMBER2&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_NUMBER2" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_NUMBER3&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_NUMBER3" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_NUMBER4&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_NUMBER4" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_NUMBER5&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_NUMBER5" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_NUMBER6&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_NUMBER6" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_NUMBER7&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_NUMBER7" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_NUMBER8&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_NUMBER8" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_NUMBER9&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_NUMBER9" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_NUMBER10&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_NUMBER10" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_DATE1&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_DATE1" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_DATE2&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_DATE2" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_DATE3&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_DATE3" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_DATE4&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_DATE4" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_DATE5&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_DATE5" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_DATE6&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_DATE6" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_DATE7&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_DATE7" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_DATE8&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_DATE8" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_DATE9&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_DATE9" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_DATE10&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_DATE10" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>NAME_ADDRESS_UPDATE_DATE&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#NAME_ADDRESS_UPDATE_DATE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>INDICATOR&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#INDICATOR" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(1)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>USER_DEFINED1_ICON_GID&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#USER_DEFINED1_ICON_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_ICON.html">ICON</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>USER_DEFINED2_ICON_GID&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#USER_DEFINED2_ICON_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_ICON.html">ICON</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>USER_DEFINED3_ICON_GID&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#USER_DEFINED3_ICON_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_ICON.html">ICON</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>USER_DEFINED4_ICON_GID&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#USER_DEFINED4_ICON_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_ICON.html">ICON</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>USER_DEFINED5_ICON_GID&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#USER_DEFINED5_ICON_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_ICON.html">ICON</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_DATE11&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_DATE11" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_DATE12&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_DATE12" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_DATE13&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_DATE13" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_DATE14&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_DATE14" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_DATE15&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_DATE15" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_DATE16&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_DATE16" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_DATE17&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_DATE17" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_DATE18&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_DATE18" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_DATE19&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_DATE19" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_DATE20&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_DATE20" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_NUMBER11&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_NUMBER11" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_NUMBER12&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_NUMBER12" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_NUMBER13&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_NUMBER13" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_NUMBER14&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_NUMBER14" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_NUMBER15&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_NUMBER15" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_NUMBER16&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_NUMBER16" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_NUMBER17&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_NUMBER17" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_NUMBER18&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_NUMBER18" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_NUMBER19&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_NUMBER19" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ATTRIBUTE_NUMBER20&nbsp;&nbsp;<A HREF="index-defs_CONTACT.html#ATTRIBUTE_NUMBER20" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD COLSPAN="5">&nbsp;</TD>
+<TR><TD COLSPAN="5">Tables that FK into this one:</TD>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_BN_NAMED_RANGE_INV_PARTY.html">BN_NAMED_RANGE_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CHARTER_VOYAGE_INVOLVED_PARTY.html">CHARTER_VOYAGE_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CLAIM.html">CLAIM</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CLAIM_COST.html">CLAIM_COST</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CLAIM_INVOLVED_PARTY.html">CLAIM_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CLAIM_LINE_ITEM_COST.html">CLAIM_LINE_ITEM_COST</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CONSOL_INVOLVED_PARTY.html">CONSOL_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CONTACT.html">CONTACT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CONTACT_COM_METHOD.html">CONTACT_COM_METHOD</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CONTACT_CORPORATION.html">CONTACT_CORPORATION</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CONTACT_GROUP.html">CONTACT_GROUP</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CONTACT_POINT.html">CONTACT_POINT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CONTACT_PREFERENCE.html">CONTACT_PREFERENCE</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CONTACT_PROFILE_DETAIL.html">CONTACT_PROFILE_DETAIL</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CONTACT_STATUS.html">CONTACT_STATUS</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CORPORATION_INVOLVED_PARTY.html">CORPORATION_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_CUSTOMER_ACCOUNT_NUMBER.html">CUSTOMER_ACCOUNT_NUMBER</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_DEVICE.html">DEVICE</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_DIAG_PERFORMANCE_SCHEDULE.html">DIAG_PERFORMANCE_SCHEDULE</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_DM_TRANSACTION_INVOLVED_PARTY.html">DM_TRANSACTION_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_DOCUMENT_SET.html">DOCUMENT_SET</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_DOMAIN_SETTING.html">DOMAIN_SETTING</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_DRIVER.html">DRIVER</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_DRIVER_INV_PARTY.html">DRIVER_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_BOND_INV_PARTY.html">GTM_BOND_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_CAMPAIGN_INVOLVED_PARTY.html">GTM_CAMPAIGN_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_CAMPAIGN_REQD_REVIEWER.html">GTM_CAMPAIGN_REQD_REVIEWER</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_CAMPAIGN_REQD_SUBSCRIBER.html">GTM_CAMPAIGN_REQD_SUBSCRIBER</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_CA_LINE_INV_PARTY.html">GTM_CA_LINE_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_CA_LINE_REQDD_REVIEW.html">GTM_CA_LINE_REQDD_REVIEW</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_CA_LINE_REQD_REVIEWER.html">GTM_CA_LINE_REQD_REVIEWER</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_CA_LINE_REQD_SUBSCRIBER.html">GTM_CA_LINE_REQD_SUBSCRIBER</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_CONTACT_COMMENT.html">GTM_CONTACT_COMMENT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_CONTACT_ST_SCREEN.html">GTM_CONTACT_ST_SCREEN</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_CRULE_DOCUMENT_REVIEWER.html">GTM_CRULE_DOCUMENT_REVIEWER</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_CRULE_DOCUMENT_SUBSCRIBER.html">GTM_CRULE_DOCUMENT_SUBSCRIBER</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_ITEM_COUNTRY_OF_ORIGIN.html">GTM_ITEM_COUNTRY_OF_ORIGIN</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_LICENSE_INVOLVED_PARTY.html">GTM_LICENSE_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_PARTY_CODE.html">GTM_PARTY_CODE</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_PARTY_LAST_SCREENING.html">GTM_PARTY_LAST_SCREENING</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_PARTY_LIST_GROUP_D.html">GTM_PARTY_LIST_GROUP_D</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_PARTY_REFNUM.html">GTM_PARTY_REFNUM</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_PARTY_REMARK.html">GTM_PARTY_REMARK</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_PARTY_SCREENING.html">GTM_PARTY_SCREENING</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_REG_INVOLVED_PARTY.html">GTM_REG_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_STRUCTURE.html">GTM_STRUCTURE</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_STRUCTURE_COMPONENT.html">GTM_STRUCTURE_COMPONENT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_STRUCTURE_INVOLVED_PARTY.html">GTM_STRUCTURE_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_TIP_AUTH_INV_PARTY.html">GTM_TIP_AUTH_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_TIP_INVENTORY.html">GTM_TIP_INVENTORY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_TIP_INVOLVED_PARTIES.html">GTM_TIP_INVOLVED_PARTIES</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_TIP_INV_MOVEMENT.html">GTM_TIP_INV_MOVEMENT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_TRANSACTION_INVOLVED_PARTY.html">GTM_TRANSACTION_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_TRANS_LINE_INV_PARTY.html">GTM_TRANS_LINE_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_TRANS_REQDD_REVIEW.html">GTM_TRANS_REQDD_REVIEW</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_TRANS_REQD_REVIEWER.html">GTM_TRANS_REQD_REVIEWER</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_TRANS_REQD_SUBSCRIBE.html">GTM_TRANS_REQD_SUBSCRIBE</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_TR_PARTY_SCREEN.html">GTM_TR_PARTY_SCREEN</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_IE_SS_MATCH_OBJ_INV_PARTY.html">IE_SS_MATCH_OBJ_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_INVOICE_INVOLVED_PARTY.html">INVOICE_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_INVOICE_TR_EVENT_CONTACT.html">INVOICE_TR_EVENT_CONTACT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_INVOLVED_PARTY_QUAL.html">INVOLVED_PARTY_QUAL</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_ITEM_ORIGIN.html">ITEM_ORIGIN</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_ITEM_QF_REQDD_REVIEW.html">ITEM_QF_REQDD_REVIEW</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_ITEM_QF_REQD_REVIEWER.html">ITEM_QF_REQD_REVIEWER</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_ITEM_QF_REQD_SUBSCRIBER.html">ITEM_QF_REQD_SUBSCRIBER</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_ITEM_REQDOC_DOC_REVIEW.html">ITEM_REQDOC_DOC_REVIEW</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_ITEM_REQDOC_REVIEWER.html">ITEM_REQDOC_REVIEWER</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_ITEM_REQDOC_SUBSCRIBER.html">ITEM_REQDOC_SUBSCRIBER</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_ITEM_VALUE_SET.html">ITEM_VALUE_SET</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_I_MESSAGE.html">I_MESSAGE</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_I_TRANSMISSION.html">I_TRANSMISSION</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_JOB_INVOLVED_PARTY.html">JOB_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_JOB_TR_EVENT_CONTACT.html">JOB_TR_EVENT_CONTACT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_LEG_INVOLVED_PARTY.html">LEG_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_MAIL_PGROUP_PROF_CONT.html">MAIL_PGROUP_PROF_CONT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_MAIL_PPROFILE_CONTACT.html">MAIL_PPROFILE_CONTACT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_NFRC_RULE_INV_PARTY.html">NFRC_RULE_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_NFRC_RULE_JOB_INV_PARTY.html">NFRC_RULE_JOB_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_NOTIFY_REQUEST.html">NOTIFY_REQUEST</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_NOTIFY_SUBJECT_CONTACT.html">NOTIFY_SUBJECT_CONTACT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_OBJECT_DOCUMENT_SET_SUBSC.html">OBJECT_DOCUMENT_SET_SUBSC</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_OB_INVOLVED_PARTY.html">OB_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_OB_LINE_INVOLVED_PARTY.html">OB_LINE_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_OB_SU_CONTENT_INV_PARTY.html">OB_SU_CONTENT_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_OB_SU_INVOLVED_PARTY.html">OB_SU_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_OB_TR_EVENT_CONTACT.html">OB_TR_EVENT_CONTACT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_ORDER_MOVEMENT_INV_PARTY.html">ORDER_MOVEMENT_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_ORDER_RELEASE_INV_PARTY.html">ORDER_RELEASE_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_ORDER_RELEASE_LINE_INV_PARTY.html">ORDER_RELEASE_LINE_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_ORDER_RELEASE_TR_EVENT_CONTACT.html">ORDER_RELEASE_TR_EVENT_CONTACT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_PARTNER_ITEM.html">PARTNER_ITEM</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_PARTY_SITE.html">PARTY_SITE</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_PERFM_THRESH_NOTIFY_CONTACT.html">PERFM_THRESH_NOTIFY_CONTACT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_QUOTE_INVOLVED_PARTY.html">QUOTE_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_QUOTE_TR_EVENT_CONTACT.html">QUOTE_TR_EVENT_CONTACT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_Q_INTEGRATION_OUT.html">Q_INTEGRATION_OUT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_RATE_LOAD_DEFINITION_INV_PARTY.html">RATE_LOAD_DEFINITION_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_RATE_OFFERING_INV_PARTY.html">RATE_OFFERING_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_REPETITION_SCHEDULE_INV_PARTY.html">REPETITION_SCHEDULE_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_ROUTE_INSTANCE_INV_PARTY.html">ROUTE_INSTANCE_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_ROUTE_INSTANCE_LEG_INV_PARTY.html">ROUTE_INSTANCE_LEG_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_ROUTE_TEMPLATE_INV_PARTY.html">ROUTE_TEMPLATE_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_ROUTE_TEMPLATE_LEG_INV_PARTY.html">ROUTE_TEMPLATE_LEG_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_SC_INVOLVED_PARTY.html">SC_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_SERVPROV.html">SERVPROV</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_SHIPMENT.html">SHIPMENT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_SHIPMENT_INVOLVED_PARTY.html">SHIPMENT_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_SHIPMENT_REQDOC_DOC_REVIEW.html">SHIPMENT_REQDOC_DOC_REVIEW</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_SHIPMENT_REQDOC_REVIEWER.html">SHIPMENT_REQDOC_REVIEWER</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_SHIPMENT_REQDOC_SUBSCRIBER.html">SHIPMENT_REQDOC_SUBSCRIBER</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_SHIPMENT_STOP_INV_PARTY.html">SHIPMENT_STOP_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_SHIPMENT_STOP_SU_INV_PARTY.html">SHIPMENT_STOP_SU_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_SHIPMENT_TR_EVENT_CONTACT.html">SHIPMENT_TR_EVENT_CONTACT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_SHIPPING_AGENT_CONTACT.html">SHIPPING_AGENT_CONTACT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_SHIP_GROUP_INVOLVED_PARTY.html">SHIP_GROUP_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_SHIP_GROUP_RULE_INV_PARTY.html">SHIP_GROUP_RULE_INV_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_SHIP_GROUP_TR_EVENT_CONTACT.html">SHIP_GROUP_TR_EVENT_CONTACT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_SKU_INVOLVED_PARTY.html">SKU_INVOLVED_PARTY</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_TRANSACTIONAL_EVENT_CONTACT.html">TRANSACTIONAL_EVENT_CONTACT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_TRANSPORT_NETWORK_INV_PARTY.html">TRANSPORT_NETWORK_INV_PARTY</A></TD></TR>
+<TR><TD COLSPAN="5">&nbsp;</TD>
+<TR><TD COLSPAN="5">Indices:</TD>
+<TR><TD>&nbsp;<TD COLSPAN="4">IX__CON_LOCATION_GID (LOCATION_GID)</TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4">IX_C_GROUP_SAVED_QUERY_GID (GROUP_SAVED_QUERY_GID)</TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4">IX_CCC_EXTERNAL_SYSTEM_GID (EXTERNAL_SYSTEM_GID)</TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4">IX_CNCT_CONSOLIDATED_PROFILE (CONSOLIDATION_PROFILE_GID)</TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4">IX_CNCT_DEFAULT_MESSAGE_PROFI (MESSAGE_PROFILE_GID)</TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4">IX_CNCT_FROM_ADDR_CONTACT_GID (FROM_ADDR_CONTACT_GID)</TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4">IX_CNCT_GL_USER (GL_USER_GID)</TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4">IX_CNCT_TIME_ZONE_GID (TIME_ZONE_GID)</TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4">IX_CONTACT_LOCATION_CONTACT (LOCATION_GIDCONTACT_GID)</TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4">IX_CONTACT_XID (CONTACT_XID)</TD></TR>
+</TABLE></BODY>
+</HTML>

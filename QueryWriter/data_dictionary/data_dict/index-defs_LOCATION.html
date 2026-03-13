@@ -1,0 +1,169 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - LOCATION</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - LOCATION</H1>
+A Location is a place where transportation related activities occur, such as loading and unloading freight. In addition, a location may represent a corporation, and/or a service provider.<P>
+<DL>
+<DT><A NAME="LOCATION_GID">LOCATION_GID</A><DD>The GID for the location.
+<DT><A NAME="LOCATION_XID">LOCATION_XID</A><DD>The XID for the location.
+<DT><A NAME="LOCATION_NAME">LOCATION_NAME</A><DD>The name of the location.
+<DT><A NAME="CITY">CITY</A><DD>The name of the city for the location.
+<DT><A NAME="PROVINCE">PROVINCE</A><DD>The province (or U.S. state) for the location.
+<DT><A NAME="PROVINCE_CODE">PROVINCE_CODE</A><DD>The abbreviation for the province (or U.S. state) for the location.
+<DT><A NAME="POSTAL_CODE">POSTAL_CODE</A><DD>The postal code for the location.
+<DT><A NAME="COUNTRY_CODE3_GID">COUNTRY_CODE3_GID</A><DD>A GID to define the three digit country code.
+<DT><A NAME="ZONE1">ZONE1</A><DD>The zone where the location fits in.
+<DT><A NAME="ZONE2">ZONE2</A><DD>The zone where the location fits in.
+<DT><A NAME="ZONE3">ZONE3</A><DD>The zone where the location fits in.
+<DT><A NAME="ZONE4">ZONE4</A><DD>The zone where the location fits in.
+<DT><A NAME="TIME_ZONE_GID">TIME_ZONE_GID</A><DD>The GID for the time zone of the location. Examples of time zones include America/Curacao and Europe/Monaco.
+<DT><A NAME="LAT">LAT</A><DD>The latitude for the location.
+<DT><A NAME="LON">LON</A><DD>The longitude of the location.
+<DT><A NAME="SOURCING_GROUP_NAME">SOURCING_GROUP_NAME</A><DD>Another way of grouping the locations.
+<DT><A NAME="DELIVERY_GROUP_NAME">DELIVERY_GROUP_NAME</A><DD>Another way of grouping the locations.
+<DT><A NAME="REGION_GID">REGION_GID</A><DD>The GID for the region.
+<DT><A NAME="SERVPROV_PROFILE_GID">SERVPROV_PROFILE_GID</A><DD>The GID for the service provider for the location.
+<DT><A NAME="LOCATION_GROUP_GID">LOCATION_GROUP_GID</A><DD>The GID for the location group for the location.
+<DT><A NAME="IS_TEMPORARY">IS_TEMPORARY</A><DD>A flag to identify if the location is created temporarily for a certain shipment or order. This location will not be used for other shipments or processes.
+<DT><A NAME="IS_MAKE_APPT_BEFORE_PLAN">IS_MAKE_APPT_BEFORE_PLAN</A><DD>A true or false flag to identify if an appointment is required at the location for (example) for pickup, delivery etc.
+<DT><A NAME="IS_SHIPPER_KNOWN">IS_SHIPPER_KNOWN</A><DD>The Known Shipper check box indicates if a shipper is known or unknown. Shippers are considered unknown if they have not filed the appropriate paperwork and gained permission to ship goods on passenger flights. Goods transported by these shippers must be placed on cargo flights. Select Known Shipper if orders coming from this location can be qualified as known, and therefore transported on passenger flights.
+<DT><A NAME="IS_ADDRESS_VALID">IS_ADDRESS_VALID</A><DD>Indicates if the address is considered valid (by checking against the POSTAL_CODE_VALIDATE table).
+<DT><A NAME="RATE_CLASSIFICATION_GID">RATE_CLASSIFICATION_GID</A><DD>The GID for the rate classification. Examples include: COMMERCIAL and RESIDENTIAL.
+<DT><A NAME="EQUIPMENT_GROUP_PROFILE_GID">EQUIPMENT_GROUP_PROFILE_GID</A><DD>The GID for the equipment group profile. An Equipment Group Profile is used to categorize Equipment groups by some common attribute or grouping scheme. For example, you can create a Group Profile called Dry Vans that include the 28 FT Dry Van and 24 FT Dry Van (and others if you like) Equipment Groups.
+An Equipment Group Profile consists of an ID and a Profile Name and a collection of specific Equipment Groups that you associate with the profile. Oracle Transportation Management can use the Profile in planning to limit the Equipment Groups that can be used for shipment planning. When Oracle Transportation Management bundles orders and builds shipments, it checks that there is an intersection between the equipment group values identified on the order bases.
+Example: Equipment Group Rule
+<DT><A NAME="SLOT_TIME_INTERVAL">SLOT_TIME_INTERVAL</A><DD>The smallest appointment slot interval for the location.
+<DT><A NAME="SLOT_TIME_INTERVAL_UOM_CODE">SLOT_TIME_INTERVAL_UOM_CODE</A><DD>Unit of measure for the location appointment slot time interval.
+<DT><A NAME="SLOT_TIME_INTERVAL_BASE">SLOT_TIME_INTERVAL_BASE</A><DD>The location appointment slot time interval in the base unit of measure.
+<DT><A NAME="IS_LTL_SPLITABLE">IS_LTL_SPLITABLE</A><DD>The LTL Splittable check box indicates whether orders from or to this location are permitted to apply the LTL splitting logic. If the check box is not selected, the LTL splitting is disallowed for orders associated with this location.
+<DT><A NAME="NUM_OF_ROWS_IN_YARD">NUM_OF_ROWS_IN_YARD</A><DD>The total number of rows in the yard of the location.
+<DT><A NAME="NUM_OF_SLOTS_PER_ROW_IN_YARD">NUM_OF_SLOTS_PER_ROW_IN_YARD</A><DD>The number of slots per row in the yard of the location.
+<DT><A NAME="USE_APPOINTMENT_PRIORITY">USE_APPOINTMENT_PRIORITY</A><DD>Whether or not to consider appointment priority.
+<DT><A NAME="SCHEDULE_LOW_PRIORITY_APPOINT">SCHEDULE_LOW_PRIORITY_APPOINT</A><DD>Whether or not to schedule appointment for low priority appointment that has been bumped off.
+<DT><A NAME="ENFORCE_TIME_WINDOW_APPOINT">ENFORCE_TIME_WINDOW_APPOINT</A><DD>Whether or not to enforce the pick up or delivery time window during appointment schedule process."USE_APPOINTMENT_PRIORITY" takes precedence of "ENFORCE_TIME_WINDOW_APPOINT".
+<DT><A NAME="SCHEDULE_INFEASIBLE_APPOINT">SCHEDULE_INFEASIBLE_APPOINT</A><DD>Whether or not to schedule appointment if the appointment time available is out of pick up or delivery time window.
+<DT><A NAME="COUNTY_QUALIFIER">COUNTY_QUALIFIER</A><DD>County Qualifier is used when calling an external distance engine and using an address type of city instead of postal code. Often, there are two cities or towns with the same name in one state. For example, in Pennsylvania there is more than one town with the name "Newtown". If you do not combine the town with a postal code or a county, you may not get the result you want.
+You can manually add values; however, you probably want to import them from the external distance engine that you are using. The county qualifier needs to correspond with the distance engine that you are using.
+<DT><A NAME="BB_MAX_CASES_PER_BATCH">BB_MAX_CASES_PER_BATCH</A><DD>Maximum number of cases allowed in each batch.  If blank, the system will assume that there is no limit.  If the number of cases in the order exceeds this maximum, then the batch balancer's splitting logic will distribute the cases into multiple batches uniformly while honoring certain rules.
+<DT><A NAME="BB_IS_NEW_STORE">BB_IS_NEW_STORE</A><DD>Indicates if this location should be treated as a new store by the Batch Balancer logic.  New stores can only be assigned by Batch Balancer to a DOOR whose LOAD_NEW_STORE field is set to Y.
+<DT><A NAME="BB_ORDER_SPLIT_METHOD">BB_ORDER_SPLIT_METHOD</A><DD>Value of "CONVEYABLE" causes only conveyable cases to be counted toward max cases, value of "ALL" causes all cases (including non-con and repack) to count toward max cases.
+<DT><A NAME="EXCLUDE_FROM_ROUTE_EXECUTION">EXCLUDE_FROM_ROUTE_EXECUTION</A><DD>When = Y, this location is excluded from any Route Instance Legs.
+<DT><A NAME="APPOINT_DISPLAY">APPOINT_DISPLAY</A><DD>The duration of appointment display time period.
+<DT><A NAME="APPOINT_DISPLAY_BASE">APPOINT_DISPLAY_BASE</A><DD>Unit of measure for ACTIVITY_TIME column. Unit of measure for ACTIVITY_TIME column. The unit of measure of appoint_display column.
+<DT><A NAME="APPOINT_DISPLAY_UOM_CODE">APPOINT_DISPLAY_UOM_CODE</A><DD>The appointment duration in base units.
+<DT><A NAME="APPOINT_DISPLAY_START_TIME">APPOINT_DISPLAY_START_TIME</A><DD>The start time of appointment view display.
+<DT><A NAME="PICKUP_ROUTING_SEQUENCE_GID">PICKUP_ROUTING_SEQUENCE_GID</A><DD>Pickup Routing Sequence and Dropoff Routing Sequence control the routing sequence; how the system plans the sequence of shipment stops that are built from an order.
+<DT><A NAME="DROPOFF_ROUTING_SEQUENCE_GID">DROPOFF_ROUTING_SEQUENCE_GID</A><DD>Pickup Routing Sequence and Dropoff Routing Sequence control the routing sequence; how the system plans the sequence of shipment stops that are built from an order.
+<DT><A NAME="POSTAL_SPLC_GID">POSTAL_SPLC_GID</A><DD>The Postal Standard Point Location Code for this Location.
+<DT><A NAME="RAIL_SPLC_GID">RAIL_SPLC_GID</A><DD>The Rail Standard Point Location Code for this Location.
+<DT><A NAME="RAIL_STATION_CODE_GID">RAIL_STATION_CODE_GID</A><DD>The Rail Station Code for this Location.
+<DT><A NAME="ERPC_GID">ERPC_GID</A><DD>The Eastern Region Presidents Commission Code for this Location.
+<DT><A NAME="RAIL_JUNCTION_CODE_GID">RAIL_JUNCTION_CODE_GID</A><DD>The Rail Junction Code for this Location.
+<DT><A NAME="SERVING_SERVPROV_PROFILE_GID">SERVING_SERVPROV_PROFILE_GID</A><DD>The Serving Service Provider Profile for this Location.
+<DT><A NAME="YARD_ROW_LABELS">YARD_ROW_LABELS</A><DD>Comma separated list of labels for rows in a yard.
+<DT><A NAME="YARD_SLOT_LABELS">YARD_SLOT_LABELS</A><DD>Comma separated list of labels for slots in a yard.
+<DT><A NAME="IS_TEMPLATE">IS_TEMPLATE</A><DD>Identifies if the location record is a template or represents a physical location.
+<DT><A NAME="DESCRIPTION">DESCRIPTION</A><DD>Free text to capture different location types or classifications like customer, vendor site, or stores etc.
+<DT><A NAME="STANDING_APPT_CUTOFF_WINDOW">STANDING_APPT_CUTOFF_WINDOW</A><DD>The cutoff window by which unbooked standing appointments to be released.
+<DT><A NAME="ALLOW_DRIVER_REST">ALLOW_DRIVER_REST</A><DD>Indicates if a driver is allowed to take a rest period at this location if he runs out of available HOS.
+<DT><A NAME="APPT_OBJECT_TYPE">APPT_OBJECT_TYPE</A><DD>Indicates the types of appointment objects this location handles.  Shipments, Shipment Groups or both Shipments and Shipment Groups.
+<DT><A NAME="APPT_SEARCH_DAYS">APPT_SEARCH_DAYS</A><DD>Use the Appointment Search Days field to override the value of the glog.appointment.searchDays property for this location. Set this field to control the number of days to look forward for the first feasible appointment.
+<DT><A NAME="APPT_SHOW_NUMBER_OF_OPTIONS">APPT_SHOW_NUMBER_OF_OPTIONS</A><DD>Use the Appointment Show Number Of Options field to override the value of the glog.appointment.scheduleAppointmentShowOptions.numberOfAppointments property for this location. Set this field to control how many appointments are displayed when running the Schedule Appointment - Show Options action on the Appointment Management page.
+<DT><A NAME="APPOINTMENT_ACTIVITY_TYPE">APPOINTMENT_ACTIVITY_TYPE</A><DD>Appointment activity type refers to whether the appointment if for a drop trailer or live unload scenario.
+<DT><A NAME="IS_FIXED_ADDRESS">IS_FIXED_ADDRESS</A><DD>Y/N if address is only allowed to be edited by the UI.
+<DT><A NAME="PRIMARY_ADDRESS_LINE_SEQ">PRIMARY_ADDRESS_LINE_SEQ</A><DD>The Address Line Number or primary address line sequence number designates which line of the address text box contains the actual street address so when using the External Distance Engine, the correct street address is used. 
+For example, if you had this address in the text box, the line number would be 2.
+Care of Someone
+1234 Main St.
+
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="INSERT_USER">INSERT_USER</A><DD>The user ID of the data insert user.
+<DT><A NAME="INSERT_DATE">INSERT_DATE</A><DD>Date and time of data insert.
+<DT><A NAME="UPDATE_USER">UPDATE_USER</A><DD>The user ID of the data update user.
+<DT><A NAME="UPDATE_DATE">UPDATE_DATE</A><DD>Date and time of the most recent data update.
+<DT><A NAME="ATTRIBUTE1">ATTRIBUTE1</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE2">ATTRIBUTE2</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE3">ATTRIBUTE3</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE4">ATTRIBUTE4</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE5">ATTRIBUTE5</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE6">ATTRIBUTE6</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE7">ATTRIBUTE7</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE8">ATTRIBUTE8</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE9">ATTRIBUTE9</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE10">ATTRIBUTE10</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE11">ATTRIBUTE11</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE12">ATTRIBUTE12</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE13">ATTRIBUTE13</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE14">ATTRIBUTE14</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE15">ATTRIBUTE15</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE16">ATTRIBUTE16</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE17">ATTRIBUTE17</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE18">ATTRIBUTE18</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE19">ATTRIBUTE19</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE20">ATTRIBUTE20</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type VARCHAR2 (150)
+<DT><A NAME="ATTRIBUTE_NUMBER1">ATTRIBUTE_NUMBER1</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER2">ATTRIBUTE_NUMBER2</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER3">ATTRIBUTE_NUMBER3</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER4">ATTRIBUTE_NUMBER4</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER5">ATTRIBUTE_NUMBER5</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER6">ATTRIBUTE_NUMBER6</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER7">ATTRIBUTE_NUMBER7</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER8">ATTRIBUTE_NUMBER8</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER9">ATTRIBUTE_NUMBER9</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_NUMBER10">ATTRIBUTE_NUMBER10</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type NUMBER
+<DT><A NAME="ATTRIBUTE_DATE1">ATTRIBUTE_DATE1</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE2">ATTRIBUTE_DATE2</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE3">ATTRIBUTE_DATE3</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE4">ATTRIBUTE_DATE4</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE5">ATTRIBUTE_DATE5</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE6">ATTRIBUTE_DATE6</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE7">ATTRIBUTE_DATE7</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE8">ATTRIBUTE_DATE8</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE9">ATTRIBUTE_DATE9</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="ATTRIBUTE_DATE10">ATTRIBUTE_DATE10</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data Type Date
+<DT><A NAME="IS_ACTIVE">IS_ACTIVE</A><DD>Used to activate or deactivate location. When the value is 'N', it can restrain user from planning order to or from the inactive location; from tendering shipment with inactive location.
+<DT><A NAME="ADDRESS_UPDATE_DATE">ADDRESS_UPDATE_DATE</A><DD>Date on which the details -CITY,COUNTRY,PROVINCE,PROVINCE_CODE,POSTAL_CODE are modified.RPLS checks this date before it starts screening.
+<DT><A NAME="SRC_ARB_LEVEL_OF_SERVICE_GID">SRC_ARB_LEVEL_OF_SERVICE_GID</A><DD>Preferred source arbitrary level of service when selecting the source arbitrary for a location during bulkplan.
+<DT><A NAME="DEST_ARB_LEVEL_OF_SERVICE_GID">DEST_ARB_LEVEL_OF_SERVICE_GID</A><DD>Preferred destination arbitrary level of service when selecting the destination arbitrary for a location during bulkplan.
+<DT><A NAME="USE_SINGLE_SERVPROV_RULE">USE_SINGLE_SERVPROV_RULE</A><DD>This specifies the use of single service provider rule at a location. The options are: null - rule is not used, P - for pickups only, D - for deliveries only, B - for both pickups and deliveries.
+<DT><A NAME="SHUTTLE_LOT_EQ_GRP_PROFILE_GID">SHUTTLE_LOT_EQ_GRP_PROFILE_GID</A><DD>This specifies the equipment group profile for the shuttle or parking lot of a location. When a shipment uses one of the equipment groups in this equipment group profile, the location cannot be directly accessed for pickup/delivery and is accessed only through the shuttle lot. In this case, additional shuttle lot activity time is computed and added to the activity time at the location.
+<DT><A NAME="IS_WMS_FACILITY">IS_WMS_FACILITY</A><DD>Indicates if the location is a warehouse management system facility.
+<DT><A NAME="ERU_GROUPING">ERU_GROUPING</A><DD>To indicate orders going to this location will be grouped together for ERU grouping.
+<DT><A NAME="APPT_ENFORCE_ACT_TIME_SG">APPT_ENFORCE_ACT_TIME_SG</A><DD>Enforce Activity Time for shipment group appointments.
+<DT><A NAME="ADDRESS_VALIDATION_EDE">ADDRESS_VALIDATION_EDE</A><DD>Indicates which external distance engine is used to validate the location.
+<DT><A NAME="OVERALL_QUALITY">OVERALL_QUALITY</A><DD>Indicates the overall quality of the location.
+<DT><A NAME="HAS_MULTIPLE_MATCHES">HAS_MULTIPLE_MATCHES</A><DD>Indicates if we have multiple matches for the location after address validation.
+<DT><A NAME="APPT_CUTOFF_HOURS">APPT_CUTOFF_HOURS</A><DD>Service provider appointment cutoff in hours.
+<DT><A NAME="APPT_BEFORE_CUTOFF">APPT_BEFORE_CUTOFF</A><DD>Service provider appointment duration before cutoff.
+<DT><A NAME="APPT_BEFORE_CUTOFF_BASE">APPT_BEFORE_CUTOFF_BASE</A><DD>The service provider appointment duration before cutoff in the base unit of measure.
+<DT><A NAME="APPT_BEFORE_CUTOFF_UOM_CODE">APPT_BEFORE_CUTOFF_UOM_CODE</A><DD>Unit of meassure for the service provider appointment duration before cutoff.
+<DT><A NAME="APPT_AFTER_CUTOFF">APPT_AFTER_CUTOFF</A><DD>Service provider appointment duration after cutoff.
+<DT><A NAME="APPT_AFTER_CUTOFF_BASE">APPT_AFTER_CUTOFF_BASE</A><DD>The service provider appointment duration after cutoff in the base unit of measure.
+<DT><A NAME="APPT_AFTER_CUTOFF_UOM_CODE">APPT_AFTER_CUTOFF_UOM_CODE</A><DD>Unit of meassure for the service provider appointment duration after cutoff.
+<DT><A NAME="APPT_START_TIME_TOLERANCE_SECS">APPT_START_TIME_TOLERANCE_SECS</A><DD>Stores tolerance value for appointment start time in seconds.
+<DT><A NAME="ATTRIBUTE_DATE11">ATTRIBUTE_DATE11</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type as Date
+<DT><A NAME="ATTRIBUTE_DATE12">ATTRIBUTE_DATE12</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type as Date
+<DT><A NAME="ATTRIBUTE_DATE13">ATTRIBUTE_DATE13</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type as Date
+<DT><A NAME="ATTRIBUTE_DATE14">ATTRIBUTE_DATE14</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type as Date
+<DT><A NAME="ATTRIBUTE_DATE15">ATTRIBUTE_DATE15</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type as Date
+<DT><A NAME="ATTRIBUTE_DATE16">ATTRIBUTE_DATE16</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type as Date
+<DT><A NAME="ATTRIBUTE_DATE17">ATTRIBUTE_DATE17</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type as Date
+<DT><A NAME="ATTRIBUTE_DATE18">ATTRIBUTE_DATE18</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type as Date
+<DT><A NAME="ATTRIBUTE_DATE19">ATTRIBUTE_DATE19</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type as Date
+<DT><A NAME="ATTRIBUTE_DATE20">ATTRIBUTE_DATE20</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type as Date
+<DT><A NAME="ATTRIBUTE_NUMBER11">ATTRIBUTE_NUMBER11</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type as Number
+<DT><A NAME="ATTRIBUTE_NUMBER12">ATTRIBUTE_NUMBER12</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type as Number
+<DT><A NAME="ATTRIBUTE_NUMBER13">ATTRIBUTE_NUMBER13</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type as Number
+<DT><A NAME="ATTRIBUTE_NUMBER14">ATTRIBUTE_NUMBER14</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type as Number
+<DT><A NAME="ATTRIBUTE_NUMBER15">ATTRIBUTE_NUMBER15</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type as Number
+<DT><A NAME="ATTRIBUTE_NUMBER16">ATTRIBUTE_NUMBER16</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type as Number
+<DT><A NAME="ATTRIBUTE_NUMBER17">ATTRIBUTE_NUMBER17</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type as Number
+<DT><A NAME="ATTRIBUTE_NUMBER18">ATTRIBUTE_NUMBER18</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type as Number
+<DT><A NAME="ATTRIBUTE_NUMBER19">ATTRIBUTE_NUMBER19</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type as Number
+<DT><A NAME="ATTRIBUTE_NUMBER20">ATTRIBUTE_NUMBER20</A><DD>Attribute fields (flexfields) allow you to add additional information about an object. Data type as Number
+</DL>
+</BODY>
+</HTML>

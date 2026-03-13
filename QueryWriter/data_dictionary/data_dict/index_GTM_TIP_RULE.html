@@ -1,0 +1,42 @@
+<HTML>
+<HEAD>
+<TITLE>Data Dictionary</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Data Dictionary</H1>
+<TABLE BORDER="0">
+<TR><TD COLSPAN="5"><A NAME="GTM_TIP_RULE"><STRONG><FONT SIZE="+1">GTM_TIP_RULE</FONT></STRONG></A><TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DOMAIN_NAME</TD><TD NOWRAP>VARCHAR2(50)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>INSERT_USER</TD><TD NOWRAP>VARCHAR2(128)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>INSERT_DATE</TD><TD NOWRAP>DATE</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>UPDATE_USER</TD><TD NOWRAP>VARCHAR2(128)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>UPDATE_DATE</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center"><STRONG>*</STRONG></TD><TD NOWRAP>GTM_TIP_RULE_GID&nbsp;&nbsp;<A HREF="index-defs_GTM_TIP_RULE.html#GTM_TIP_RULE_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>GTM_TIP_RULE_XID&nbsp;&nbsp;<A HREF="index-defs_GTM_TIP_RULE.html#GTM_TIP_RULE_XID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(50)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>GTM_TRADE_INCENTIVE_PGM_GID&nbsp;&nbsp;<A HREF="index-defs_GTM_TIP_RULE.html#GTM_TRADE_INCENTIVE_PGM_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_GTM_TRADE_INCENTIVE_PROGRAM.html">GTM_TRADE_INCENTIVE_PROGRAM</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>GTM_TIP_RULE_NAME&nbsp;&nbsp;<A HREF="index-defs_GTM_TIP_RULE.html#GTM_TIP_RULE_NAME" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(256)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>DESCRIPTION&nbsp;&nbsp;<A HREF="index-defs_GTM_TIP_RULE.html#DESCRIPTION" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(4000)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>IS_ACTIVE&nbsp;&nbsp;<A HREF="index-defs_GTM_TIP_RULE.html#IS_ACTIVE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(1)</TD><TD NOWRAP>NOT&nbsp;NULL&nbsp;</TD><TD NOWRAP>Y/ N</TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>EFFECTIVE_DATE&nbsp;&nbsp;<A HREF="index-defs_GTM_TIP_RULE.html#EFFECTIVE_DATE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>EXPIRATION_DATE&nbsp;&nbsp;<A HREF="index-defs_GTM_TIP_RULE.html#EXPIRATION_DATE" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>DATE</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>PERIOD_OF_DISCHARGE_YEARS&nbsp;&nbsp;<A HREF="index-defs_GTM_TIP_RULE.html#PERIOD_OF_DISCHARGE_YEARS" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>PERIOD_OF_DISCHARGE_MONTHS&nbsp;&nbsp;<A HREF="index-defs_GTM_TIP_RULE.html#PERIOD_OF_DISCHARGE_MONTHS" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>ACCOUNTING_METHOD&nbsp;&nbsp;<A HREF="index-defs_GTM_TIP_RULE.html#ACCOUNTING_METHOD" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>VARCHAR2(2)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP>FI/LI</TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>GTM_CONSTRAINT_SET_GID&nbsp;&nbsp;<A HREF="index-defs_GTM_TIP_RULE.html#GTM_CONSTRAINT_SET_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_GTM_CONSTRAINT_SET.html">GTM_CONSTRAINT_SET</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>GTM_PROD_CLASS_TYPE_GID&nbsp;&nbsp;<A HREF="index-defs_GTM_TIP_RULE.html#GTM_PROD_CLASS_TYPE_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_GTM_PROD_CLASS_TYPE.html">GTM_PROD_CLASS_TYPE</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>GTM_TIP_SUB_TYPE_GID&nbsp;&nbsp;<A HREF="index-defs_GTM_TIP_RULE.html#GTM_TIP_SUB_TYPE_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_GTM_TIP_SUB_TYPE.html">GTM_TIP_SUB_TYPE</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>SAVED_QUERY_GID&nbsp;&nbsp;<A HREF="index-defs_GTM_TIP_RULE.html#SAVED_QUERY_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_SAVED_QUERY.html">SAVED_QUERY</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>PRIORITY&nbsp;&nbsp;<A HREF="index-defs_GTM_TIP_RULE.html#PRIORITY" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>PERIOD_OF_DISCHARGE_DAYS&nbsp;&nbsp;<A HREF="index-defs_GTM_TIP_RULE.html#PERIOD_OF_DISCHARGE_DAYS" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;</TD><TD NOWRAP>NUMBER()</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD ALIGN="center">&nbsp;</TD><TD NOWRAP>EXIT_SAVED_CONDITION_GID&nbsp;&nbsp;<A HREF="index-defs_GTM_TIP_RULE.html#EXIT_SAVED_CONDITION_GID" TARGET="DEFS"><IMG SRC="inline025.gif" BORDER="0"></A>&nbsp;&nbsp;&nbsp;<SMALL>(FK:&nbsp;<EM><A HREF="index_SAVED_CONDITION.html">SAVED_CONDITION</A></EM>)</SMALL></TD><TD NOWRAP>VARCHAR2(101)</TD><TD NOWRAP>&nbsp;</TD><TD NOWRAP></TD></TR>
+<TR><TD COLSPAN="5">&nbsp;</TD>
+<TR><TD COLSPAN="5">Tables that FK into this one:</TD>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_TIP_INV_MOVEMENT.html">GTM_TIP_INV_MOVEMENT</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_TIP_RATE.html">GTM_TIP_RATE</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_TIP_RULE_PSR.html">GTM_TIP_RULE_PSR</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_TIP_RULE_REFNUM.html">GTM_TIP_RULE_REFNUM</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_TIP_RULE_REMARK.html">GTM_TIP_RULE_REMARK</A></TD></TR>
+<TR><TD>&nbsp;<TD COLSPAN="4"><A HREF="index_GTM_TIP_RULE_TEXT.html">GTM_TIP_RULE_TEXT</A></TD></TR>
+<TR><TD COLSPAN="5">&nbsp;</TD>
+</TABLE></BODY>
+</HTML>

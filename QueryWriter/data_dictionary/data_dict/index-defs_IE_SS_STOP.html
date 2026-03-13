@@ -1,0 +1,40 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - IE_SS_STOP</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - IE_SS_STOP</H1>
+The IE series of tables is a method to store the EDI information from a Blob into a more relational format. However these may change in ver 3.0.<P>
+<DL>
+<DT><A NAME="I_REC_NO">I_REC_NO</A><DD>The record number primary key identifier for the tracking event specified.
+<DT><A NAME="I_TRANSACTION_NO">I_TRANSACTION_NO</A><DD>The transaction identifier for the shipment data of the tracking event.
+<DT><A NAME="STOP_SEQUENCE">STOP_SEQUENCE</A><DD>The stop sequence associated with the stop if a shipment identifier is entered and stop tracking event is for an existing stop.
+<DT><A NAME="PORT_LOCATION_FUNCTION_CODE">PORT_LOCATION_FUNCTION_CODE</A><DD>The port location function code for ocean tracking events.
+<DT><A NAME="LOCATION_REFNUM_QUAL_GID">LOCATION_REFNUM_QUAL_GID</A><DD>The location reference number quantifier associated with a location reference number if supplied on the tracking event.
+<DT><A NAME="LOCATION_ID_VALUE">LOCATION_ID_VALUE</A><DD>The location reference value associated with the reference number qualifier.
+<DT><A NAME="LOCATION_NAME">LOCATION_NAME</A><DD>A location name if supplied with the tracking event.
+<DT><A NAME="EVENT_CITY">EVENT_CITY</A><DD>The city associated with the tracking event.
+<DT><A NAME="EVENT_STATE">EVENT_STATE</A><DD>The state associated with the tracking event.
+<DT><A NAME="EVENT_COUNTRY">EVENT_COUNTRY</A><DD>The country associated with the tracking event.
+<DT><A NAME="SPLC_CODE">SPLC_CODE</A><DD>If the tracking stop is for a rail location the Standard Point Location Code (SPLC) can be used.
+<DT><A NAME="LATITUDE">LATITUDE</A><DD>A latitude and longitude value for a stop level tracking event can be supplied instead of a location based event.
+<DT><A NAME="LONGITUDE">LONGITUDE</A><DD>A latitude and longitude value for a stop level tracking event can be supplied instead of a location based event.
+<DT><A NAME="TERMINAL_NAME">TERMINAL_NAME</A><DD>The terminal name for port associated with the tracking event status.
+<DT><A NAME="GATE_PIER_DOOR_NUMBER">GATE_PIER_DOOR_NUMBER</A><DD>The gate pier door number assigned to the shipment tracking status.
+<DT><A NAME="TIME_ZONE_GID">TIME_ZONE_GID</A><DD>The time zone identifier for the tracking event.
+<DT><A NAME="EVENTDATE">EVENTDATE</A><DD>The tracking event date.
+<DT><A NAME="AEI_INDICATOR">AEI_INDICATOR</A><DD>The AEI indicator for the tracking event.
+<DT><A NAME="PARTITION_KEY">PARTITION_KEY</A><DD>The monthly range partition to manage purging status messages.
+<DT><A NAME="REFERENCE_POSITION">REFERENCE_POSITION</A><DD>The position of this stop relative to the yet-to-be-created new stop.
+<DT><A NAME="STOP_TYPE">STOP_TYPE</A><DD>The stop type for the new stop created with tracking event.
+<DT><A NAME="LOCATION_GID">LOCATION_GID</A><DD>Typically a location GID is not supplied on a stop tracking event if you have entered the stop sequence number. If adding an additional stop to the shipment, this field together with the reference position is required.
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="INSERT_USER">INSERT_USER</A><DD>The user ID of the data insert user.
+<DT><A NAME="INSERT_DATE">INSERT_DATE</A><DD>Date and time of data insert.
+<DT><A NAME="UPDATE_USER">UPDATE_USER</A><DD>The user ID of the data update user.
+<DT><A NAME="UPDATE_DATE">UPDATE_DATE</A><DD>Date and time of the most recent data update.
+<DT><A NAME="ERPC">ERPC</A><DD>If the tracking stop is for a rail location the Eastern Railroad President's Conference (ERPC) can be used.
+</DL>
+</BODY>
+</HTML>

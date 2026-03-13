@@ -1,0 +1,110 @@
+<HTML>
+<HEAD>
+<TITLE>Definitions - S_EQUIPMENT</TITLE>
+<link rel="stylesheet" href="data_dict.css">
+</HEAD>
+<BODY>
+<H1 ALIGN="center">Definitions - S_EQUIPMENT</H1>
+<DL>
+<DT><A NAME="S_EQUIPMENT_GID">S_EQUIPMENT_GID</A><DD>The GID for the Equipment associated to a Shipment
+<DT><A NAME="S_EQUIPMENT_XID">S_EQUIPMENT_XID</A><DD>The XID for the equipment associated to a shipment.
+<DT><A NAME="EQUIPMENT_INITIAL">EQUIPMENT_INITIAL</A><DD>The initial is a mark that is registered with national or international authorities that is associated with a specific owner.
+<DT><A NAME="EQUIPMENT_NUMBER">EQUIPMENT_NUMBER</A><DD>Number identifying the equipment used.
+<DT><A NAME="EQUIPMENT_INITIAL_NUMBER">EQUIPMENT_INITIAL_NUMBER</A><DD>A concatenation of the equipment initial and equipment number.
+<DT><A NAME="EQUIPMENT_TYPE_GID">EQUIPMENT_TYPE_GID</A><DD>An equipment type is a category of equipment. The system uses equipment types when it determines equipment capacity. 
+<DT><A NAME="EQUIPMENT_GROUP_GID">EQUIPMENT_GROUP_GID</A><DD>An equipment group identifies the kind of equipment such as dry vans, flatbed trucks, container cars, hoppers, tankers, box cars, etc.. Equipment groups are primarily used by rate offering applied to the cost of moving goods on a class of equipment defined by the equipment group ID. 
+<DT><A NAME="EQUIPMENT_GID">EQUIPMENT_GID</A><DD>The GID for the actual equipment asset record.
+<DT><A NAME="WEIGHT_QUALIFIER">WEIGHT_QUALIFIER</A><DD>Indicates what the scale weight and tare weight fields represent: estimate, net or gross weight.
+<DT><A NAME="SCALE_WEIGHT">SCALE_WEIGHT</A><DD>Weight recorded by scale when the equipment is loaded.
+<DT><A NAME="SCALE_WEIGHT_UOM">SCALE_WEIGHT_UOM</A><DD>The unit of measure for the equipment scale weight.
+<DT><A NAME="SCALE_WEIGHT_BASE">SCALE_WEIGHT_BASE</A><DD>The equipment scale weight in the base unit of measure.
+<DT><A NAME="TARE_WEIGHT">TARE_WEIGHT</A><DD>Weight of equipment when empty.
+<DT><A NAME="TARE_WEIGHT_UOM">TARE_WEIGHT_UOM</A><DD>The equipment tare weight unit of measure.
+<DT><A NAME="TARE_WEIGHT_BASE">TARE_WEIGHT_BASE</A><DD>The equipment tare weight in the base unit of measure.
+<DT><A NAME="SCALE_LOCATION">SCALE_LOCATION</A><DD>Scale location information.
+<DT><A NAME="SCALE_NAME">SCALE_NAME</A><DD>Scale name information.
+<DT><A NAME="SCALE_TICKET">SCALE_TICKET</A><DD>The sequence ID printed on the scale ticket when weight is recorded.
+<DT><A NAME="INTERMODAL_EQUIP_LENGTH">INTERMODAL_EQUIP_LENGTH</A><DD>A specially formatted field that is required by the railroads, representing the length of the equipment. It is in the format FtFtInIn, so 4803 would represent 48 feet, 3 inches.
+<DT><A NAME="SUBSTITUTE_EQUIPMENT_GROUP_GID">SUBSTITUTE_EQUIPMENT_GROUP_GID</A><DD>The equipment group substituted by carrier for this equipment.
+<DT><A NAME="LOAD_CONFIG_VOLUME">LOAD_CONFIG_VOLUME</A><DD>The actual volume taken by loading the units. Normally, it is larger than the total volume computed using the unit volume of the unit.
+<DT><A NAME="LOAD_CONFIG_VOLUME_UOM_CODE">LOAD_CONFIG_VOLUME_UOM_CODE</A><DD>The equipment load configuration volume unit of measure.
+<DT><A NAME="LOAD_CONFIG_VOLUME_BASE">LOAD_CONFIG_VOLUME_BASE</A><DD>The equipment load configuration volume in the base unit of measure.
+<DT><A NAME="OR_EQUIPMENT_SEQ">OR_EQUIPMENT_SEQ</A><DD>N/A
+<DT><A NAME="LOADING_LENGTH">LOADING_LENGTH</A><DD>The equipment loading length (view only). Created by the system and shows the occupied load length of the equipment. If you have a 48 foot unit and 35 feet is used then the loading length is 35.
+<DT><A NAME="LOADING_LENGTH_UOM_CODE">LOADING_LENGTH_UOM_CODE</A><DD>The equipment loading length unit of measure.
+<DT><A NAME="LOADING_LENGTH_BASE">LOADING_LENGTH_BASE</A><DD>The equipment loading length in the base unit of measure.
+<DT><A NAME="TYPE_ASSIGNMENT_CODE">TYPE_ASSIGNMENT_CODE</A><DD>The type assignment code (view only) indicates if the equipment is fixed from the order (equipment type was specified on order) or resource capacity, meaning it came from the resource assignment during the build shipment process. 
+<DT><A NAME="ASSIGNMENT_CODE">ASSIGNMENT_CODE</A><DD>The assignment code (view only) indicates how the equipment was assigned.
+<DT><A NAME="PICK_SKU_GID">PICK_SKU_GID</A><DD>With PICK_SKU_QUANTITY_TYPE_GID, this identifies the pickup inventory bucket adjusted during equipment type assignment.
+<DT><A NAME="PICK_SKU_QUANTITY_TYPE_GID">PICK_SKU_QUANTITY_TYPE_GID</A><DD>With the PICK_SKU_QUANTITY_GID, this indicates the pickup inventory bucket adjusted during equipment type assignment.
+<DT><A NAME="DROP_SKU_GID">DROP_SKU_GID</A><DD>With the DROP_SKU_QUANTITY_TYPE_GID, this identifies the drop-off inventory bucket adjusted during equipment type assignment.
+<DT><A NAME="DROP_SKU_QUANTITY_TYPE_GID">DROP_SKU_QUANTITY_TYPE_GID</A><DD>With the  DROP_SKU_QUANTITY_GID this indicates the drop-off inventory bucket adjusted during equipment type assignment.
+<DT><A NAME="IS_FREIGHT">IS_FREIGHT</A><DD>Indicates if the equipment is carrying freight.
+<DT><A NAME="DOMAIN_NAME">DOMAIN_NAME</A><DD>Database domain where this data is stored.
+<DT><A NAME="INSERT_USER">INSERT_USER</A><DD>The user ID of the data insert user.
+<DT><A NAME="INSERT_DATE">INSERT_DATE</A><DD>Date and time of data insert.
+<DT><A NAME="UPDATE_USER">UPDATE_USER</A><DD>The user ID of the data update user.
+<DT><A NAME="UPDATE_DATE">UPDATE_DATE</A><DD>Date and time of the most recent data update.
+<DT><A NAME="CHECK_DIGIT">CHECK_DIGIT</A><DD>The Check Digit field is used to validate that the Equipment Initial/Number field is entered correctly. You can leave this field blank if you do not want to validate Equipment Initial/Number. The ISO 6346 for ocean containers is used to verify the check digit value 
+<DT><A NAME="LICENSE_PLATE">LICENSE_PLATE</A><DD>Informational field for identification.
+<DT><A NAME="EQUIPMENT_TYPE_CODE">EQUIPMENT_TYPE_CODE</A><DD>The Equipment Type Code field is used to designate a specific type of equipment and attributes. For information only.
+<DT><A NAME="MECHANICAL_DESIGNATION">MECHANICAL_DESIGNATION</A><DD>The Mechanical Designation field is an alphabetic code assigned to the physical description of the unit. For information only.
+<DT><A NAME="EQUIPMENT_OWNER_TYPE">EQUIPMENT_OWNER_TYPE</A><DD>The asset owner of the equipment.
+<DT><A NAME="EQUIP_MAX_GROSS_WT">EQUIP_MAX_GROSS_WT</A><DD>The maximum allowed gross weight for the equipment.
+<DT><A NAME="EQUIP_MAX_GROSS_WT_UOM_CODE">EQUIP_MAX_GROSS_WT_UOM_CODE</A><DD>The equipment maximum gross weight unit of measure.
+<DT><A NAME="EQUIP_MAX_GROSS_WT_BASE">EQUIP_MAX_GROSS_WT_BASE</A><DD>The equipment maximum gross weight in the base unit of measure.
+<DT><A NAME="FLOOR_HEIGHT">FLOOR_HEIGHT</A><DD>The actual height of the platform or floor above the ground or the rail.
+<DT><A NAME="FLOOR_HEIGHT_UOM_CODE">FLOOR_HEIGHT_UOM_CODE</A><DD>The equipment floor height unit of measure.
+<DT><A NAME="FLOOR_HEIGHT_BASE">FLOOR_HEIGHT_BASE</A><DD>The equipment floor height in the base unit of measure.
+<DT><A NAME="EMPTY_CG_HEIGHT">EMPTY_CG_HEIGHT</A><DD>When empty, indicates the height from top of rail to the center of gravity.
+<DT><A NAME="EMPTY_CG_HEIGHT_UOM_CODE">EMPTY_CG_HEIGHT_UOM_CODE</A><DD>The equipment empty center of gravity height unit of measure.
+<DT><A NAME="EMPTY_CG_HEIGHT_BASE">EMPTY_CG_HEIGHT_BASE</A><DD>The equipment empty center of gravity height in the base unit of measure.
+<DT><A NAME="DRY_CAPACITY">DRY_CAPACITY</A><DD>The maximum interior capacity of the equipment.
+<DT><A NAME="DRY_CAPACITY_UOM_CODE">DRY_CAPACITY_UOM_CODE</A><DD>The equipment dry capacity unit of measure.
+<DT><A NAME="DRY_CAPACITY_BASE">DRY_CAPACITY_BASE</A><DD>The equipment dry capacity in the base unit of measure.
+<DT><A NAME="LIQUID_CAPACITY">LIQUID_CAPACITY</A><DD>The number of gallons the equipment will hold.
+<DT><A NAME="LIQUID_CAPACITY_UOM_CODE">LIQUID_CAPACITY_UOM_CODE</A><DD>The equipment liquid capacity unit of measure.
+<DT><A NAME="LIQUID_CAPACITY_BASE">LIQUID_CAPACITY_BASE</A><DD>The equipment liquid capacity in the base unit of measure.
+<DT><A NAME="FREIGHT_CG_HEIGHT">FREIGHT_CG_HEIGHT</A><DD>The freight center of gravity (view only) shows the calculated center of gravity values for the freight length, width and height. 
+<DT><A NAME="FREIGHT_CG_HEIGHT_UOM_CODE">FREIGHT_CG_HEIGHT_UOM_CODE</A><DD>The equipment freight center of gravity unit of measure.
+<DT><A NAME="FREIGHT_CG_HEIGHT_BASE">FREIGHT_CG_HEIGHT_BASE</A><DD>The equipment freight center of gravity in the base unit of measure.
+<DT><A NAME="GROSS_CG_HEIGHT">GROSS_CG_HEIGHT</A><DD>When full, indicates the height from the top of rail to the center of gravity.
+<DT><A NAME="GROSS_CG_HEIGHT_UOM_CODE">GROSS_CG_HEIGHT_UOM_CODE</A><DD>The equipment gross center of gravity unit of measure.
+<DT><A NAME="GROSS_CG_HEIGHT_BASE">GROSS_CG_HEIGHT_BASE</A><DD>The equipment gross center of gravity in the base unit of measure.
+<DT><A NAME="CALCULATED_GROSS_WT">CALCULATED_GROSS_WT</A><DD>The actual sum of the cargo plus the actual tare weight. A calculated version of a scale weight. 
+<DT><A NAME="CALCULATED_GROSS_WT_UOM_CODE">CALCULATED_GROSS_WT_UOM_CODE</A><DD>The equipment calculated gross weight unit of measure
+<DT><A NAME="CALCULATED_GROSS_WT_BASE">CALCULATED_GROSS_WT_BASE</A><DD>The equipment calculated gross weight in the base unit of measure.
+<DT><A NAME="ACTUAL_LOAD_LIMIT">ACTUAL_LOAD_LIMIT</A><DD>The maximum permissible weight of the commodity that can be loaded into the equipment.
+<DT><A NAME="ACTUAL_LOAD_LIMIT_UOM_CODE">ACTUAL_LOAD_LIMIT_UOM_CODE</A><DD>The equipment actual load limit unit of measure.
+<DT><A NAME="ACTUAL_LOAD_LIMIT_BASE">ACTUAL_LOAD_LIMIT_BASE</A><DD>The equipment actual load limit in the base unit of measure.
+<DT><A NAME="ACTUAL_LENGTH">ACTUAL_LENGTH</A><DD>The inside length of the actual equipment from end to end inside walls, linings, and permanent bulkheads.
+<DT><A NAME="ACTUAL_LENGTH_UOM_CODE">ACTUAL_LENGTH_UOM_CODE</A><DD>The equipment actual length unit of measure.
+<DT><A NAME="ACTUAL_LENGTH_BASE">ACTUAL_LENGTH_BASE</A><DD>The equipment actual length in the base unit of measure.
+<DT><A NAME="ACTUAL_WIDTH">ACTUAL_WIDTH</A><DD>The inside width of the actual equipment from side walls and linings.
+<DT><A NAME="ACTUAL_WIDTH_UOM_CODE">ACTUAL_WIDTH_UOM_CODE</A><DD>The equipment actual width unit of measure.
+<DT><A NAME="ACTUAL_WIDTH_BASE">ACTUAL_WIDTH_BASE</A><DD>The equipment actual width in the base unit of measure.
+<DT><A NAME="ACTUAL_HEIGHT">ACTUAL_HEIGHT</A><DD>The inside height of the actual equipment from the floor to the lowest point of the interior ceiling.
+<DT><A NAME="ACTUAL_HEIGHT_UOM_CODE">ACTUAL_HEIGHT_UOM_CODE</A><DD>The equipment actual height unit of measure.
+<DT><A NAME="ACTUAL_HEIGHT_BASE">ACTUAL_HEIGHT_BASE</A><DD>The equipment actual height in the base unit of measure.
+<DT><A NAME="EMPTY_CG_LENGTH">EMPTY_CG_LENGTH</A><DD>When empty, the lengthwise position of the center of gravity from the equipment bottom leftmost corner.
+<DT><A NAME="EMPTY_CG_LENGTH_BASE">EMPTY_CG_LENGTH_BASE</A><DD>The equipment empty center of gravity length unit of measure.
+<DT><A NAME="EMPTY_CG_LENGTH_UOM_CODE">EMPTY_CG_LENGTH_UOM_CODE</A><DD>The equipment empty center of gravity in the base unit of measure.
+<DT><A NAME="EMPTY_CG_WIDTH">EMPTY_CG_WIDTH</A><DD>When empty, the widthwise position of the center of gravity from the equipment bottom leftmost corner.
+<DT><A NAME="EMPTY_CG_WIDTH_BASE">EMPTY_CG_WIDTH_BASE</A><DD>The equipment empty center of gravity width unit of measure.
+<DT><A NAME="EMPTY_CG_WIDTH_UOM_CODE">EMPTY_CG_WIDTH_UOM_CODE</A><DD>The equipment empty center of gravity width in the base unit of measure.
+<DT><A NAME="TRUCK_CENTER_LENGTH">TRUCK_CENTER_LENGTH</A><DD>The length between the centers of the two truck/bogie systems. Applicable only to rail cars.
+<DT><A NAME="TRUCK_CENTER_LENGTH_BASE">TRUCK_CENTER_LENGTH_BASE</A><DD>The length between the centers of the two truck/bogie systems in the base unit of measure.
+<DT><A NAME="TRUCK_CENTER_LENGTH_UOM_CODE">TRUCK_CENTER_LENGTH_UOM_CODE</A><DD>Unit of measure for the length between the centers of the two truck/bogie systems
+<DT><A NAME="TRUCK_COUNT">TRUCK_COUNT</A><DD>The total number of trucks/bogies on the equipment. Applicable only to rail cars.
+<DT><A NAME="TOTAL_AXLE_COUNT">TOTAL_AXLE_COUNT</A><DD>The total number of axles on the equipment. Applicable only to rail cars.
+<DT><A NAME="MAX_AXLE_WEIGHT">MAX_AXLE_WEIGHT</A><DD>Maximum allowed axle weight. Applicable only to rail cars.
+<DT><A NAME="MAX_AXLE_WEIGHT_BASE">MAX_AXLE_WEIGHT_BASE</A><DD>Maximum allowed axle weight in the base unit of measure.
+<DT><A NAME="MAX_AXLE_WEIGHT_UOM_CODE">MAX_AXLE_WEIGHT_UOM_CODE</A><DD>Unit of measure for the maximum allowed axle weight.
+<DT><A NAME="TRUCK_A_WEIGHT">TRUCK_A_WEIGHT</A><DD>Calculated weight on the truck/bogie A. A represents the bogie nearest to the origin of the equipment group.Applicable only to rail cars.
+<DT><A NAME="TRUCK_A_AXLE_WEIGHT">TRUCK_A_AXLE_WEIGHT</A><DD>Calculated axle weight on the truck/bogie A. A represents the bogie nearest to the origin of the equipment group.Applicable only to rail cars.
+<DT><A NAME="TRUCK_B_WEIGHT">TRUCK_B_WEIGHT</A><DD>Calculated weight on the truck/bogie B. B represents the bogie at the end of the equipment group.Applicable only to rail cars.
+<DT><A NAME="TRUCK_B_AXLE_WEIGHT">TRUCK_B_AXLE_WEIGHT</A><DD>Calculated axle weight on the truck/bogie B. B represents the bogie at the end of the equipment group.Applicable only to rail cars.
+<DT><A NAME="AXLE_WEIGHT_IMBALANCE">AXLE_WEIGHT_IMBALANCE</A><DD>Denotes the ratio between the calculated axles weights.Applicable only to rail cars.
+</DL>
+</BODY>
+</HTML>
