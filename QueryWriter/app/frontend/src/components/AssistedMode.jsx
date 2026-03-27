@@ -272,9 +272,16 @@ export default function AssistedMode({ onQueryReady }) {
                         <CardContent sx={{ py: 1.5 }}>
                           <Stack direction="row" alignItems="center" gap={1}>
                             <ArrowForwardIcon fontSize="small" color={opt.is_end ? 'success' : 'action'} />
-                            <Typography variant="body2" fontFamily="monospace" fontWeight={600}>
-                              {opt.table}
-                            </Typography>
+                            <Box>
+                              <Typography variant="body2" fontFamily="monospace" fontWeight={600}>
+                                {opt.table}
+                              </Typography>
+                              {opt.join_info && (
+                                <Typography variant="caption" color="text.secondary">
+                                  (join: {opt.join_info})
+                                </Typography>
+                              )}
+                            </Box>
                             {opt.is_end && (
                               <Chip label="END" size="small" color="success" sx={{ ml: 'auto' }} />
                             )}

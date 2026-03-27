@@ -28,6 +28,14 @@ export const api = {
       max_paths: maxPaths,
     }).then(r => r.data),
 
+  findPathsForTables: (tables, maxPaths = 10) => {
+    const safeTables = (Array.isArray(tables) ? tables : []).map(t => String(t))
+    return http.post('/find-paths-for-tables', {
+      tables: safeTables,
+      max_paths: maxPaths,
+    }).then(r => r.data)
+  },
+
   /* ── Assisted mode ────────────────────────────────────────────────────── */
   getNextTables: (currentPath, endTable) =>
     http.post('/assisted/next-tables', {
@@ -39,12 +47,17 @@ export const api = {
     http.post('/assisted/build-join-path', { tables }).then(r => r.data),
 
   /* ── Query generation ─────────────────────────────────────────────────── */
-  generateQuery: (joinPath, selectedColumns, schema = 'glogowner') =>
-    http.post('/generate-query', {
-      join_path: joinPath,
-      selected_columns: selectedColumns,
+  generateQuery: (joinPath, selectedColumns, schema = 'glogowner') => {
+    const safePath = Array.isArray(joinPath) ? joinPath : []
+    const safeColumns = typeof selectedColumns === 'object' && selectedColumns !== null
+      ? selectedColumns
+      : {}
+    return http.post('/generate-query', {
+      join_path: safePath,
+      selected_columns: safeColumns,
       schema,
-    }).then(r => r.data),
+    }).then(r => r.data)
+  },
 
   /* ── Admin ────────────────────────────────────────────────────────────── */
   rebuildGraph: () =>
@@ -86,5 +99,5 @@ export const api = {
 
   /* ── Run query on OTM ─────────────────────────────────────────────────── */
   testQuery: (query) =>
-    http.post('/test-query', { query }).then(r => r.data),
+    http.post('/test-query', { query: String(query) }).then(r => r.data),
 }

@@ -76,7 +76,7 @@ export default function App() {
             <Tab
               icon={<AutoFixHighIcon fontSize="small" />}
               iconPosition="start"
-              label="Auto Query"
+              label="Lazy Query"
             />
           </Tabs>
         </AppBar>

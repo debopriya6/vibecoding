@@ -32,25 +32,20 @@ def _table_name_from(data: dict, filename: str) -> str:
 # ── Core builder ─────────────────────────────────────────────────────────────
 
 def build_graph() -> Dict:
-    """
-    Parse every .json file in DATA_DIR and produce a graph of the form:
-        {
-          "tables": { TABLE_NAME: { schema, columns, primary_keys, child_tables, indexed_cols } },
-          "edges":  [ { from_table, to_table, join_columns, fk_name, type, weight } ],
-          "stats":  { table_count, edge_count }
-        }
-    join_columns is a list of (from_col, to_col) pairs.
-    Edge weights: lower = better join (NOT-NULL + indexed FK columns get lower weight).
-    Two edges are created per FK: one FK→parent, one reverse parent→child.
+    """Builds a join graph from the JSON data dictionary.
+
+    The process is two-pass:
+      1) Read all tables and capture metadata (columns, PKs, FKs, indices)
+      2) Create edges between tables (FKs first, then inferred indexed joins)
+
+    This ensures inferred / indexed joins work regardless of file order.
     """
     logger.info("Building graph from %s", DATA_DIR)
 
-    tables: Dict[str, Any] = {}
-    edges: List[Dict] = []
-    seen_edges: set = set()           # de-duplicate reverse edges
-
+    table_meta_map: Dict[str, Dict[str, Any]] = {}
     skip_files = {"index.json", "readme.txt", "index.txt"}
 
+    # ── Pass 1: read metadata from all JSON files ───────────────────────────
     for json_file in sorted(DATA_DIR.glob("*.json")):
         if json_file.name in skip_files:
             continue
@@ -81,7 +76,7 @@ def build_graph() -> Dict:
             c["name"].upper(): not c.get("isNull", True) for c in columns
         }
 
-        tables[table_name] = {
+        table_meta_map[table_name] = {
             "schema": schema,
             "columns": [
                 {
@@ -95,7 +90,35 @@ def build_graph() -> Dict:
             "primary_keys": primary_keys,
             "child_tables": [t.upper() for t in child_tables],
             "indexed_cols": sorted(indexed_cols),
+            "foreign_keys": foreign_keys,
+            "col_not_null": col_not_null,
         }
+
+    # ── Pass 2: build edges using complete metadata ──────────────────────────
+    tables: Dict[str, Any] = {}
+    edges: List[Dict] = []
+    seen_edges: set = set()           # de-duplicate reverse edges
+
+    # Build a quick lookup: column -> tables where it is a primary key
+    pk_index: Dict[str, List[str]] = {}
+    for tname, meta in table_meta_map.items():
+        for pk in meta.get("primary_keys", []):
+            pk_index.setdefault(pk, []).append(tname)
+
+    for table_name, meta in table_meta_map.items():
+        tables[table_name] = {
+            "schema": meta["schema"],
+            "columns": meta["columns"],
+            "primary_keys": meta["primary_keys"],
+            "child_tables": meta["child_tables"],
+            "indexed_cols": meta["indexed_cols"],
+            # For runtime decisions: which columns are NOT NULL.
+            "col_not_null": col_not_null,
+        }
+
+        foreign_keys = meta.get("foreign_keys", [])
+        indexed_cols = set(meta.get("indexed_cols", []))
+        col_not_null = meta.get("col_not_null", {})
 
         # ── Edges from foreign keys ──────────────────────────────────────────
         for fk in foreign_keys:
@@ -145,6 +168,49 @@ def build_graph() -> Dict:
                     "type": "parent_to_child",
                     "weight": round(weight + 0.3, 3),
                 })
+
+        # ── Edges from indexed columns matching primary keys (non-FK inferred joins)
+        # This helps surface joins like SHIPMENT_GID (indexed) -> SHIPMENT (PK) even when
+        # the source table does not explicitly declare the FK.
+        for indexed_col in indexed_cols:
+            # DOMAIN_NAME is a filter column in OTM and should not be used to infer joins.
+            if indexed_col.upper() == "DOMAIN_NAME":
+                continue
+
+            for pk_table in pk_index.get(indexed_col, []):
+                if pk_table == table_name:
+                    continue
+                edge_key = (table_name, pk_table, f"idx_pk_{indexed_col}")
+                if edge_key in seen_edges:
+                    continue
+                seen_edges.add(edge_key)
+
+                # Weight: prefer this join over multi-hop indirect joins.
+                # Give it a slightly better weight than two minimal edges (0.3+0.3=0.6).
+                weight = 0.55
+                if col_not_null.get(indexed_col, False):
+                    weight = 0.45
+
+                edges.append({
+                    "from_table": table_name,
+                    "to_table": pk_table,
+                    "join_columns": [(indexed_col, indexed_col)],
+                    "fk_name": "",
+                    "type": "indexed_pk",
+                    "weight": round(weight, 3),
+                })
+
+                rev_key = (pk_table, table_name, f"idx_pk_{indexed_col}_rev")
+                if rev_key not in seen_edges:
+                    seen_edges.add(rev_key)
+                    edges.append({
+                        "from_table": pk_table,
+                        "to_table": table_name,
+                        "join_columns": [(indexed_col, indexed_col)],
+                        "fk_name": "",
+                        "type": "indexed_pk_rev",
+                        "weight": round(weight + 0.2, 3),
+                    })
 
     graph = {
         "tables": tables,

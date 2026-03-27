@@ -53,6 +53,13 @@ def _require_graph() -> Dict:
     return _graph
 
 
+def _is_table_allowed(table: str) -> bool:
+    """Return true if the table is allowed by the current OTM table filter."""
+    if _otm_tables is None:
+        return True
+    return table.upper() in _otm_tables
+
+
 def _filter_path(name: str) -> str:
     safe = os.path.basename(name).replace('..', '')
     return os.path.join(SAVED_FILTER_DIR, f"{safe}.json")
@@ -238,8 +245,17 @@ def _find_paths(
     """
     BFS path search.  Returns up to *max_paths* paths sorted by total edge weight
     (lower = shorter / stronger joins).
+
+    This respects the current OTM table filter (if enabled) by ignoring nodes
+    not present in _otm_tables.
     """
     if start not in tables or end not in tables:
+        return []
+
+    def allowed(t: str) -> bool:
+        return _otm_tables is None or t.upper() in _otm_tables
+
+    if not allowed(start) or not allowed(end):
         return []
     if start == end:
         return [{"tables": [start], "joins": [], "weight": 0.0}]
@@ -263,6 +279,8 @@ def _find_paths(
 
         for neighbour in adj.get(current, []):
             if neighbour in path:
+                continue
+            if not allowed(neighbour):
                 continue
             key = (current, neighbour)
             if key not in edge_map:
@@ -301,6 +319,62 @@ async def find_paths(req: PathRequest):
     return {"paths": paths, "count": len(paths), "start": start, "end": end}
 
 
+class PathFromTablesRequest(BaseModel):
+    tables: List[str]
+    max_paths: int = 10
+    max_depth: int = 8
+
+
+@app.post("/api/find-paths-for-tables")
+async def find_paths_for_tables(req: PathFromTablesRequest):
+    """Find join paths that include all requested tables (order is used for start/end).
+
+    The request is a list of table names (case-insensitive). The first/last tables
+    are used as start/end for basic path searching, and results are filtered to
+    ensure all requested tables are present.
+    """
+    graph = _require_graph()
+    tables = [t.upper() for t in req.tables if t]
+    if len(tables) < 2:
+        return {"paths": [], "count": 0, "tables": tables}
+
+    # Limit brute-force search for too many tables
+    if len(tables) > 6:
+        raise HTTPException(400, detail="Too many tables; please select 6 or fewer.")
+
+    required = set(tables)
+    candidates: List[Dict] = []
+
+    # Search using requested order as start/end, plus fallback permutations
+    # to improve chance of finding a complete path.
+    combos = [(tables[0], tables[-1])]
+    if len(tables) > 2:
+        # Add a few extra permutations (first/second, second/last) to help find paths.
+        combos.append((tables[0], tables[1]))
+        combos.append((tables[-2], tables[-1]))
+
+    seen_paths = set()
+    for start, end in combos:
+        paths = _find_paths(
+            _adj, _edge_map, graph["tables"],
+            start, end,
+            max_paths=req.max_paths * 3,
+            max_depth=req.max_depth,
+        )
+        for p in paths:
+            pt = tuple(p["tables"])
+            if pt in seen_paths:
+                continue
+            seen_paths.add(pt)
+            if required.issubset(set(p["tables"])):
+                candidates.append(p)
+
+    candidates.sort(key=lambda x: (x["weight"], len(x["tables"])))
+    candidates = candidates[: req.max_paths]
+
+    return {"paths": candidates, "count": len(candidates), "tables": tables}
+
+
 # ── Assisted Mode ────────────────────────────────────────────────────────────
 
 class AssistedNextRequest(BaseModel):
@@ -328,6 +402,43 @@ def _can_reach(adj: Dict, start: str, goal: str, max_depth: int = 7) -> bool:
     return False
 
 
+def _is_pk_join(from_table: str, join_cols: list) -> bool:
+    """Return True if the join is primarily based on the from_table's primary key(s).
+
+    This is used to prioritize joins that are likely to be stable (key-based)
+    and avoid joins that rely on optional or non-key columns.
+
+    This check ignores DOMAIN_NAME columns since those are typically used for
+    filtering rather than true relationships between tables.
+    """
+
+    if from_table not in _graph["tables"]:
+        return False
+    meta = _graph["tables"][from_table]
+    pks = set(meta.get("primary_keys", []))
+    col_not_null = meta.get("col_not_null", {})
+
+    # Filter out DOMAIN_NAME join columns; it should not be treated as part
+    # of the join key.
+    filtered = []
+    for pair in join_cols or []:
+        if not isinstance(pair, (list, tuple)) or len(pair) < 1:
+            continue
+        from_col = str(pair[0]).upper()
+        if from_col == "DOMAIN_NAME":
+            continue
+        filtered.append(from_col)
+
+    if not filtered:
+        return False
+
+    # Only treat this as a PK join if every participating column is a PK.
+    for col in filtered:
+        if col not in pks:
+            return False
+    return True
+
+
 @app.post("/api/assisted/next-tables")
 async def get_next_tables(req: AssistedNextRequest):
     _require_graph()
@@ -346,13 +457,85 @@ async def get_next_tables(req: AssistedNextRequest):
 
     valid_next = []
     for cand in neighbours:
+        if not _is_table_allowed(cand):
+            continue
         if cand == end:
-            valid_next.append({"table": cand, "is_end": True})
-        elif _can_reach(_adj, cand, end, remaining_depth):
-            valid_next.append({"table": cand, "is_end": False})
+            valid_next.append({"table": cand, "is_end": True, "join_info": ""})
+            continue
 
-    # End table first, then alphabetical
-    valid_next.sort(key=lambda x: (not x["is_end"], x["table"]))
+        # Evaluate all possible edges between last -> cand.
+        # Only consider joins where the from-table join columns are based on its primary keys.
+        # This filters out joins based on optional or non-key columns.
+        best_edge = None
+        best_edge_filtered_join_cols = []
+        best_score = float('inf')
+
+        for edge in _edge_map.get((last, cand), []):
+            join_cols = edge.get("join_columns", [])
+            if not join_cols:
+                continue
+
+            # Remove DOMAIN_NAME from join consideration; it is generally used for filtering,
+            # not for defining key relationships.
+            filtered_join_cols = []
+            for jc in join_cols:
+                if isinstance(jc, (list, tuple)) and len(jc) == 2:
+                    if str(jc[0]).upper() == "DOMAIN_NAME":
+                        continue
+                filtered_join_cols.append(jc)
+
+            if not filtered_join_cols:
+                continue
+
+            # Only allow joins that are based on primary key columns in the from-table.
+            if not _is_pk_join(last, filtered_join_cols):
+                continue
+
+            # Does the target table index the join column(s)?
+            target_idx = set(_graph["tables"].get(cand, {}).get("indexed_cols", []))
+            is_indexed_join = False
+            for jc in filtered_join_cols:
+                if isinstance(jc, (list, tuple)) and len(jc) == 2:
+                    if str(jc[1]).upper() in target_idx:
+                        is_indexed_join = True
+                        break
+
+            score = 0 if is_indexed_join else 1
+
+            if score < best_score:
+                best_score = score
+                best_edge = edge
+                best_edge_filtered_join_cols = filtered_join_cols
+
+        if not best_edge:
+            continue
+
+        # Verify there is at least one full path from cand to end using the same graph.
+        # This ensures we don't present options that cannot actually reach the goal.
+        if not _find_paths(_adj, _edge_map, _graph["tables"], cand, end, max_paths=1, max_depth=remaining_depth):
+            continue
+
+        # Prepare join info for UI (e.g. "SHIPMENT_GID=SHIPMENT_GID").
+        # Use the filtered join columns skipping DOMAIN_NAME.
+        join_cols = best_edge_filtered_join_cols if 'best_edge_filtered_join_cols' in locals() else best_edge.get("join_columns", [])
+        join_desc = []
+        for jc in join_cols:
+            if isinstance(jc, (list, tuple)) and len(jc) == 2:
+                join_desc.append(f"{jc[0]}={jc[1]}")
+            else:
+                join_desc.append(str(jc))
+
+        join_info = ', '.join(join_desc)
+
+        valid_next.append({
+            "table": cand,
+            "is_end": False,
+            "join_info": join_info,
+            "priority": best_score,
+        })
+
+    # Sort: end first, then priority (PK+index first), then alphabetically
+    valid_next.sort(key=lambda x: (not x["is_end"], x.get("priority", 2), x["table"]))
 
     return {"current_path": path, "end_table": end, "next_tables": valid_next}
 
@@ -479,12 +662,13 @@ async def test_connection():
     headers = {**_basic_auth_header(), "Content-Type": "text/xml"}
     payload = _wrap_sql_xml("SELECT 1 FROM DUAL")
     try:
-        async with httpx.AsyncClient(timeout=15, verify=False) as client:
+        timeout = httpx.Timeout(10.0, connect=5.0, read=10.0)
+        async with httpx.AsyncClient(timeout=timeout, verify=False) as client:
             resp = await client.post(url, content=payload.encode(), headers=headers)
         if resp.status_code == 200:
             return {"status": "ok", "http_status": resp.status_code}
         return {"status": "error", "http_status": resp.status_code, "detail": resp.text[:500]}
-    except Exception as exc:
+    except httpx.RequestError as exc:
         raise HTTPException(status_code=502, detail=str(exc))
 
 
